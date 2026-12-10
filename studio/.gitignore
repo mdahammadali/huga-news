@@ -4,3 +4,4 @@ models/
 *.raw.wav
 .env
 __pycache__/
+public/jensen-senate-dec-2026/

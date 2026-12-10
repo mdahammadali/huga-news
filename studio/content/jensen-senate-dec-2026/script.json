@@ -1,0 +1,431 @@
+{
+ "id": "jensen-senate-dec-2026",
+ "comp": "JensenSenate",
+ "title": "Nvidia's CEO Faced the Senate. Here's What He Admitted.",
+ "ticker": "NVIDIA CEO JENSEN HUANG TESTIFIES BEFORE SENATE BANKING COMMITTEE  •  HUANG SAYS COMPUTERS WITH NVIDIA CHIPS ARE BEING SMUGGLED  •  NVIDIA SHARES −1.3%  •  ",
+ "date": "December 4, 2026",
+ "sources": [
+  {
+   "id": "aj",
+   "label": "Al Jazeera, Dec 3 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+  },
+  {
+   "id": "ap",
+   "label": "Associated Press (via ClickOnDetroit), Dec 4 2026",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/04/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor/"
+  },
+  {
+   "id": "senate",
+   "label": "U.S. Senate Banking Committee hearing video, Dec 3 2026 (public domain)",
+   "url": "https://commons.wikimedia.org/wiki/File:Protecting_America%E2%80%99s_AI_Advantage-_Oversight_of_U.S._Export_Controls_(3_Dec_2026_senate_hearing).webm"
+  }
+ ],
+ "credits": [
+  "Capitol footage: U.S. Army, \"Veterans Day- We Salute You!\" (2020), via Wikimedia Commons, public domain"
+ ],
+ "beats": [
+  {
+   "scene": "soundbite",
+   "source": "senate",
+   "clip": "sb_a",
+   "speaker": "SEN. ELIZABETH WARREN (D-MA)",
+   "quote": "You lied to the public and you lied to your investors.",
+   "text": ""
+  },
+  {
+   "scene": "soundbite",
+   "source": "senate",
+   "clip": "sb_b",
+   "speaker": "SEN. JOHN KENNEDY (R-LA) · HUANG ANSWERS",
+   "quote": "No red flags from our work with Megaspeed was ever raised.",
+   "text": ""
+  },
+  {
+   "scene": "soundbite",
+   "source": "senate",
+   "clip": "sb_c",
+   "speaker": "SEN. RUBEN GALLEGO (D-AZ)",
+   "quote": "You sold us out just to keep that stock market high.",
+   "text": ""
+  },
+  {
+   "scene": "hearing",
+   "source": "aj",
+   "text": "The man behind the chips powering the A.I. boom just faced the U.S. Senate. Nvidia CEO Jensen Huang testified for more than three hours on Thursday.",
+   "props": {
+    "video": "jensen-senate-dec-2026/capitol.mp4",
+    "kicker": "SENATE HEARING · DEC 3",
+    "name": "JENSEN HUANG",
+    "role": "CEO, NVIDIA",
+    "hours": 3,
+    "cues": {
+     "senate": "senate",
+     "name": "jensen",
+     "hours": "three"
+    }
+   },
+   "headline": "NVIDIA CEO JENSEN HUANG FACES THE U.S. SENATE",
+   "media": [
+    {
+     "key": "hearing_wide",
+     "alt": [
+      "senate_hearing",
+      "us_capitol"
+     ],
+     "title": "SENATE BANKING COMMITTEE · DEC 3"
+    },
+    {
+     "key": "hearing_jensen_1",
+     "alt": [
+      "hearing_jensen_fleet",
+      "jensen_huang"
+     ],
+     "cue": "nvidia",
+     "title": "JENSEN HUANG · NVIDIA CEO"
+    }
+   ]
+  },
+  {
+   "scene": "timeline",
+   "source": "aj",
+   "text": "It capped a stunning few weeks. A scandal broke in late October. Huang resigned on November twelfth. Eleven days later, he was back in charge, after President Trump stepped in.",
+   "props": {
+    "kicker": "HOW WE GOT HERE",
+    "stamp": {
+     "cue": "trump",
+     "text": "TRUMP STEPPED IN"
+    },
+    "events": [
+     {
+      "cue": "october",
+      "date": "LATE OCT",
+      "label": "Scandal breaks"
+     },
+     {
+      "cue": "resigned",
+      "date": "NOV 12",
+      "label": "Huang resigns"
+     },
+     {
+      "cue": "eleven",
+      "date": "NOV 23",
+      "label": "Back as CEO"
+     }
+    ]
+   },
+   "headline": "RESIGNED, THEN BACK IN 11 DAYS",
+   "media": [
+    {
+     "key": "jensen_huang_2",
+     "alt": [
+      "jensen_huang"
+     ],
+     "title": "JENSEN HUANG"
+    },
+    {
+     "key": "nvidia_hq",
+     "cue": "eleven",
+     "title": "NVIDIA HQ · SANTA CLARA"
+    },
+    {
+     "key": "donald_trump",
+     "cue": "president",
+     "title": "PRESIDENT DONALD TRUMP"
+    }
+   ]
+  },
+  {
+   "scene": "soundbite",
+   "source": "senate",
+   "clip": "sb_d",
+   "speaker": "SEN. MARK WARNER (D-VA) · HUANG ANSWERS",
+   "quote": "I did not, sir.",
+   "text": "",
+   "headline": "WARNER ON TRUMP FAMILY AS NVIDIA INVESTORS — HUANG: “I DID NOT, SIR.”"
+  },
+  {
+   "scene": "network",
+   "source": "ap",
+   "text": "At the center is Megaspeed, a Singapore company under U.S. investigation for allegedly diverting Nvidia chips to China. One of its senior executives, Alice Huang, had a relationship with Jensen Huang. Reports link her to Chinese intelligence. China rejects that.",
+   "props": {
+    "cues": {
+     "company": "megaspeed",
+     "probe": "investigation",
+     "flow": "diverting",
+     "alice": "alice",
+     "link": "relationship",
+     "reports": "reports",
+     "denies": "rejects"
+    }
+   },
+   "headline": "MEGASPEED PROBE: WERE NVIDIA CHIPS DIVERTED TO CHINA?",
+   "media": [
+    {
+     "key": "singapore_skyline",
+     "title": "SINGAPORE"
+    },
+    {
+     "key": "flag_china",
+     "cue": "china",
+     "title": "CHINA",
+     "fit": "contain",
+     "bg": "#DE2910"
+    },
+    {
+     "key": "jensen_huang",
+     "cue": "relationship",
+     "title": "JENSEN HUANG · NVIDIA CEO"
+    },
+    {
+     "key": "flag_china",
+     "cue": "reports",
+     "title": "CHINA REJECTS THE CLAIM",
+     "fit": "contain",
+     "bg": "#DE2910"
+    }
+   ]
+  },
+  {
+   "scene": "soundbite",
+   "source": "senate",
+   "clip": "sb_e",
+   "speaker": "SEN. JOHN KENNEDY (R-LA)",
+   "quote": "…who's buying billions of dollars worth of Nvidia chips and technology.",
+   "text": "",
+   "tag": "SENATOR'S ALLEGATION"
+  },
+  {
+   "scene": "quote",
+   "source": "aj",
+   "captions": false,
+   "text": "In front of the committee, Huang made a striking admission. Regretfully, I do believe that computers are being smuggled with our chips in it.",
+   "props": {
+    "kicker": "THE ADMISSION",
+    "speaker": "JENSEN HUANG",
+    "role": "Nvidia CEO, Senate Banking Committee",
+    "quote": "Regretfully, I do believe that computers are being smuggled with our chips in it."
+   },
+   "headline": "HUANG: CHIPS ARE BEING SMUGGLED",
+   "media": [
+    {
+     "key": "smuggled",
+     "alt": [
+      "hearing_jensen_1",
+      "jensen_huang"
+     ],
+     "title": "HUANG TESTIFIES · DEC 3"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "aj",
+   "captions": false,
+   "text": "But he said Nvidia's own checks found no evidence that Megaspeed diverted chips. And on Alice Huang, he was firm. I never provided sensitive or confidential information to her.",
+   "props": {
+    "kicker": "THE DENIAL",
+    "speaker": "JENSEN HUANG",
+    "role": "Nvidia CEO, Senate Banking Committee",
+    "quote": "I never provided sensitive or confidential information to her.",
+    "notes": [
+     {
+      "cue": "evidence",
+      "text": "Nvidia's own review: no evidence Megaspeed diverted chips"
+     }
+    ]
+   },
+   "headline": "HUANG DENIES SHARING SECRETS",
+   "media": [
+    {
+     "key": "nvidia_chip",
+     "title": "NVIDIA GPU"
+    },
+    {
+     "key": "confidential",
+     "alt": [
+      "hearing_jensen_2",
+      "hearing_jensen_1",
+      "jensen_huang"
+     ],
+     "cue": "alice",
+     "title": "HUANG TESTIFIES · DEC 3"
+    }
+   ]
+  },
+  {
+   "scene": "senators",
+   "source": "aj",
+   "text": "Senators from both parties pushed back. Chairman Tim Scott warned that profit will never come before patriotism. Elizabeth Warren pointed to a twenty-five million dollar Nvidia donation to Trump's White House ballroom, made shortly before some chip sales to China were approved.",
+   "props": {
+    "kicker": "BOTH PARTIES PUSH BACK",
+    "panels": [
+     {
+      "cue": "tim",
+      "name": "SEN. TIM SCOTT",
+      "tag": "R-SC · Committee Chair",
+      "color": "red",
+      "quote": "Profit will never come before patriotism.",
+      "quoteCue": "profit",
+      "photo": "tim_scott"
+     },
+     {
+      "cue": "elizabeth",
+      "name": "SEN. ELIZABETH WARREN",
+      "tag": "D-MA · Ranking Democrat",
+      "color": "navy",
+      "money": 25,
+      "moneyCue": "twenty",
+      "moneyLabel": "Nvidia donation to Trump's White House ballroom",
+      "noteCue": "shortly",
+      "note": "…shortly before some chip sales to China were approved",
+      "photo": "elizabeth_warren"
+     }
+    ]
+   },
+   "headline": "SENATORS FROM BOTH PARTIES PUSH BACK",
+   "media": [
+    {
+     "key": "hearing_wide",
+     "alt": [
+      "senate_hearing"
+     ],
+     "title": "SENATE BANKING COMMITTEE"
+    },
+    {
+     "key": "hearing_scott",
+     "alt": [
+      "tim_scott"
+     ],
+     "cue": "tim",
+     "title": "SEN. TIM SCOTT (R-SC)"
+    },
+    {
+     "key": "hearing_warren",
+     "alt": [
+      "elizabeth_warren"
+     ],
+     "cue": "elizabeth",
+     "title": "SEN. ELIZABETH WARREN (D-MA)"
+    }
+   ]
+  },
+  {
+   "scene": "market",
+   "source": "aj",
+   "text": "Investors are nervous. Nvidia shares slipped one point three percent on Thursday. And the company has lost more than one trillion dollars in market value from its peak this year.",
+   "props": {
+    "kicker": "WALL STREET REACTS",
+    "pct": -1.3,
+    "pctCue": "slipped",
+    "lossCue": "trillion"
+   },
+   "headline": "NVIDIA SHARES SLIP; $1 TRILLION+ OFF PEAK",
+   "media": [
+    {
+     "key": "nvidia_logo",
+     "title": "NVIDIA (NASDAQ: NVDA)",
+     "fit": "contain",
+     "bg": "#FFFFFF"
+    },
+    {
+     "key": "nvidia_hq",
+     "cue": "company",
+     "title": "NVIDIA HQ · SANTA CLARA"
+    }
+   ]
+  },
+  {
+   "scene": "checklist",
+   "source": "aj",
+   "text": "Huang promised changes. A new chief compliance officer, a board committee on national security, and technology to track Nvidia chips.",
+   "props": {
+    "kicker": "HUANG'S PROMISES",
+    "items": [
+     {
+      "cue": "chief",
+      "text": "New chief compliance officer"
+     },
+     {
+      "cue": "board",
+      "text": "Board committee on national security & export controls"
+     },
+     {
+      "cue": "technology",
+      "text": "Technology to track Nvidia chips"
+     }
+    ]
+   },
+   "headline": "HUANG PROMISES NEW SAFEGUARDS",
+   "media": [
+    {
+     "key": "nvidia_chip",
+     "title": "NVIDIA GPU"
+    },
+    {
+     "key": "sorry",
+     "alt": [
+      "hearing_jensen_fleet",
+      "hearing_jensen_2",
+      "jensen_huang"
+     ],
+     "cue": "technology",
+     "title": "HUANG TESTIFIES · DEC 3"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "source": "ap",
+   "text": "But this is far from over. Lawmakers want new chip export laws passed by the end of the year. In January, Democrats take control of Congress. And Senate Democratic leader Chuck Schumer says today is just the start.",
+   "props": {
+    "kicker": "WHAT COMES NEXT",
+    "cards": [
+     {
+      "cue": "lawmakers",
+      "date": "BY DEC 31",
+      "title": "Chip export bills",
+      "sub": "Chip Security Act · AI Overwatch Act"
+     },
+     {
+      "cue": "january",
+      "date": "JAN 2027",
+      "title": "Democrats control Congress",
+      "sub": "More hearings expected"
+     }
+    ],
+    "quote": {
+     "cue": "today",
+     "text": "Today is just the start.",
+     "by": "Sen. Chuck Schumer, Senate Democratic leader"
+    }
+   },
+   "headline": "WHAT COMES NEXT FOR NVIDIA IN WASHINGTON",
+   "media": [
+    {
+     "key": "us_capitol",
+     "title": "U.S. CAPITOL"
+    },
+    {
+     "key": "chuck_schumer",
+     "cue": "chuck",
+     "title": "SEN. CHUCK SCHUMER (D-NY)"
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, so you don't miss what happens next.",
+   "props": {}
+  }
+ ],
+ "assets": [
+  {
+   "path": "jensen-senate-dec-2026/capitol.mp4",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_96224000_20-QizFJowgDBpe0LDDZMHup3yhDNBBew.mp4",
+   "note": "Find Any Footage shot 700969 (public domain). Link valid until 2026-12-12."
+  }
+ ],
+ "layout": "broadcast"
+}

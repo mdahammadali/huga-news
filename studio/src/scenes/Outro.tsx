@@ -6,7 +6,7 @@ import {PaperBackdrop, PaperPiece} from '../lib/paper';
 import {Camera} from '../brand/Brand';
 import {SceneProps} from './common';
 
-export const Outro: React.FC<SceneProps & {sources: {label: string}[]}> = ({dur, words, sources}) => {
+export const Outro: React.FC<SceneProps & {sources: {label: string}[]; credits?: string[]}> = ({dur, words, sources, credits}) => {
   const f = useCurrentFrame();
   const tSub = wordFrame(words, /subscribe/, 40);
   const press = f > tSub + 10 && f < tSub + 16 ? 0.92 : 1;
@@ -33,6 +33,7 @@ export const Outro: React.FC<SceneProps & {sources: {label: string}[]}> = ({dur,
       )}
       <div style={{position: 'absolute', left: 60, right: 60, bottom: 30, fontFamily: F.body, fontSize: 20, color: 'rgba(255,255,255,.85)', textAlign: 'center'}}>
         Sources: {sources.map((s) => s.label).join(' · ')}
+        {credits && credits.length > 0 && <div style={{fontSize: 16, marginTop: 4, opacity: 0.8}}>{credits.join(' · ')}</div>}
       </div>
     </Camera>
   );

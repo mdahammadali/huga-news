@@ -31,6 +31,23 @@ npx remotion render src/index.ts NewsPreview out/preview.mp4
 Kokoro model files: `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the
 [kokoro-onnx releases](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0).
 
+### Exact word timing (recommended)
+Every on-screen element is cued to the word that introduces it. `pip install faster-whisper` once; `tts.py`
+then transcribes each clip (model `WHISPER_MODEL`, default `base.en`, CPU) and maps the real word times onto
+the script. Without it the times are estimated from text length. Set `WORD_SYNC=off` to skip.
+
+### Story footage
+`python scripts/assets.py content/<id>/script.json` downloads the clips listed under `"assets"` into `public/`.
+
+### Jensen Huang Senate hearing (Dec 2026)
+```bash
+python scripts/assets.py content/jensen-senate-dec-2026/script.json
+python scripts/tts.py content/jensen-senate-dec-2026/script.json
+npx remotion render src/index.ts JensenSenate out/jensen-senate.mp4
+```
+Scene kit for new stories (`src/scenes/kit`): `hearing`, `timeline`, `network`, `quote` (quote words appear as
+they are spoken; set `"captions": false` on the beat), `senators`, `market`, `checklist`, `next`.
+
 On machines without Remotion's Chrome download, set `REMOTION_CHROME=/path/to/chrome`.
 
 ## Render in the cloud with your keys (GitHub Actions)

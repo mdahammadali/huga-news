@@ -13,18 +13,31 @@ import {Compare} from './scenes/Compare';
 import {Claims} from './scenes/Claims';
 import {Fed} from './scenes/Fed';
 import {Outro} from './scenes/Outro';
+import {Hearing} from './scenes/kit/Hearing';
+import {Timeline} from './scenes/kit/Timeline';
+import {Network} from './scenes/kit/Network';
+import {Quote} from './scenes/kit/Quote';
+import {Senators} from './scenes/kit/Senators';
+import {Market} from './scenes/kit/Market';
+import {Checklist} from './scenes/kit/Checklist';
+import {Next} from './scenes/kit/Next';
+import {BroadcastVideo} from './BroadcastVideo';
 
 export type Story = {
   id: string;
   title: string;
   ticker: string;
   sources: {id: string; label: string; url: string}[];
-  beats: {scene: string; source: string | null; text: string; props: any}[];
+  credits?: string[];
+  layout?: 'paper' | 'broadcast';
+  beats: {scene: string; source: string | null; text: string; props: any; captions?: boolean}[];
 };
 
 const SCENES: Record<string, React.FC<SceneProps & any>> = {
   hook: Hook, evidence: Evidence, rate: Rate, workforce: Workforce,
   compare: Compare, claims: Claims, fed: Fed, outro: Outro,
+  hearing: Hearing, timeline: Timeline, network: Network, quote: Quote,
+  senators: Senators, market: Market, checklist: Checklist, next: Next,
 };
 
 const WIPE = 14;
@@ -32,6 +45,7 @@ const WIPE = 14;
 export const NewsVideo: React.FC<{story: Story; timings: Timings}> = ({story, timings}) => {
   loadFonts();
   const {fps} = useVideoConfig();
+  if (story.layout === 'broadcast') return <BroadcastVideo story={story} timings={timings} scenes={SCENES} />;
   const {slots} = buildTimeline(timings);
   const outroFrom = slots[slots.length - 1].from;
   return (
@@ -42,13 +56,13 @@ export const NewsVideo: React.FC<{story: Story; timings: Timings}> = ({story, ti
         const src = story.sources.find((x) => x.id === beat.source);
         return (
           <Sequence key={i} from={s.from} durationInFrames={s.dur} name={`${i} ${beat.scene}`}>
-            <Scene dur={s.dur} words={s.words} props={beat.props} fps={fps} sources={story.sources} />
+            <Scene dur={s.dur} words={s.words} props={beat.props} fps={fps} sources={story.sources} credits={story.credits} />
             {s.audio && (
               <Sequence from={s.audioAt}>
                 <Audio src={staticFile(s.audio)} />
               </Sequence>
             )}
-            {beat.scene !== 'outro' && <Captions words={s.words} fps={fps} />}
+            {beat.scene !== 'outro' && beat.captions !== false && <Captions words={s.words} fps={fps} />}
             {beat.scene !== 'outro' && <SourceTag label={src ? src.label.split(' (')[0].split(',')[0] : null} />}
           </Sequence>
         );

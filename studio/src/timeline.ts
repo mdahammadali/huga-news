@@ -4,7 +4,7 @@ import {Word} from './lib/motion';
 export type Timings = {
   provider: string;
   audio?: string; // single narration file (e.g. uploaded from openai.fm), word times absolute
-  beats: {audio?: string; start?: number; duration: number; words: Word[]}[];
+  beats: {audio?: string; clip?: string; start?: number; duration: number; words: Word[]}[];
 };
 
 /** One scene on the timeline. Word times are seconds from the slot's first frame. */
@@ -31,7 +31,7 @@ export const buildTimeline = (t: Timings): {slots: Slot[]; total: number} => {
     let cur = 0;
     t.beats.forEach((b, i) => {
       const audioAt = i === 0 ? LEAD : 0;
-      const dur = audioAt + Math.ceil(b.duration * FPS) + GAP + (i === t.beats.length - 1 ? TAIL : 0);
+      const dur = audioAt + Math.ceil(b.duration * FPS) + (b.clip ? 2 : GAP) + (i === t.beats.length - 1 ? TAIL : 0);
       slots.push({from: cur, dur, audio: b.audio, audioAt, words: shiftWords(b.words, audioAt / FPS)});
       cur += dur;
     });

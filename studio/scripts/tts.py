@@ -37,6 +37,57 @@ def estimate_words(text, dur):
     return out
 
 
+_WHISPER = None
+
+
+def whisper_words(path, text):
+    """Real word timings: transcribe the clip with faster-whisper (if installed) and map the
+    recognised words back onto the script words. Returns None when unavailable."""
+    global _WHISPER
+    if os.environ.get("WORD_SYNC", "whisper") != "whisper":
+        return None
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        return None
+    import difflib
+    if _WHISPER is None:
+        _WHISPER = WhisperModel(os.environ.get("WHISPER_MODEL", "base.en"), device="cpu", compute_type="int8")
+    segs, _ = _WHISPER.transcribe(str(path), word_timestamps=True, language="en", beam_size=5,
+                                  initial_prompt=text, vad_filter=False)
+    rec = [w for s in segs for w in (s.words or [])]
+    if not rec:
+        return None
+    norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    script = text.split()
+    a, b = [norm(w) for w in script], [norm(w.word) for w in rec]
+    times = [None] * len(script)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            r = rec[blk.b + k]
+            times[blk.a + k] = (r.start, r.end)
+    known = [i for i, t in enumerate(times) if t]
+    if len(known) < max(2, len(script) // 3):
+        return None
+    dur = wav_duration(path)
+    # fill unmatched words by spreading them between their matched neighbours
+    i = 0
+    while i < len(script):
+        if times[i]:
+            i += 1
+            continue
+        j = i
+        while j < len(script) and not times[j]:
+            j += 1
+        lo = times[i - 1][1] if i > 0 else 0.05
+        hi = times[j][0] if j < len(script) else dur - 0.05
+        step = max(hi - lo, 0.05) / (j - i)
+        for k in range(i, j):
+            times[k] = (lo + (k - i) * step, lo + (k - i + 1) * step)
+        i = j
+    return [{"word": w, "start": round(t[0], 3), "end": round(t[1], 3)} for w, t in zip(script, times)]
+
+
 def kokoro_beats(beats, outdir, voice):
     """Kokoro via kokoro-onnx. Model files: KOKORO_MODEL / KOKORO_VOICES env vars
     (download from github.com/thewh1teagle/kokoro-onnx releases, model-files-v1.0)."""
@@ -320,20 +371,25 @@ def main():
     sid = story["id"]
     outdir = ROOT / "public" / sid
     outdir.mkdir(parents=True, exist_ok=True)
+    from soundbites import is_soundbite, merge
+    voiced = [b for b in story["beats"] if not is_soundbite(b)]
     if a.provider == "auto":
-        used, res = run_auto(story["beats"], outdir)
+        used, res = run_auto(voiced, outdir)
     else:
         _, _, default_voice = PROVIDERS[a.provider]
         used = a.provider
-        res = produce(used, story["beats"], outdir, a.voice or os.environ.get(f"{used.upper()}_VOICE") or default_voice)
+        res = produce(used, voiced, outdir, a.voice or os.environ.get(f"{used.upper()}_VOICE") or default_voice)
     beats = []
-    for b, (p, words) in zip(story["beats"], res):
+    for b, (p, words) in zip(voiced, res):
         dur = wav_duration(p)
         beats.append({"audio": f"{sid}/{p.name}", "duration": round(dur, 3),
-                      "words": words or estimate_words(b["text"], dur)})
+                      "words": words or whisper_words(p, b["text"]) or estimate_words(b["text"], dur)})
     gen = ROOT / "src" / "generated"
     gen.mkdir(parents=True, exist_ok=True)
+    beats = merge(story, beats)
     (gen / f"{sid}.json").write_text(json.dumps({"provider": used, "beats": beats}, indent=1), encoding="utf-8")
+    synced = "whisper" if _WHISPER is not None else "estimated"
+    print(f"word timings: {synced}")
     print(f"{used}: {len(beats)} beats, {sum(b['duration'] for b in beats):.1f}s total")
 
 

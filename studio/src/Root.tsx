@@ -1,23 +1,29 @@
 import React from 'react';
-import {Composition} from 'remotion';
+import {Composition, Still} from 'remotion';
+import {JensenThumb} from './Thumbnail';
 import {FPS, H, W} from './theme';
 import {NewsVideo, Story} from './NewsVideo';
 import {Timings, buildTimeline} from './timeline';
-import story from '../content/jobs-nov-2026/script.json';
-import timings from './generated/jobs-nov-2026.json';
+import jobs from '../content/jobs-nov-2026/script.json';
+import jobsT from './generated/jobs-nov-2026.json';
+import jensen from '../content/jensen-senate-dec-2026/script.json';
+import jensenT from './generated/jensen-senate-dec-2026.json';
 
-export const Root: React.FC = () => {
-  const t = timings as Timings;
-  const {total} = buildTimeline(t);
-  return (
-    <Composition
-      id="NewsPreview"
-      component={NewsVideo as any}
-      durationInFrames={total}
-      fps={FPS}
-      width={W}
-      height={H}
-      defaultProps={{story: story as Story, timings: t}}
-    />
-  );
-};
+// One entry per story: [composition id, script, timings from scripts/tts.py]
+const STORIES: [string, unknown, unknown][] = [
+  ['NewsPreview', jobs, jobsT],
+  ['JensenSenate', jensen, jensenT],
+];
+
+export const Root: React.FC = () => (
+  <>
+    {STORIES.map(([id, story, timings]) => {
+      const t = timings as Timings;
+      return (
+        <Composition key={id} id={id} component={NewsVideo as any} durationInFrames={buildTimeline(t).total}
+          fps={FPS} width={W} height={H} defaultProps={{story: story as Story, timings: t}} />
+      );
+    })}
+    <Still id="JensenThumb" component={JensenThumb} width={1280} height={720} />
+  </>
+);

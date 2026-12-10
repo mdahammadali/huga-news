@@ -1,0 +1,1545 @@
+{
+ "provider": "kokoro",
+ "beats": [
+  {
+   "clip": "sb_a",
+   "duration": 5.0,
+   "words": []
+  },
+  {
+   "clip": "sb_b",
+   "duration": 6.0,
+   "words": []
+  },
+  {
+   "clip": "sb_c",
+   "duration": 5.0,
+   "words": []
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_0.wav",
+   "duration": 11.605,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.05,
+     "end": 0.338
+    },
+    {
+     "word": "man",
+     "start": 0.338,
+     "end": 0.626
+    },
+    {
+     "word": "behind",
+     "start": 0.626,
+     "end": 1.086
+    },
+    {
+     "word": "the",
+     "start": 1.086,
+     "end": 1.374
+    },
+    {
+     "word": "chips",
+     "start": 1.374,
+     "end": 1.777
+    },
+    {
+     "word": "powering",
+     "start": 1.777,
+     "end": 2.353
+    },
+    {
+     "word": "the",
+     "start": 2.353,
+     "end": 2.64
+    },
+    {
+     "word": "A.I.",
+     "start": 2.64,
+     "end": 3.331
+    },
+    {
+     "word": "boom",
+     "start": 3.331,
+     "end": 3.677
+    },
+    {
+     "word": "just",
+     "start": 3.677,
+     "end": 4.022
+    },
+    {
+     "word": "faced",
+     "start": 4.022,
+     "end": 4.425
+    },
+    {
+     "word": "the",
+     "start": 4.425,
+     "end": 4.713
+    },
+    {
+     "word": "U.S.",
+     "start": 4.713,
+     "end": 5.403
+    },
+    {
+     "word": "Senate.",
+     "start": 5.403,
+     "end": 6.267
+    },
+    {
+     "word": "Nvidia",
+     "start": 6.267,
+     "end": 6.727
+    },
+    {
+     "word": "CEO",
+     "start": 6.727,
+     "end": 7.015
+    },
+    {
+     "word": "Jensen",
+     "start": 7.015,
+     "end": 7.476
+    },
+    {
+     "word": "Huang",
+     "start": 7.476,
+     "end": 7.879
+    },
+    {
+     "word": "testified",
+     "start": 7.879,
+     "end": 8.512
+    },
+    {
+     "word": "for",
+     "start": 8.512,
+     "end": 8.8
+    },
+    {
+     "word": "more",
+     "start": 8.8,
+     "end": 9.145
+    },
+    {
+     "word": "than",
+     "start": 9.145,
+     "end": 9.491
+    },
+    {
+     "word": "three",
+     "start": 9.491,
+     "end": 9.894
+    },
+    {
+     "word": "hours",
+     "start": 9.894,
+     "end": 10.296
+    },
+    {
+     "word": "on",
+     "start": 10.296,
+     "end": 10.527
+    },
+    {
+     "word": "Thursday.",
+     "start": 10.527,
+     "end": 11.505
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_1.wav",
+   "duration": 11.883,
+   "words": [
+    {
+     "word": "It",
+     "start": 0.05,
+     "end": 0.243
+    },
+    {
+     "word": "capped",
+     "start": 0.243,
+     "end": 0.629
+    },
+    {
+     "word": "a",
+     "start": 0.629,
+     "end": 0.774
+    },
+    {
+     "word": "stunning",
+     "start": 0.774,
+     "end": 1.257
+    },
+    {
+     "word": "few",
+     "start": 1.257,
+     "end": 1.498
+    },
+    {
+     "word": "weeks.",
+     "start": 1.498,
+     "end": 2.174
+    },
+    {
+     "word": "A",
+     "start": 2.174,
+     "end": 2.319
+    },
+    {
+     "word": "scandal",
+     "start": 2.319,
+     "end": 2.754
+    },
+    {
+     "word": "broke",
+     "start": 2.754,
+     "end": 3.092
+    },
+    {
+     "word": "in",
+     "start": 3.092,
+     "end": 3.285
+    },
+    {
+     "word": "late",
+     "start": 3.285,
+     "end": 3.575
+    },
+    {
+     "word": "October.",
+     "start": 3.575,
+     "end": 4.347
+    },
+    {
+     "word": "Huang",
+     "start": 4.347,
+     "end": 4.685
+    },
+    {
+     "word": "resigned",
+     "start": 4.685,
+     "end": 5.168
+    },
+    {
+     "word": "on",
+     "start": 5.168,
+     "end": 5.361
+    },
+    {
+     "word": "November",
+     "start": 5.361,
+     "end": 5.844
+    },
+    {
+     "word": "twelfth.",
+     "start": 5.844,
+     "end": 6.616
+    },
+    {
+     "word": "Eleven",
+     "start": 6.616,
+     "end": 7.003
+    },
+    {
+     "word": "days",
+     "start": 7.003,
+     "end": 7.292
+    },
+    {
+     "word": "later,",
+     "start": 7.292,
+     "end": 7.968
+    },
+    {
+     "word": "he",
+     "start": 7.968,
+     "end": 8.161
+    },
+    {
+     "word": "was",
+     "start": 8.161,
+     "end": 8.403
+    },
+    {
+     "word": "back",
+     "start": 8.403,
+     "end": 8.693
+    },
+    {
+     "word": "in",
+     "start": 8.693,
+     "end": 8.886
+    },
+    {
+     "word": "charge,",
+     "start": 8.886,
+     "end": 9.61
+    },
+    {
+     "word": "after",
+     "start": 9.61,
+     "end": 9.948
+    },
+    {
+     "word": "President",
+     "start": 9.948,
+     "end": 10.479
+    },
+    {
+     "word": "Trump",
+     "start": 10.479,
+     "end": 10.817
+    },
+    {
+     "word": "stepped",
+     "start": 10.817,
+     "end": 11.252
+    },
+    {
+     "word": "in.",
+     "start": 11.252,
+     "end": 11.783
+    }
+   ]
+  },
+  {
+   "clip": "sb_d",
+   "duration": 4.0,
+   "words": []
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_2.wav",
+   "duration": 19.435,
+   "words": [
+    {
+     "word": "At",
+     "start": 0.05,
+     "end": 0.27
+    },
+    {
+     "word": "the",
+     "start": 0.27,
+     "end": 0.544
+    },
+    {
+     "word": "center",
+     "start": 0.544,
+     "end": 0.984
+    },
+    {
+     "word": "is",
+     "start": 0.984,
+     "end": 1.204
+    },
+    {
+     "word": "Megaspeed,",
+     "start": 1.204,
+     "end": 2.193
+    },
+    {
+     "word": "a",
+     "start": 2.193,
+     "end": 2.358
+    },
+    {
+     "word": "Singapore",
+     "start": 2.358,
+     "end": 2.962
+    },
+    {
+     "word": "company",
+     "start": 2.962,
+     "end": 3.456
+    },
+    {
+     "word": "under",
+     "start": 3.456,
+     "end": 3.841
+    },
+    {
+     "word": "U.S.",
+     "start": 3.841,
+     "end": 4.5
+    },
+    {
+     "word": "investigation",
+     "start": 4.5,
+     "end": 5.324
+    },
+    {
+     "word": "for",
+     "start": 5.324,
+     "end": 5.599
+    },
+    {
+     "word": "allegedly",
+     "start": 5.599,
+     "end": 6.204
+    },
+    {
+     "word": "diverting",
+     "start": 6.204,
+     "end": 6.808
+    },
+    {
+     "word": "Nvidia",
+     "start": 6.808,
+     "end": 7.247
+    },
+    {
+     "word": "chips",
+     "start": 7.247,
+     "end": 7.632
+    },
+    {
+     "word": "to",
+     "start": 7.632,
+     "end": 7.852
+    },
+    {
+     "word": "China.",
+     "start": 7.852,
+     "end": 8.621
+    },
+    {
+     "word": "One",
+     "start": 8.621,
+     "end": 8.896
+    },
+    {
+     "word": "of",
+     "start": 8.896,
+     "end": 9.115
+    },
+    {
+     "word": "its",
+     "start": 9.115,
+     "end": 9.39
+    },
+    {
+     "word": "senior",
+     "start": 9.39,
+     "end": 9.83
+    },
+    {
+     "word": "executives,",
+     "start": 9.83,
+     "end": 10.874
+    },
+    {
+     "word": "Alice",
+     "start": 10.874,
+     "end": 11.258
+    },
+    {
+     "word": "Huang,",
+     "start": 11.258,
+     "end": 12.027
+    },
+    {
+     "word": "had",
+     "start": 12.027,
+     "end": 12.302
+    },
+    {
+     "word": "a",
+     "start": 12.302,
+     "end": 12.467
+    },
+    {
+     "word": "relationship",
+     "start": 12.467,
+     "end": 13.236
+    },
+    {
+     "word": "with",
+     "start": 13.236,
+     "end": 13.566
+    },
+    {
+     "word": "Jensen",
+     "start": 13.566,
+     "end": 14.005
+    },
+    {
+     "word": "Huang.",
+     "start": 14.005,
+     "end": 14.774
+    },
+    {
+     "word": "Reports",
+     "start": 14.774,
+     "end": 15.269
+    },
+    {
+     "word": "link",
+     "start": 15.269,
+     "end": 15.599
+    },
+    {
+     "word": "her",
+     "start": 15.599,
+     "end": 15.873
+    },
+    {
+     "word": "to",
+     "start": 15.873,
+     "end": 16.093
+    },
+    {
+     "word": "Chinese",
+     "start": 16.093,
+     "end": 16.588
+    },
+    {
+     "word": "intelligence.",
+     "start": 16.588,
+     "end": 17.741
+    },
+    {
+     "word": "China",
+     "start": 17.741,
+     "end": 18.126
+    },
+    {
+     "word": "rejects",
+     "start": 18.126,
+     "end": 18.62
+    },
+    {
+     "word": "that.",
+     "start": 18.62,
+     "end": 19.335
+    }
+   ]
+  },
+  {
+   "clip": "sb_e",
+   "duration": 9.0,
+   "words": []
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_3.wav",
+   "duration": 8.427,
+   "words": [
+    {
+     "word": "In",
+     "start": 0.05,
+     "end": 0.224
+    },
+    {
+     "word": "front",
+     "start": 0.224,
+     "end": 0.529
+    },
+    {
+     "word": "of",
+     "start": 0.529,
+     "end": 0.703
+    },
+    {
+     "word": "the",
+     "start": 0.703,
+     "end": 0.921
+    },
+    {
+     "word": "committee,",
+     "start": 0.921,
+     "end": 1.705
+    },
+    {
+     "word": "Huang",
+     "start": 1.705,
+     "end": 2.01
+    },
+    {
+     "word": "made",
+     "start": 2.01,
+     "end": 2.272
+    },
+    {
+     "word": "a",
+     "start": 2.272,
+     "end": 2.402
+    },
+    {
+     "word": "striking",
+     "start": 2.402,
+     "end": 2.838
+    },
+    {
+     "word": "admission.",
+     "start": 2.838,
+     "end": 3.622
+    },
+    {
+     "word": "Regretfully,",
+     "start": 3.622,
+     "end": 4.493
+    },
+    {
+     "word": "I",
+     "start": 4.493,
+     "end": 4.624
+    },
+    {
+     "word": "do",
+     "start": 4.624,
+     "end": 4.798
+    },
+    {
+     "word": "believe",
+     "start": 4.798,
+     "end": 5.19
+    },
+    {
+     "word": "that",
+     "start": 5.19,
+     "end": 5.452
+    },
+    {
+     "word": "computers",
+     "start": 5.452,
+     "end": 5.931
+    },
+    {
+     "word": "are",
+     "start": 5.931,
+     "end": 6.149
+    },
+    {
+     "word": "being",
+     "start": 6.149,
+     "end": 6.454
+    },
+    {
+     "word": "smuggled",
+     "start": 6.454,
+     "end": 6.889
+    },
+    {
+     "word": "with",
+     "start": 6.889,
+     "end": 7.151
+    },
+    {
+     "word": "our",
+     "start": 7.151,
+     "end": 7.368
+    },
+    {
+     "word": "chips",
+     "start": 7.368,
+     "end": 7.673
+    },
+    {
+     "word": "in",
+     "start": 7.673,
+     "end": 7.847
+    },
+    {
+     "word": "it.",
+     "start": 7.847,
+     "end": 8.327
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_4.wav",
+   "duration": 12.864,
+   "words": [
+    {
+     "word": "But",
+     "start": 0.05,
+     "end": 0.326
+    },
+    {
+     "word": "he",
+     "start": 0.326,
+     "end": 0.548
+    },
+    {
+     "word": "said",
+     "start": 0.548,
+     "end": 0.879
+    },
+    {
+     "word": "Nvidia's",
+     "start": 0.879,
+     "end": 1.432
+    },
+    {
+     "word": "own",
+     "start": 1.432,
+     "end": 1.708
+    },
+    {
+     "word": "checks",
+     "start": 1.708,
+     "end": 2.151
+    },
+    {
+     "word": "found",
+     "start": 2.151,
+     "end": 2.538
+    },
+    {
+     "word": "no",
+     "start": 2.538,
+     "end": 2.759
+    },
+    {
+     "word": "evidence",
+     "start": 2.759,
+     "end": 3.311
+    },
+    {
+     "word": "that",
+     "start": 3.311,
+     "end": 3.643
+    },
+    {
+     "word": "Megaspeed",
+     "start": 3.643,
+     "end": 4.251
+    },
+    {
+     "word": "diverted",
+     "start": 4.251,
+     "end": 4.804
+    },
+    {
+     "word": "chips.",
+     "start": 4.804,
+     "end": 5.578
+    },
+    {
+     "word": "And",
+     "start": 5.578,
+     "end": 5.854
+    },
+    {
+     "word": "on",
+     "start": 5.854,
+     "end": 6.075
+    },
+    {
+     "word": "Alice",
+     "start": 6.075,
+     "end": 6.462
+    },
+    {
+     "word": "Huang,",
+     "start": 6.462,
+     "end": 7.236
+    },
+    {
+     "word": "he",
+     "start": 7.236,
+     "end": 7.457
+    },
+    {
+     "word": "was",
+     "start": 7.457,
+     "end": 7.734
+    },
+    {
+     "word": "firm.",
+     "start": 7.734,
+     "end": 8.452
+    },
+    {
+     "word": "I",
+     "start": 8.452,
+     "end": 8.618
+    },
+    {
+     "word": "never",
+     "start": 8.618,
+     "end": 9.005
+    },
+    {
+     "word": "provided",
+     "start": 9.005,
+     "end": 9.558
+    },
+    {
+     "word": "sensitive",
+     "start": 9.558,
+     "end": 10.166
+    },
+    {
+     "word": "or",
+     "start": 10.166,
+     "end": 10.387
+    },
+    {
+     "word": "confidential",
+     "start": 10.387,
+     "end": 11.161
+    },
+    {
+     "word": "information",
+     "start": 11.161,
+     "end": 11.88
+    },
+    {
+     "word": "to",
+     "start": 11.88,
+     "end": 12.101
+    },
+    {
+     "word": "her.",
+     "start": 12.101,
+     "end": 12.764
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_5.wav",
+   "duration": 18.901,
+   "words": [
+    {
+     "word": "Senators",
+     "start": 0.05,
+     "end": 0.594
+    },
+    {
+     "word": "from",
+     "start": 0.594,
+     "end": 0.92
+    },
+    {
+     "word": "both",
+     "start": 0.92,
+     "end": 1.246
+    },
+    {
+     "word": "parties",
+     "start": 1.246,
+     "end": 1.735
+    },
+    {
+     "word": "pushed",
+     "start": 1.735,
+     "end": 2.17
+    },
+    {
+     "word": "back.",
+     "start": 2.17,
+     "end": 2.876
+    },
+    {
+     "word": "Chairman",
+     "start": 2.876,
+     "end": 3.42
+    },
+    {
+     "word": "Tim",
+     "start": 3.42,
+     "end": 3.692
+    },
+    {
+     "word": "Scott",
+     "start": 3.692,
+     "end": 4.072
+    },
+    {
+     "word": "warned",
+     "start": 4.072,
+     "end": 4.507
+    },
+    {
+     "word": "that",
+     "start": 4.507,
+     "end": 4.833
+    },
+    {
+     "word": "profit",
+     "start": 4.833,
+     "end": 5.268
+    },
+    {
+     "word": "will",
+     "start": 5.268,
+     "end": 5.594
+    },
+    {
+     "word": "never",
+     "start": 5.594,
+     "end": 5.974
+    },
+    {
+     "word": "come",
+     "start": 5.974,
+     "end": 6.3
+    },
+    {
+     "word": "before",
+     "start": 6.3,
+     "end": 6.735
+    },
+    {
+     "word": "patriotism.",
+     "start": 6.735,
+     "end": 7.768
+    },
+    {
+     "word": "Elizabeth",
+     "start": 7.768,
+     "end": 8.366
+    },
+    {
+     "word": "Warren",
+     "start": 8.366,
+     "end": 8.801
+    },
+    {
+     "word": "pointed",
+     "start": 8.801,
+     "end": 9.29
+    },
+    {
+     "word": "to",
+     "start": 9.29,
+     "end": 9.507
+    },
+    {
+     "word": "a",
+     "start": 9.507,
+     "end": 9.67
+    },
+    {
+     "word": "twenty-five",
+     "start": 9.67,
+     "end": 10.377
+    },
+    {
+     "word": "million",
+     "start": 10.377,
+     "end": 10.866
+    },
+    {
+     "word": "dollar",
+     "start": 10.866,
+     "end": 11.301
+    },
+    {
+     "word": "Nvidia",
+     "start": 11.301,
+     "end": 11.736
+    },
+    {
+     "word": "donation",
+     "start": 11.736,
+     "end": 12.279
+    },
+    {
+     "word": "to",
+     "start": 12.279,
+     "end": 12.497
+    },
+    {
+     "word": "Trump's",
+     "start": 12.497,
+     "end": 12.986
+    },
+    {
+     "word": "White",
+     "start": 12.986,
+     "end": 13.366
+    },
+    {
+     "word": "House",
+     "start": 13.366,
+     "end": 13.747
+    },
+    {
+     "word": "ballroom,",
+     "start": 13.747,
+     "end": 14.671
+    },
+    {
+     "word": "made",
+     "start": 14.671,
+     "end": 14.997
+    },
+    {
+     "word": "shortly",
+     "start": 14.997,
+     "end": 15.486
+    },
+    {
+     "word": "before",
+     "start": 15.486,
+     "end": 15.921
+    },
+    {
+     "word": "some",
+     "start": 15.921,
+     "end": 16.247
+    },
+    {
+     "word": "chip",
+     "start": 16.247,
+     "end": 16.573
+    },
+    {
+     "word": "sales",
+     "start": 16.573,
+     "end": 16.953
+    },
+    {
+     "word": "to",
+     "start": 16.953,
+     "end": 17.171
+    },
+    {
+     "word": "China",
+     "start": 17.171,
+     "end": 17.551
+    },
+    {
+     "word": "were",
+     "start": 17.551,
+     "end": 17.877
+    },
+    {
+     "word": "approved.",
+     "start": 17.877,
+     "end": 18.801
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_6.wav",
+   "duration": 11.733,
+   "words": [
+    {
+     "word": "Investors",
+     "start": 0.05,
+     "end": 0.611
+    },
+    {
+     "word": "are",
+     "start": 0.611,
+     "end": 0.866
+    },
+    {
+     "word": "nervous.",
+     "start": 0.866,
+     "end": 1.683
+    },
+    {
+     "word": "Nvidia",
+     "start": 1.683,
+     "end": 2.091
+    },
+    {
+     "word": "shares",
+     "start": 2.091,
+     "end": 2.499
+    },
+    {
+     "word": "slipped",
+     "start": 2.499,
+     "end": 2.959
+    },
+    {
+     "word": "one",
+     "start": 2.959,
+     "end": 3.214
+    },
+    {
+     "word": "point",
+     "start": 3.214,
+     "end": 3.571
+    },
+    {
+     "word": "three",
+     "start": 3.571,
+     "end": 3.928
+    },
+    {
+     "word": "percent",
+     "start": 3.928,
+     "end": 4.387
+    },
+    {
+     "word": "on",
+     "start": 4.387,
+     "end": 4.591
+    },
+    {
+     "word": "Thursday.",
+     "start": 4.591,
+     "end": 5.459
+    },
+    {
+     "word": "And",
+     "start": 5.459,
+     "end": 5.714
+    },
+    {
+     "word": "the",
+     "start": 5.714,
+     "end": 5.969
+    },
+    {
+     "word": "company",
+     "start": 5.969,
+     "end": 6.428
+    },
+    {
+     "word": "has",
+     "start": 6.428,
+     "end": 6.684
+    },
+    {
+     "word": "lost",
+     "start": 6.684,
+     "end": 6.99
+    },
+    {
+     "word": "more",
+     "start": 6.99,
+     "end": 7.296
+    },
+    {
+     "word": "than",
+     "start": 7.296,
+     "end": 7.602
+    },
+    {
+     "word": "one",
+     "start": 7.602,
+     "end": 7.857
+    },
+    {
+     "word": "trillion",
+     "start": 7.857,
+     "end": 8.368
+    },
+    {
+     "word": "dollars",
+     "start": 8.368,
+     "end": 8.827
+    },
+    {
+     "word": "in",
+     "start": 8.827,
+     "end": 9.031
+    },
+    {
+     "word": "market",
+     "start": 9.031,
+     "end": 9.439
+    },
+    {
+     "word": "value",
+     "start": 9.439,
+     "end": 9.796
+    },
+    {
+     "word": "from",
+     "start": 9.796,
+     "end": 10.102
+    },
+    {
+     "word": "its",
+     "start": 10.102,
+     "end": 10.358
+    },
+    {
+     "word": "peak",
+     "start": 10.358,
+     "end": 10.664
+    },
+    {
+     "word": "this",
+     "start": 10.664,
+     "end": 10.97
+    },
+    {
+     "word": "year.",
+     "start": 10.97,
+     "end": 11.633
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_7.wav",
+   "duration": 9.877,
+   "words": [
+    {
+     "word": "Huang",
+     "start": 0.05,
+     "end": 0.433
+    },
+    {
+     "word": "promised",
+     "start": 0.433,
+     "end": 0.979
+    },
+    {
+     "word": "changes.",
+     "start": 0.979,
+     "end": 1.853
+    },
+    {
+     "word": "A",
+     "start": 1.853,
+     "end": 2.017
+    },
+    {
+     "word": "new",
+     "start": 2.017,
+     "end": 2.291
+    },
+    {
+     "word": "chief",
+     "start": 2.291,
+     "end": 2.673
+    },
+    {
+     "word": "compliance",
+     "start": 2.673,
+     "end": 3.329
+    },
+    {
+     "word": "officer,",
+     "start": 3.329,
+     "end": 4.203
+    },
+    {
+     "word": "a",
+     "start": 4.203,
+     "end": 4.367
+    },
+    {
+     "word": "board",
+     "start": 4.367,
+     "end": 4.75
+    },
+    {
+     "word": "committee",
+     "start": 4.75,
+     "end": 5.351
+    },
+    {
+     "word": "on",
+     "start": 5.351,
+     "end": 5.569
+    },
+    {
+     "word": "national",
+     "start": 5.569,
+     "end": 6.116
+    },
+    {
+     "word": "security,",
+     "start": 6.116,
+     "end": 7.045
+    },
+    {
+     "word": "and",
+     "start": 7.045,
+     "end": 7.318
+    },
+    {
+     "word": "technology",
+     "start": 7.318,
+     "end": 7.974
+    },
+    {
+     "word": "to",
+     "start": 7.974,
+     "end": 8.193
+    },
+    {
+     "word": "track",
+     "start": 8.193,
+     "end": 8.575
+    },
+    {
+     "word": "Nvidia",
+     "start": 8.575,
+     "end": 9.012
+    },
+    {
+     "word": "chips.",
+     "start": 9.012,
+     "end": 9.777
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_8.wav",
+   "duration": 14.613,
+   "words": [
+    {
+     "word": "But",
+     "start": 0.05,
+     "end": 0.306
+    },
+    {
+     "word": "this",
+     "start": 0.306,
+     "end": 0.612
+    },
+    {
+     "word": "is",
+     "start": 0.612,
+     "end": 0.817
+    },
+    {
+     "word": "far",
+     "start": 0.817,
+     "end": 1.072
+    },
+    {
+     "word": "from",
+     "start": 1.072,
+     "end": 1.379
+    },
+    {
+     "word": "over.",
+     "start": 1.379,
+     "end": 2.043
+    },
+    {
+     "word": "Lawmakers",
+     "start": 2.043,
+     "end": 2.605
+    },
+    {
+     "word": "want",
+     "start": 2.605,
+     "end": 2.912
+    },
+    {
+     "word": "new",
+     "start": 2.912,
+     "end": 3.168
+    },
+    {
+     "word": "chip",
+     "start": 3.168,
+     "end": 3.474
+    },
+    {
+     "word": "export",
+     "start": 3.474,
+     "end": 3.883
+    },
+    {
+     "word": "laws",
+     "start": 3.883,
+     "end": 4.19
+    },
+    {
+     "word": "passed",
+     "start": 4.19,
+     "end": 4.599
+    },
+    {
+     "word": "by",
+     "start": 4.599,
+     "end": 4.803
+    },
+    {
+     "word": "the",
+     "start": 4.803,
+     "end": 5.059
+    },
+    {
+     "word": "end",
+     "start": 5.059,
+     "end": 5.314
+    },
+    {
+     "word": "of",
+     "start": 5.314,
+     "end": 5.518
+    },
+    {
+     "word": "the",
+     "start": 5.518,
+     "end": 5.774
+    },
+    {
+     "word": "year.",
+     "start": 5.774,
+     "end": 6.438
+    },
+    {
+     "word": "In",
+     "start": 6.438,
+     "end": 6.643
+    },
+    {
+     "word": "January,",
+     "start": 6.643,
+     "end": 7.461
+    },
+    {
+     "word": "Democrats",
+     "start": 7.461,
+     "end": 8.023
+    },
+    {
+     "word": "take",
+     "start": 8.023,
+     "end": 8.329
+    },
+    {
+     "word": "control",
+     "start": 8.329,
+     "end": 8.789
+    },
+    {
+     "word": "of",
+     "start": 8.789,
+     "end": 8.994
+    },
+    {
+     "word": "Congress.",
+     "start": 8.994,
+     "end": 9.863
+    },
+    {
+     "word": "And",
+     "start": 9.863,
+     "end": 10.118
+    },
+    {
+     "word": "Senate",
+     "start": 10.118,
+     "end": 10.527
+    },
+    {
+     "word": "Democratic",
+     "start": 10.527,
+     "end": 11.14
+    },
+    {
+     "word": "leader",
+     "start": 11.14,
+     "end": 11.549
+    },
+    {
+     "word": "Chuck",
+     "start": 11.549,
+     "end": 11.907
+    },
+    {
+     "word": "Schumer",
+     "start": 11.907,
+     "end": 12.367
+    },
+    {
+     "word": "says",
+     "start": 12.367,
+     "end": 12.673
+    },
+    {
+     "word": "today",
+     "start": 12.673,
+     "end": 13.031
+    },
+    {
+     "word": "is",
+     "start": 13.031,
+     "end": 13.236
+    },
+    {
+     "word": "just",
+     "start": 13.236,
+     "end": 13.542
+    },
+    {
+     "word": "the",
+     "start": 13.542,
+     "end": 13.798
+    },
+    {
+     "word": "start.",
+     "start": 13.798,
+     "end": 14.513
+    }
+   ]
+  },
+  {
+   "audio": "jensen-senate-dec-2026/beat_9.wav",
+   "duration": 4.203,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.05,
+     "end": 0.301
+    },
+    {
+     "word": "is",
+     "start": 0.301,
+     "end": 0.468
+    },
+    {
+     "word": "HUGA",
+     "start": 0.468,
+     "end": 0.718
+    },
+    {
+     "word": "News.",
+     "start": 0.718,
+     "end": 1.262
+    },
+    {
+     "word": "Subscribe,",
+     "start": 1.262,
+     "end": 2.014
+    },
+    {
+     "word": "so",
+     "start": 2.014,
+     "end": 2.181
+    },
+    {
+     "word": "you",
+     "start": 2.181,
+     "end": 2.39
+    },
+    {
+     "word": "don't",
+     "start": 2.39,
+     "end": 2.682
+    },
+    {
+     "word": "miss",
+     "start": 2.682,
+     "end": 2.933
+    },
+    {
+     "word": "what",
+     "start": 2.933,
+     "end": 3.184
+    },
+    {
+     "word": "happens",
+     "start": 3.184,
+     "end": 3.56
+    },
+    {
+     "word": "next.",
+     "start": 3.56,
+     "end": 4.103
+    }
+   ]
+  }
+ ]
+}
