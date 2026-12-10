@@ -1,0 +1,699 @@
+{
+ "id": "fed-hike-dec-2026-long",
+ "title": "Trump vs. The Fed: Why Rates Went UP While America Lost Jobs",
+ "ticker": "FED RAISES RATES TO 4%–4.25%  •  VOTE 12–0  •  TRUMP: FED TRYING TO 'KILL' ECONOMY  •  PRIME RATE NOW 7.25%  •  NEXT FED MEETING JAN 27  •  ",
+ "date": "December 10, 2026",
+ "sources": [
+  {
+   "id": "stocktitan",
+   "label": "StockTitan, Fed decision report, Dec 9 2026",
+   "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+  },
+  {
+   "id": "stocktitan-sep",
+   "label": "StockTitan, Fed decision report, Sep 16 2026",
+   "url": "https://www.stocktitan.net/articles/fed-rate-hike-september-16-2026"
+  },
+  {
+   "id": "foxpol",
+   "label": "Fox Business, Dec 9 2026",
+   "url": "https://www.foxbusiness.com/politics/trump-accuses-fed-trying-kill-economy-after-rate-hike-demands-rate-cuts"
+  },
+  {
+   "id": "fortune",
+   "label": "Fortune, Dec 9 2026",
+   "url": "https://fortune.com/2026/12/09/kevin-warsh-fed-reserve-chair-rate-hike-trump-email-natalie-harp/"
+  },
+  {
+   "id": "yahoo",
+   "label": "Yahoo Finance live coverage, Dec 9 2026",
+   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-trump-pushes-for-lower-interest-rates-ahead-of-feds-final-interest-rate-decision-of-2026-122045283.html"
+  },
+  {
+   "id": "atb",
+   "label": "ATB weekly market update, Dec 7 2026",
+   "url": "https://www.atb.com/wealth/good-advice/markets/weekly-market-update-december-7-2026/"
+  },
+  {
+   "id": "reuters",
+   "label": "Reuters (via GV Wire), Dec 4 2026",
+   "url": "https://gvwire.com/2026/12/04/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0/"
+  },
+  {
+   "id": "euronews",
+   "label": "Euronews, Jan 30 2026",
+   "url": "https://euronews.com/business/2026/01/30/trump-picks-warsh-for-fed-chair-testing-us-central-bank-independence"
+  },
+  {
+   "id": "markets",
+   "label": "The Company Chronicle, Dec 9 2026",
+   "url": "https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026"
+  },
+  {
+   "id": "sunday",
+   "label": "The Sunday Update, Dec 6 2026",
+   "url": "https://thesundayupdate.substack.com/p/the-sunday-update-december-6th-2026"
+  }
+ ],
+ "beats": [
+  {
+   "scene": "headline",
+   "source": "foxpol",
+   "text": "The Federal Reserve is doing everything possible to kill the potentially greatest economy in the history of America. That's President Trump, just hours after the Fed raised interest rates on Wednesday.",
+   "props": {
+    "kicker": "TRUMP ON TRUTH SOCIAL · DEC 9",
+    "outlet": "TRUTH SOCIAL",
+    "date": "DEC 9, 2026",
+    "headline": "“The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America.”",
+    "byline": "— President Donald Trump",
+    "stamp": "FURIOUS",
+    "stampAt": "president"
+   }
+  },
+  {
+   "scene": "rateup",
+   "source": "stocktitan",
+   "text": "The Fed lifted its key rate by a quarter point, to between four and four and a quarter percent. The vote was twelve to zero.",
+   "props": {
+    "kicker": "FED RATE DECISION · DEC 9",
+    "from": "3.75–4.00%",
+    "to": "4.00–4.25%",
+    "at": "quarter",
+    "toAt": "between",
+    "badge": "+0.25"
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "reuters",
+   "text": "And it happened just days after America learned it lost six thousand jobs in November.",
+   "props": {
+    "kicker": "NOVEMBER JOBS REPORT",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "JOBS IN NOVEMBER",
+      "value": -6000,
+      "color": "red",
+      "at": "lost",
+      "sub": "economists expected +90,000"
+     }
+    ],
+    "stamp": {
+     "text": "THE TWIST",
+     "at": "days",
+     "color": "navy"
+    }
+   }
+  },
+  {
+   "scene": "list",
+   "source": null,
+   "text": "So in this video: why the Fed raised rates while jobs are falling, why the president is furious, what it means for your mortgage and your credit card, and what could happen next.",
+   "props": {
+    "kicker": "IN THIS VIDEO",
+    "items": [
+     {
+      "text": "Why hike while jobs fall?",
+      "at": "why"
+     },
+     {
+      "text": "Trump vs. the Fed",
+      "at": "president"
+     },
+     {
+      "text": "Your mortgage & credit card",
+      "at": "mortgage"
+     },
+     {
+      "text": "What happens next",
+      "at": "next"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "timeline",
+   "source": "stocktitan-sep",
+   "text": "First, some quick background. Since December twenty twenty-five, the Fed's rate sat at three and a half to three and three quarters percent. In September, under new Chair Kevin Warsh, the Fed raised rates for the first time since twenty twenty-three. And now, a second hike.",
+   "props": {
+    "kicker": "HOW WE GOT HERE",
+    "items": [
+     {
+      "date": "DEC 2025",
+      "value": "3.50–3.75%",
+      "note": "holding",
+      "at": "since"
+     },
+     {
+      "date": "SEP 2026",
+      "value": "3.75–4.00%",
+      "note": "1st hike since 2023",
+      "at": "september"
+     },
+     {
+      "date": "DEC 2026",
+      "value": "4.00–4.25%",
+      "note": "2nd hike",
+      "at": "second",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "Other key rates moved with it. The discount rate, what the Fed charges banks for emergency loans, went to four point two five percent. And the rate it pays banks on their reserves is now four point one five.",
+   "props": {
+    "kicker": "THE FED'S OTHER RATES",
+    "tone": "navy",
+    "cards": [
+     {
+      "label": "DISCOUNT RATE",
+      "value": 4.25,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "white",
+      "at": "discount"
+     },
+     {
+      "label": "INTEREST ON RESERVES",
+      "value": 4.15,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "red",
+      "at": "reserves"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "fortune",
+   "text": "And officials signaled they may not be done. Their median forecast now points to two more hikes in twenty twenty-seven, taking rates to about four point six percent.",
+   "props": {
+    "kicker": "MORE HIKES AHEAD?",
+    "max": 5.2,
+    "bars": [
+     {
+      "label": "TODAY (MIDPOINT)",
+      "value": 4.125,
+      "note": "4.1%",
+      "color": "white",
+      "at": "officials"
+     },
+     {
+      "label": "END OF 2027 (MEDIAN)",
+      "value": 4.6,
+      "note": "4.6%",
+      "color": "red",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "text": "Part one. Why raise rates when jobs are falling?",
+   "props": {
+    "num": "1",
+    "title": "WHY HIKE WHEN JOBS ARE FALLING?"
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "stocktitan",
+   "text": "The short answer is inflation. The Fed's favorite price gauge, the P C E index, rose three point eight percent in the year to October. The Fed's goal is two percent.",
+   "props": {
+    "kicker": "THE PROBLEM: INFLATION",
+    "max": 4.5,
+    "bars": [
+     {
+      "label": "INFLATION (PCE, OCT)",
+      "value": 3.8,
+      "note": "3.8%",
+      "color": "red",
+      "at": "three"
+     },
+     {
+      "label": "FED GOAL",
+      "value": 2,
+      "note": "2%",
+      "color": "white",
+      "at": "goal"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "Core inflation, which leaves out food and energy, was three point three percent. And over the last three months, it was running at a three point six percent pace. That's going the wrong way.",
+   "props": {
+    "kicker": "CORE INFLATION",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "CORE PCE, 12 MONTHS",
+      "value": 3.3,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "white",
+      "at": "core"
+     },
+     {
+      "label": "LAST 3 MONTHS (PACE)",
+      "value": 3.6,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "red",
+      "at": "over"
+     }
+    ],
+    "stamp": {
+     "text": "WRONG WAY",
+     "at": "wrong"
+    }
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "stocktitan",
+   "text": "It's also spreading. Fifty-two percent of the items in that price index rose more than three percent over the past year. In the two decades before the pandemic, that share was thirty-two percent.",
+   "props": {
+    "kicker": "PRICES RISING >3%: SHARE OF ITEMS",
+    "max": 65,
+    "bars": [
+     {
+      "label": "PAST YEAR",
+      "value": 52,
+      "note": "52%",
+      "color": "red",
+      "at": "fifty"
+     },
+     {
+      "label": "PRE-PANDEMIC AVG",
+      "value": 32,
+      "note": "32%",
+      "color": "white",
+      "at": "two"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "Meanwhile, the economy is still running hot. Growth in the third quarter came in at four point three percent, at an annual rate.",
+   "props": {
+    "kicker": "Q3 GDP GROWTH",
+    "tone": "navy",
+    "cards": [
+     {
+      "label": "ANNUALIZED GROWTH",
+      "value": 4.3,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "white",
+      "at": "four",
+      "sub": "third quarter, 2nd estimate"
+     }
+    ],
+    "stamp": {
+     "text": "RUNNING HOT",
+     "at": "hot"
+    }
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "stocktitan",
+   "text": "At his press conference, Warsh called the job market close to full employment. And he said he would be hard-pressed to describe financial conditions as tight.",
+   "props": {
+    "kicker": "THE FED CHAIR",
+    "quote": "I would be hard-pressed to characterize overall financial conditions as tight.",
+    "extra": "Job market: “close to full employment”",
+    "extraAt": "close",
+    "speaker": "KEVIN WARSH",
+    "role": "Federal Reserve Chair · Dec 9",
+    "tone": "paper"
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "atb",
+   "text": "So what about those lost jobs? Unemployment is still just four percent. Job openings hit seven point seven million in October. And first-time jobless claims recently fell to their lowest level in more than fifty years.",
+   "props": {
+    "kicker": "THE JOB MARKET, UP CLOSE",
+    "tone": "navy",
+    "cards": [
+     {
+      "label": "UNEMPLOYMENT",
+      "value": 4.0,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "white",
+      "at": "unemployment"
+     },
+     {
+      "label": "JOB OPENINGS",
+      "text": "7.7M",
+      "color": "white",
+      "at": "openings",
+      "sub": "October"
+     },
+     {
+      "label": "JOBLESS CLAIMS",
+      "text": "50+ YR LOW",
+      "color": "red",
+      "at": "first",
+      "small": true
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "reuters",
+   "text": "Hiring has slowed to about forty-seven thousand jobs a month. But with retirements and tougher immigration enforcement shrinking the workforce, economists say the economy may only need zero to forty thousand new jobs a month to keep up.",
+   "props": {
+    "kicker": "SLOWER HIRING, SMALLER WORKFORCE",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "AVG HIRING, LAST 3 MONTHS",
+      "text": "47K",
+      "color": "white",
+      "at": "forty"
+     },
+     {
+      "label": "JOBS NEEDED EACH MONTH",
+      "text": "0–40K",
+      "color": "red",
+      "at": "zero"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "text": "Part two. Trump versus the Fed.",
+   "props": {
+    "num": "2",
+    "title": "TRUMP VS. THE FED"
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "yahoo",
+   "text": "A day before the decision, the president posted that the numbers are not sustainable, and that every point of interest costs six hundred sixty billion dollars.",
+   "props": {
+    "kicker": "THE DAY BEFORE",
+    "quote": "These Numbers are not sustainable for the United States of America.",
+    "extra": "“Every point of Interest costs 660 Billion Dollars”",
+    "extraAt": "every",
+    "speaker": "DONALD TRUMP",
+    "role": "President · Truth Social, Dec 8",
+    "tone": "red",
+    "dollars": true
+   }
+  },
+  {
+   "scene": "headline",
+   "source": "fortune",
+   "text": "Then the White House went further. Trump aide Natalie Harp emailed members of the Fed's Board of Governors, demanding a giant rate cut.",
+   "props": {
+    "kicker": "AN UNUSUAL EMAIL",
+    "outlet": "FORTUNE",
+    "date": "DEC 9, 2026",
+    "headline": "White House aide emails Fed governors demanding a “giant” rate cut",
+    "byline": "Sent during the Fed's pre-meeting blackout",
+    "stamp": "INBOX",
+    "stampAt": "emailed",
+    "email": true
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "fortune",
+   "text": "Warsh says he never got it. You might be disappointed to hear, he told reporters, I did not receive one of those emails.",
+   "props": {
+    "kicker": "WARSH RESPONDS",
+    "quote": "You might be disappointed to hear I did not receive one of those emails.",
+    "speaker": "KEVIN WARSH",
+    "role": "Federal Reserve Chair · Dec 9",
+    "tone": "paper"
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "fortune",
+   "text": "He also said, independent does not mean isolated. The president, he said, is free to share his views on interest rates.",
+   "props": {
+    "kicker": "FED INDEPENDENCE",
+    "quote": "Independent does not mean isolated.",
+    "speaker": "KEVIN WARSH",
+    "role": "Federal Reserve Chair · Dec 9",
+    "tone": "navy"
+   }
+  },
+  {
+   "scene": "headline",
+   "source": "foxpol",
+   "text": "And the governors who did get the email? According to Warsh, none of them took it as that consequential. They voted to hike anyway. Twelve to zero.",
+   "props": {
+    "kicker": "THE RESULT",
+    "outlet": "FORTUNE",
+    "date": "DEC 9, 2026",
+    "headline": "Kevin Warsh didn’t get Trump’s email, but the governors who did shrugged it off and voted to hike",
+    "stamp": "12–0",
+    "stampAt": "twelve"
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "foxpol",
+   "text": "Trump's answer came within hours. Rather than raising rates, he wrote, they should lower them. And then: success does not cause inflation. Stupidity does.",
+   "props": {
+    "kicker": "TRUMP HITS BACK",
+    "quote": "SUCCESS does not cause Inflation, STUPIDITY does.",
+    "extra": "“Rather than raising Rates, they should lower them.”",
+    "extraAt": "rather",
+    "speaker": "DONALD TRUMP",
+    "role": "President · Truth Social, Dec 9",
+    "tone": "red"
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "euronews",
+   "text": "Here's the irony. Trump picked Warsh to replace Jerome Powell. And Trump has said the Fed's rate should be as low as one percent. Today, it's above four.",
+   "props": {
+    "kicker": "THE IRONY",
+    "max": 5,
+    "bars": [
+     {
+      "label": "WHAT TRUMP WANTS",
+      "value": 1,
+      "note": "1%",
+      "color": "white",
+      "at": "one"
+     },
+     {
+      "label": "FED RATE TODAY",
+      "value": 4.125,
+      "note": "4%+",
+      "color": "red",
+      "at": "today"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "text": "Part three. What it means for your money.",
+   "props": {
+    "num": "3",
+    "title": "WHAT IT MEANS FOR YOUR MONEY"
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "Banks moved right away. The prime rate, the base for many credit cards and business loans, rose to seven point two five percent the very next day.",
+   "props": {
+    "kicker": "PRIME RATE",
+    "tone": "navy",
+    "dollars": true,
+    "cards": [
+     {
+      "label": "PRIME RATE",
+      "value": 7.25,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "white",
+      "at": "prime",
+      "sub": "was 7.00% · effective Dec 10"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "stocktitan",
+   "text": "Mortgages were already climbing. The average thirty-year fixed rate hit seven point two one percent on December third. Before the September hike, it was six point seven six.",
+   "props": {
+    "kicker": "30-YEAR MORTGAGE RATE",
+    "max": 8.6,
+    "bars": [
+     {
+      "label": "BEFORE SEPT HIKE",
+      "value": 6.76,
+      "note": "6.76%",
+      "color": "white",
+      "at": "before"
+     },
+     {
+      "label": "DEC 3, 2026",
+      "value": 7.21,
+      "note": "7.21%",
+      "color": "red",
+      "at": "seven"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "markets",
+   "text": "On Wall Street, it was a wild afternoon. The S and P five hundred fell as much as one point four percent after the decision, then clawed all the way back to finish flat.",
+   "props": {
+    "kicker": "WALL STREET, DEC 9",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "S&P 500 LOW",
+      "value": -1.4,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "red",
+      "at": "fell"
+     },
+     {
+      "label": "AT THE CLOSE",
+      "text": "FLAT",
+      "color": "white",
+      "at": "flat"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "markets",
+   "text": "And the ten-year Treasury yield, which helps set mortgage rates, actually fell, to four point nine two percent, down from five point zero one the day before.",
+   "props": {
+    "kicker": "10-YEAR TREASURY YIELD",
+    "tone": "navy",
+    "cards": [
+     {
+      "label": "DEC 8",
+      "value": 5.01,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "white",
+      "at": "ten"
+     },
+     {
+      "label": "DEC 9",
+      "value": 4.92,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "red",
+      "at": "fell"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "text": "Part four. What happens next.",
+   "props": {
+    "num": "4",
+    "title": "WHAT HAPPENS NEXT"
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "foxpol",
+   "text": "Next, the November inflation report lands. Then the Fed meets again on January twenty-sixth and twenty-seventh.",
+   "props": {
+    "kicker": "ON THE CALENDAR",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "INFLATION REPORT",
+      "text": "CPI",
+      "color": "white",
+      "at": "inflation",
+      "sub": "November data"
+     },
+     {
+      "label": "NEXT FED MEETING",
+      "text": "JAN 26–27",
+      "color": "red",
+      "at": "january",
+      "small": true
+     }
+    ]
+   }
+  },
+  {
+   "scene": "headline",
+   "source": "sunday",
+   "text": "And in Washington, there's a government funding deadline on December eleventh. If Congress doesn't act, parts of the government could shut down.",
+   "props": {
+    "kicker": "ALSO THIS WEEK",
+    "outlet": "CONGRESS",
+    "date": "DEADLINE: DEC 11",
+    "headline": "Government funding runs out December 11 unless Congress acts",
+    "stamp": "DEADLINE",
+    "stampAt": "deadline"
+   }
+  },
+  {
+   "scene": "list",
+   "source": null,
+   "text": "So here's the big question. Can the Fed keep raising rates while hiring stalls, and the president pushes back harder every week? Tell us what you think in the comments.",
+   "props": {
+    "kicker": "THE BIG QUESTION",
+    "question": true,
+    "items": [
+     {
+      "text": "Inflation: 3.8%",
+      "at": "raising"
+     },
+     {
+      "text": "Hiring: stalling",
+      "at": "hiring"
+     },
+     {
+      "text": "White House: pushing back",
+      "at": "president"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, so you don't miss what happens next.",
+   "props": {}
+  }
+ ]
+}

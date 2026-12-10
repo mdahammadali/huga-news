@@ -17,6 +17,10 @@ import {RateUp} from './RateUp';
 import {Stat} from './Stat';
 import {Bars} from './Bars';
 import {Quote} from './Quote';
+import {Headline} from './Headline';
+import {ListScene} from './ListScene';
+import {Timeline} from './Timeline';
+import {Chapter} from './Chapter';
 
 type Story = {
   id: string;
@@ -30,6 +34,7 @@ const SCENES: Record<string, React.FC<SceneProps & any>> = {
   hook: Hook, evidence: Evidence, rate: Rate, workforce: Workforce,
   compare: Compare, claims: Claims, fed: Fed, outro: Outro,
   rateup: RateUp, stat: Stat, bars: Bars, quote: Quote,
+  headline: Headline, list: ListScene, timeline: Timeline, chapter: Chapter,
 };
 
 const WIPE = 14;
@@ -53,7 +58,7 @@ export const FedVideo: React.FC<{story: Story; timings: Timings}> = ({story, tim
                 <Audio src={staticFile(s.audio)} />
               </Sequence>
             )}
-            {beat.scene !== 'outro' && <Captions words={s.words} fps={fps} />}
+            {beat.scene !== 'outro' && beat.scene !== 'chapter' && <Captions words={s.words} fps={fps} />}
             {beat.scene !== 'outro' && <SourceTag label={src ? src.label.split(' (')[0].split(',')[0] : null} />}
           </Sequence>
         );
