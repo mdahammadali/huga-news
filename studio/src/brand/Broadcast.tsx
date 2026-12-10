@@ -140,7 +140,7 @@ export const BroadcastBug: React.FC = () => (
 );
 
 /** Real hearing moment with its own sound, full screen: flash-cut in, speaker strap and quote lower third. */
-export const Soundbite: React.FC<{src: string; speaker: string; quote: string; tag?: string}> = ({src, speaker, quote, tag}) => {
+export const Soundbite: React.FC<{src: string; speaker: string; quote: string; tag?: string; credit?: string}> = ({src, speaker, quote, tag, credit}) => {
   const f = useCurrentFrame();
   const flash = ease(f, 0, 7, 0.85, 0);
   const strap = ease(f, 6, 16, 0, 1);
@@ -153,7 +153,7 @@ export const Soundbite: React.FC<{src: string; speaker: string; quote: string; t
         <div style={{background: C.white, color: C.navy, fontFamily: F.head, fontSize: 40, lineHeight: 1, padding: '7px 11px 3px'}}>HUGA</div>
         <div style={{background: C.red, color: C.white, fontFamily: F.head, fontSize: 26, padding: '0 12px', display: 'flex', alignItems: 'center', letterSpacing: 2}}>{tag || 'SENATE HEARING · DEC 3'}</div>
       </div>
-      <div style={{position: 'absolute', right: 40, top: 54, background: 'rgba(0,0,0,.65)', color: C.white, fontFamily: F.body, fontWeight: 600, fontSize: 18, padding: '5px 10px'}}>Source: U.S. Senate Banking Committee video · Public domain</div>
+      <div style={{position: 'absolute', right: 40, top: 54, background: 'rgba(0,0,0,.65)', color: C.white, fontFamily: F.body, fontWeight: 600, fontSize: 18, padding: '5px 10px'}}>Source: {credit || 'Public domain'}</div>
       <div style={{position: 'absolute', left: 60, right: 60, bottom: 70}}>
         <div style={{display: 'inline-block', background: C.red, color: C.white, fontFamily: F.head, fontSize: 38, padding: '6px 18px 4px', letterSpacing: 1.5, transform: `translateX(${(1 - strap) * -60}px)`, opacity: strap}}>{speaker}</div>
         <div style={{background: 'rgba(255,255,255,.96)', color: '#0A0F1C', fontFamily: F.head, fontSize: quote.length > 70 ? 44 : 54, lineHeight: 1.12, padding: '14px 24px', maxWidth: 1500, opacity: q, transform: `translateY(${(1 - q) * 16}px)`}}>“{quote}”</div>

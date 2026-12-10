@@ -102,7 +102,7 @@ export const BroadcastVideo: React.FC<{story: Story; timings: Timings; scenes: R
           if (beat.scene !== 'soundbite' || !media[beat.clip]) return null;
           return (
             <Sequence key={'sb' + i} from={s.from} durationInFrames={s.dur} name={`soundbite ${i}`}>
-              <Soundbite src={staticFile(`${story.id}/media/${media[beat.clip].file}`)} speaker={beat.speaker} quote={beat.quote} tag={beat.tag} />
+              <Soundbite src={staticFile(`${story.id}/media/${media[beat.clip].file}`)} speaker={beat.speaker} quote={beat.quote} tag={beat.tag} credit={[media[beat.clip].author, media[beat.clip].license].filter(Boolean).join(' · ')} />
             </Sequence>
           );
         })}
