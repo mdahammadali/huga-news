@@ -1,6 +1,6 @@
 import React from 'react';
 import {Composition, Still} from 'remotion';
-import {JensenThumb} from './Thumbnail';
+import {JensenThumb, StoryThumb} from './Thumbnail';
 import {FPS, H, W} from './theme';
 import {NewsVideo, Story} from './NewsVideo';
 import {Timings, buildTimeline} from './timeline';
@@ -28,5 +28,9 @@ export const Root: React.FC = () => (
       );
     })}
     <Still id="JensenThumb" component={JensenThumb} width={1280} height={720} />
+    {STORIES.filter(([, story]) => (story as any).thumbnail).map(([id, story]) => (
+      <Still key={id + 'Thumb'} id={id + 'Thumb'} component={StoryThumb as any} width={1280} height={720}
+        defaultProps={{id: (story as any).id, spec: (story as any).thumbnail}} />
+    ))}
   </>
 );

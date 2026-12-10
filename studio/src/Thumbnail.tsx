@@ -50,3 +50,51 @@ export const JensenThumb: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+type ThumbSpec = {
+  bg?: string; right?: string; rightFocus?: string; badge: string;
+  lines: {text: string; color?: string; size?: number}[];
+  quote?: {text: string; by: string; photo?: string};
+};
+
+/** Generic YouTube thumbnail (1280x720) driven by script.json "thumbnail": real photos from the story's media manifest. */
+export const StoryThumb: React.FC<{id: string; spec: ThumbSpec}> = ({id, spec}) => {
+  const m = useManifest(id);
+  if (!m) return null;
+  const url = (k?: string) => (k && m[k] ? staticFile(`${id}/media/${m[k].file}`) : null);
+  const bg = url(spec.bg);
+  const right = url(spec.right);
+  const qp = url(spec.quote?.photo);
+  const stroke = '0 0 2px #000, 4px 4px 0 #000, 0 6px 18px rgba(0,0,0,.8)';
+  const col = (c?: string) => (c && (C as any)[c]) || c || C.white;
+  return (
+    <AbsoluteFill style={{background: C.navyDeep, fontFamily: F.head, overflow: 'hidden'}}>
+      <style>{fontCss}</style>
+      {bg && <Img src={bg} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(2px) brightness(.45) saturate(.8)'}} />}
+      <AbsoluteFill style={{background: `linear-gradient(90deg, ${C.navyDeep}F2 0%, ${C.navyDeep}CC 45%, transparent 75%)`}} />
+      {right && (
+        <div style={{position: 'absolute', right: 0, top: 0, width: 560, height: 720,
+          WebkitMaskImage: 'linear-gradient(90deg, transparent 0%, #000 22%)', maskImage: 'linear-gradient(90deg, transparent 0%, #000 22%)'}}>
+          <Img src={right} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: spec.rightFocus || '50% 18%'}} />
+        </div>
+      )}
+      <div style={{position: 'absolute', left: 40, top: 36, background: C.red, color: C.white, fontSize: 40, padding: '6px 20px', letterSpacing: 2, boxShadow: '0 4px 12px rgba(0,0,0,.5)'}}>{spec.badge}</div>
+      <div style={{position: 'absolute', left: 40, top: 128, width: 820, lineHeight: 0.98, textTransform: 'uppercase'}}>
+        {spec.lines.map((l, i) => (
+          <div key={i} style={{color: col(l.color), fontSize: l.size || 112, textShadow: stroke}}>{l.text}</div>
+        ))}
+      </div>
+      {spec.quote && (
+        <div style={{position: 'absolute', left: 40, bottom: 44, display: 'flex', alignItems: 'center', gap: 18}}>
+          {qp && <div style={{width: 128, height: 128, borderRadius: '50%', overflow: 'hidden', border: `6px solid ${C.white}`, boxShadow: '0 6px 16px rgba(0,0,0,.6)'}}>
+            <Img src={qp} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 20%'}} /></div>}
+          <div>
+            <div style={{background: C.white, color: C.red, fontSize: 52, padding: '2px 18px', boxShadow: '0 6px 16px rgba(0,0,0,.6)'}}>{spec.quote.text}</div>
+            <div style={{color: C.white, fontFamily: F.body, fontWeight: 800, fontSize: 24, marginTop: 6, textShadow: '0 2px 6px #000'}}>{spec.quote.by}</div>
+          </div>
+        </div>
+      )}
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 14, background: `linear-gradient(90deg, ${C.red} 0 33%, ${C.white} 33% 66%, #1F4FB8 66%)`}} />
+    </AbsoluteFill>
+  );
+};

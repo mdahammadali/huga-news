@@ -1240,5 +1240,33 @@
     0.8
    ]
   }
- ]
+ ],
+ "thumbnail": {
+  "bg": "eccles",
+  "right": "trump_portrait",
+  "badge": "FED RATE HIKE",
+  "lines": [
+   {
+    "text": "TRUMP"
+   },
+   {
+    "text": "VS. THE FED"
+   },
+   {
+    "text": "RATES UP,",
+    "color": "gold",
+    "size": 100
+   },
+   {
+    "text": "JOBS DOWN",
+    "color": "gold",
+    "size": 100
+   }
+  ],
+  "quote": {
+   "text": "“FURTHER ACTION WAS NEEDED”",
+   "by": "FED CHAIR KEVIN WARSH",
+   "photo": "warsh_portrait"
+  }
+ }
 }
