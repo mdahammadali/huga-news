@@ -1,0 +1,227 @@
+{
+ "id": "fed-hike-dec-2026",
+ "title": "The Fed Just Raised Rates While America Lost Jobs. Here's Why.",
+ "ticker": "FED RAISES RATES TO 4%–4.25%  •  VOTE 12–0  •  PRIME RATE NOW 7.25%  •  NEXT FED MEETING JAN 27  •  ",
+ "date": "December 10, 2026",
+ "sources": [
+  {
+   "id": "stocktitan",
+   "label": "StockTitan, Fed decision report, Dec 9 2026",
+   "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+  },
+  {
+   "id": "fox",
+   "label": "Fox Business, Dec 9 2026",
+   "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+  },
+  {
+   "id": "yahoo",
+   "label": "Yahoo Finance live coverage, Dec 9 2026",
+   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-trump-pushes-for-lower-interest-rates-ahead-of-feds-final-interest-rate-decision-of-2026-122045283.html"
+  }
+ ],
+ "beats": [
+  {
+   "scene": "rateup",
+   "source": "stocktitan",
+   "text": "The Federal Reserve just raised interest rates again. A quarter point, to between four and four and a quarter percent.",
+   "props": {
+    "kicker": "FED RATE DECISION · DEC 9",
+    "from": "3.75–4.00%",
+    "to": "4.00–4.25%",
+    "at": "quarter",
+    "toAt": "between",
+    "badge": "+0.25"
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "fox",
+   "text": "It's the Fed's second hike in three months. And the vote? Twelve to zero. Not a single dissent.",
+   "props": {
+    "kicker": "THE VOTE",
+    "tone": "navy",
+    "cards": [
+     {
+      "label": "FOR",
+      "value": 12,
+      "color": "white",
+      "at": "twelve"
+     },
+     {
+      "label": "AGAINST",
+      "value": 0,
+      "color": "red",
+      "at": "zero"
+     }
+    ],
+    "stamp": {
+     "text": "UNANIMOUS",
+     "at": "dissent"
+    }
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "Here's the strange part. Just days earlier, America learned it lost six thousand jobs in November.",
+   "props": {
+    "kicker": "NOVEMBER JOBS REPORT",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "JOBS IN NOVEMBER",
+      "value": -6000,
+      "color": "red",
+      "at": "lost"
+     }
+    ],
+    "stamp": {
+     "text": "THE TWIST",
+     "at": "strange",
+     "color": "navy"
+    }
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "stocktitan",
+   "text": "So why raise rates? Inflation. The Fed's favorite price gauge rose three point eight percent over the past year. The target is just two.",
+   "props": {
+    "kicker": "WHY? INFLATION",
+    "max": 4.5,
+    "bars": [
+     {
+      "label": "INFLATION (PCE)",
+      "value": 3.8,
+      "note": "3.8%",
+      "color": "red",
+      "at": "three"
+     },
+     {
+      "label": "FED TARGET",
+      "value": 2,
+      "note": "2%",
+      "color": "white",
+      "at": "target"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "stocktitan",
+   "text": "Fed Chair Kevin Warsh said the trends showed that further action was needed. He called the job market close to full employment.",
+   "props": {
+    "kicker": "THE FED CHAIR",
+    "quote": "The trends going into today's meeting showed that further action was needed.",
+    "extra": "“close to full employment”",
+    "extraAt": "close",
+    "speaker": "KEVIN WARSH",
+    "role": "Federal Reserve Chair · press conference, Dec 9",
+    "tone": "paper"
+   }
+  },
+  {
+   "scene": "quote",
+   "source": "yahoo",
+   "text": "President Trump wanted the opposite. A day before the decision, he wrote that rates were not sustainable, and that every point of interest costs six hundred sixty billion dollars.",
+   "props": {
+    "kicker": "THE WHITE HOUSE PUSHES BACK",
+    "quote": "These Numbers are not sustainable for the United States of America.",
+    "extra": "“Every point of Interest costs 660 Billion Dollars”",
+    "extraAt": "every",
+    "speaker": "DONALD TRUMP",
+    "role": "President · Truth Social post, Dec 8",
+    "tone": "red",
+    "dollars": true
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "For your wallet, borrowing just got pricier. Banks raised the prime rate to seven point two five percent. And the average thirty-year mortgage was already at seven point two one.",
+   "props": {
+    "kicker": "WHAT IT MEANS FOR YOU",
+    "tone": "navy",
+    "dollars": true,
+    "cards": [
+     {
+      "label": "PRIME RATE",
+      "value": 7.25,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "white",
+      "at": "prime",
+      "sub": "was 7.00%"
+     },
+     {
+      "label": "30-YEAR MORTGAGE",
+      "value": 7.21,
+      "decimals": 2,
+      "suffix": "%",
+      "color": "red",
+      "at": "mortgage",
+      "sub": "avg, Dec 3"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "bars",
+   "source": "stocktitan",
+   "text": "And it may not be over. Most Fed officials now see rates around four point six percent by the end of twenty twenty-seven.",
+   "props": {
+    "kicker": "MORE HIKES AHEAD?",
+    "max": 5.2,
+    "bars": [
+     {
+      "label": "TODAY (MIDPOINT)",
+      "value": 4.125,
+      "note": "4.1%",
+      "color": "white",
+      "at": "not"
+     },
+     {
+      "label": "END OF 2027 (MEDIAN)",
+      "value": 4.6,
+      "note": "4.6%",
+      "color": "red",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stat",
+   "source": "stocktitan",
+   "text": "Next up, November's inflation report, and the Fed's next meeting on January twenty-seventh.",
+   "props": {
+    "kicker": "WHAT'S NEXT",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "INFLATION REPORT",
+      "text": "CPI",
+      "color": "white",
+      "at": "inflation",
+      "sub": "November data"
+     },
+     {
+      "label": "NEXT FED MEETING",
+      "text": "JAN 27",
+      "color": "red",
+      "at": "january",
+      "sub": "2027"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, so you don't miss what happens next.",
+   "props": {}
+  }
+ ]
+}
