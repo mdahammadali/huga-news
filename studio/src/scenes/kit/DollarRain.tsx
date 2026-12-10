@@ -1,6 +1,6 @@
 import React from 'react';
 import {random, useCurrentFrame} from 'remotion';
-import {C, F} from '../theme';
+import {C, F} from '../../theme';
 
 /** Paper dollar bills drifting down in the background. */
 export const DollarRain: React.FC<{count?: number; opacity?: number}> = ({count = 14, opacity = 0.5}) => {

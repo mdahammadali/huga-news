@@ -1,5 +1,8 @@
 # HUGA NEWS Studio (Remotion)
 
+**Read [RULES.md](RULES.md) first: the house style every video follows by default** (broadcast frame, real
+photos/footage on every beat, real soundbites, social-post cards, paid voice first).
+
 Turns a sourced news script into a branded, papercut-style HUGA NEWS video.
 
 ## What's in v1
@@ -36,7 +39,12 @@ Every on-screen element is cued to the word that introduces it. `pip install fas
 then transcribes each clip (model `WHISPER_MODEL`, default `base.en`, CPU) and maps the real word times onto
 the script. Without it the times are estimated from text length. Set `WORD_SYNC=off` to skip.
 
-### Story footage
+### Story media (photos, b-roll, soundbites)
+`python scripts/media.py content/<id>/script.json` fetches everything listed under `"media_sources"`
+(Wikimedia Commons files with their licence, direct clip links, official press-conference video via yt-dlp,
+soundbites cut by phrase with faster-whisper) and writes `public/<id>/media/manifest.json`.
+
+### Story footage (older stories)
 `python scripts/assets.py content/<id>/script.json` downloads the clips listed under `"assets"` into `public/`.
 
 ### Jensen Huang Senate hearing (Dec 2026)
@@ -61,3 +69,11 @@ For local runs copy `.env.example` to `.env` and fill it in (`.env` is git-ignor
 ## Rules
 - Scripts cite real, reputable sources; the source chip shows on every beat.
 - No fabricated quotes. No synthetic faces or cloned voices of real people.
+
+### Fed rate hike (Dec 2026)
+```bash
+pip install yt-dlp faster-whisper   # once
+python scripts/media.py content/fed-hike-dec-2026-long/script.json
+python scripts/tts.py content/fed-hike-dec-2026-long/script.json
+npx remotion render src/index.ts FedHike out/fed-hike.mp4 --gl=angle --concurrency=8
+```

@@ -1,7 +1,9 @@
 {
  "id": "fed-hike-dec-2026-long",
+ "comp": "FedHike",
+ "layout": "broadcast",
  "title": "Trump vs. The Fed: Why Rates Went UP While America Lost Jobs",
- "ticker": "FED RAISES RATES TO 4%–4.25%  •  VOTE 12–0  •  TRUMP: FED TRYING TO 'KILL' ECONOMY  •  PRIME RATE NOW 7.25%  •  NEXT FED MEETING JAN 27  •  ",
+ "ticker": "FED RAISES RATES TO 4%–4.25%  •  VOTE 12–0  •  TRUMP: FED TRYING TO 'KILL' ECONOMY  •  PRIME RATE NOW 7.25%  •  NOVEMBER CPI 3.7%  •  NEXT FED MEETING JAN 26–27  •  ",
  "date": "December 10, 2026",
  "sources": [
   {
@@ -53,27 +55,65 @@
    "id": "sunday",
    "label": "The Sunday Update, Dec 6 2026",
    "url": "https://thesundayupdate.substack.com/p/the-sunday-update-december-6th-2026"
+  },
+  {
+   "id": "cpi",
+   "label": "Yahoo Finance, Dec 10 2026",
+   "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html"
+  },
+  {
+   "id": "presser",
+   "label": "Federal Reserve press conference video, Dec 9 2026 (public domain)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm"
   }
  ],
+ "credits": [],
  "beats": [
   {
-   "scene": "headline",
+   "scene": "soundbite",
+   "source": "presser",
+   "clip": "sb_further",
+   "speaker": "FED CHAIR KEVIN WARSH",
+   "quote": "The trends going into today's meeting showed that further action was needed.",
+   "tag": "FED PRESS CONFERENCE · DEC 9",
+   "headline": "FED RAISES RATES AGAIN",
+   "text": ""
+  },
+  {
+   "scene": "social",
    "source": "foxpol",
-   "text": "The Federal Reserve is doing everything possible to kill the potentially greatest economy in the history of America. That's President Trump, just hours after the Fed raised interest rates on Wednesday.",
+   "text": "And just hours later, the president fired back. The Federal Reserve, he wrote, is doing everything possible to kill the potentially greatest economy in the history of America.",
    "props": {
-    "kicker": "TRUMP ON TRUTH SOCIAL · DEC 9",
-    "outlet": "TRUTH SOCIAL",
-    "date": "DEC 9, 2026",
-    "headline": "“The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America.”",
-    "byline": "— President Donald Trump",
-    "stamp": "FURIOUS",
-    "stampAt": "president"
-   }
+    "name": "Donald J. Trump",
+    "handle": "@realDonaldTrump",
+    "platform": "TRUTH SOCIAL",
+    "photo": "trump_portrait",
+    "kicker": "TRUMP REACTS · DEC 9",
+    "date": "Dec 9, 2026",
+    "text": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America.",
+    "highlight": "doing everything possible to kill",
+    "cue": "federal"
+   },
+   "headline": "TRUMP: FED IS TRYING TO 'KILL' THE ECONOMY",
+   "media": [
+    {
+     "key": "trump_podium",
+     "alt": [
+      "trump_portrait"
+     ],
+     "title": "PRESIDENT DONALD TRUMP"
+    },
+    {
+     "key": "whitehouse",
+     "cue": "wrote",
+     "title": "THE WHITE HOUSE"
+    }
+   ]
   },
   {
    "scene": "rateup",
    "source": "stocktitan",
-   "text": "The Fed lifted its key rate by a quarter point, to between four and four and a quarter percent. The vote was twelve to zero.",
+   "text": "On Wednesday, the Fed lifted its key interest rate by a quarter point, to between four and four and a quarter percent. The vote was twelve to zero.",
    "props": {
     "kicker": "FED RATE DECISION · DEC 9",
     "from": "3.75–4.00%",
@@ -81,12 +121,30 @@
     "at": "quarter",
     "toAt": "between",
     "badge": "+0.25"
-   }
+   },
+   "headline": "FED HIKES TO 4%–4.25% · VOTE 12–0",
+   "media": [
+    {
+     "key": "eccles",
+     "alt": [
+      "fed_plaque"
+     ],
+     "title": "FEDERAL RESERVE · WASHINGTON"
+    },
+    {
+     "key": "warsh_podium",
+     "alt": [
+      "warsh_wh"
+     ],
+     "cue": "vote",
+     "title": "WARSH PRESS CONFERENCE · DEC 9"
+    }
+   ]
   },
   {
    "scene": "stat",
    "source": "reuters",
-   "text": "And it happened just days after America learned it lost six thousand jobs in November.",
+   "text": "And it came just days after America learned it lost six thousand jobs in November.",
    "props": {
     "kicker": "NOVEMBER JOBS REPORT",
     "tone": "paper",
@@ -104,7 +162,14 @@
      "at": "days",
      "color": "navy"
     }
-   }
+   },
+   "headline": "U.S. LOST 6,000 JOBS IN NOVEMBER",
+   "media": [
+    {
+     "key": "houses",
+     "title": "MAIN STREET AMERICA"
+    }
+   ]
   },
   {
    "scene": "list",
@@ -130,63 +195,162 @@
       "at": "next"
      }
     ]
-   }
+   },
+   "headline": "TRUMP VS. THE FED: WHAT YOU NEED TO KNOW",
+   "media": [
+    {
+     "key": "eccles",
+     "title": "FEDERAL RESERVE"
+    },
+    {
+     "key": "trump_portrait",
+     "cue": "president",
+     "title": "PRESIDENT DONALD TRUMP"
+    },
+    {
+     "key": "houses",
+     "cue": "mortgage",
+     "title": "YOUR MORTGAGE"
+    }
+   ]
   },
   {
    "scene": "timeline",
    "source": "stocktitan-sep",
-   "text": "First, some quick background. Since December twenty twenty-five, the Fed's rate sat at three and a half to three and three quarters percent. In September, under new Chair Kevin Warsh, the Fed raised rates for the first time since twenty twenty-three. And now, a second hike.",
+   "text": "First, some background. Since December twenty twenty-five, the Fed's rate sat at three and a half to three and three quarters percent. In September, under new Chair Kevin Warsh, the Fed raised rates for the first time since twenty twenty-three. And now, a second hike.",
    "props": {
     "kicker": "HOW WE GOT HERE",
-    "items": [
+    "events": [
      {
+      "cue": "since",
       "date": "DEC 2025",
-      "value": "3.50–3.75%",
-      "note": "holding",
-      "at": "since"
+      "label": "3.50–3.75%"
      },
      {
+      "cue": "september",
       "date": "SEP 2026",
-      "value": "3.75–4.00%",
-      "note": "1st hike since 2023",
-      "at": "september"
+      "label": "3.75–4.00% · 1st hike since 2023"
      },
      {
+      "cue": "second",
       "date": "DEC 2026",
-      "value": "4.00–4.25%",
-      "note": "2nd hike",
-      "at": "second",
-      "hot": true
+      "label": "4.00–4.25%"
      }
-    ]
-   }
+    ],
+    "stamp": {
+     "cue": "second",
+     "text": "2ND HIKE"
+    }
+   },
+   "headline": "TWO RATE HIKES IN THREE MONTHS",
+   "media": [
+    {
+     "key": "fed_plaque",
+     "alt": [
+      "eccles"
+     ],
+     "title": "FEDERAL RESERVE"
+    },
+    {
+     "key": "warsh_swearing",
+     "alt": [
+      "warsh_wh"
+     ],
+     "cue": "warsh",
+     "title": "KEVIN WARSH · SWORN IN MAY 2026"
+    }
+   ]
   },
   {
    "scene": "stat",
-   "source": "stocktitan",
-   "text": "Other key rates moved with it. The discount rate, what the Fed charges banks for emergency loans, went to four point two five percent. And the rate it pays banks on their reserves is now four point one five.",
+   "source": "stocktitan-sep",
+   "text": "Why did the hikes start? An oil shock, tied to the conflict with Iran and disruptions in the Strait of Hormuz, pushed prices up. By August, consumer prices were up three point four percent from a year earlier, and producer prices were up five point four.",
    "props": {
-    "kicker": "THE FED'S OTHER RATES",
+    "kicker": "WHY THE HIKES STARTED",
     "tone": "navy",
     "cards": [
      {
-      "label": "DISCOUNT RATE",
-      "value": 4.25,
-      "decimals": 2,
+      "label": "CPI, AUGUST",
+      "value": 3.4,
+      "decimals": 1,
       "suffix": "%",
       "color": "white",
-      "at": "discount"
+      "at": "consumer"
      },
      {
-      "label": "INTEREST ON RESERVES",
-      "value": 4.15,
-      "decimals": 2,
+      "label": "PRODUCER PRICES",
+      "value": 5.4,
+      "decimals": 1,
       "suffix": "%",
       "color": "red",
-      "at": "reserves"
+      "at": "producer"
+     }
+    ],
+    "stamp": {
+     "text": "OIL SHOCK",
+     "at": "oil"
+    }
+   },
+   "headline": "AN OIL SHOCK PUSHED PRICES UP",
+   "media": [
+    {
+     "key": "money_print",
+     "title": "THE COST OF LIVING"
+    },
+    {
+     "key": "grocery",
+     "cue": "august",
+     "title": "PRICES AT THE STORE"
+    }
+   ]
+  },
+  {
+   "scene": "timeline",
+   "source": "euronews",
+   "text": "Who is Kevin Warsh? Trump picked him in January to replace Jerome Powell, whose term as chair ended in May. Warsh was a Fed governor from two thousand six to twenty eleven, appointed at just thirty-five, the youngest in Fed history. He worked closely with Ben Bernanke through the two thousand eight financial crisis.",
+   "props": {
+    "kicker": "WHO IS KEVIN WARSH?",
+    "events": [
+     {
+      "cue": "governor",
+      "date": "2006–2011",
+      "label": "Fed governor, appointed at 35"
+     },
+     {
+      "cue": "crisis",
+      "date": "2008",
+      "label": "Financial crisis, with Bernanke"
+     },
+     {
+      "cue": "picked",
+      "date": "JAN 2026",
+      "label": "Trump picks him to replace Powell"
      }
     ]
-   }
+   },
+   "headline": "WHO IS FED CHAIR KEVIN WARSH?",
+   "media": [
+    {
+     "key": "warsh_portrait",
+     "alt": [
+      "warsh_wh"
+     ],
+     "title": "KEVIN WARSH"
+    },
+    {
+     "key": "powell",
+     "cue": "powell",
+     "title": "JEROME POWELL · FORMER FED CHAIR"
+    },
+    {
+     "key": "warsh_wh",
+     "alt": [
+      "warsh_portrait"
+     ],
+     "cue": "governor",
+     "title": "KEVIN WARSH · FED CHAIR"
+    }
+   ]
   },
   {
    "scene": "bars",
@@ -211,7 +375,14 @@
       "at": "four"
      }
     ]
-   }
+   },
+   "headline": "FED SIGNALS TWO MORE HIKES IN 2027",
+   "media": [
+    {
+     "key": "eccles",
+     "title": "FEDERAL RESERVE"
+    }
+   ]
   },
   {
    "scene": "chapter",
@@ -220,7 +391,14 @@
    "props": {
     "num": "1",
     "title": "WHY HIKE WHEN JOBS ARE FALLING?"
-   }
+   },
+   "headline": "PART 1: WHY HIKE WHEN JOBS ARE FALLING?",
+   "media": [
+    {
+     "key": "houses",
+     "title": "MAIN STREET AMERICA"
+    }
+   ]
   },
   {
    "scene": "bars",
@@ -245,7 +423,14 @@
       "at": "goal"
      }
     ]
-   }
+   },
+   "headline": "INFLATION 3.8% · FED TARGET 2%",
+   "media": [
+    {
+     "key": "grocery",
+     "title": "PRICES AT THE STORE"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -276,7 +461,19 @@
      "text": "WRONG WAY",
      "at": "wrong"
     }
-   }
+   },
+   "headline": "CORE INFLATION SPEEDING UP",
+   "media": [
+    {
+     "key": "grocery",
+     "title": "PRICES AT THE STORE"
+    },
+    {
+     "key": "money_print",
+     "cue": "three",
+     "title": "THE VALUE OF A DOLLAR"
+    }
+   ]
   },
   {
    "scene": "bars",
@@ -301,7 +498,14 @@
       "at": "two"
      }
     ]
-   }
+   },
+   "headline": "MORE PRICES RISING FAST",
+   "media": [
+    {
+     "key": "grocery",
+     "title": "PRICES AT THE STORE"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -325,21 +529,42 @@
      "text": "RUNNING HOT",
      "at": "hot"
     }
-   }
+   },
+   "headline": "ECONOMY GREW 4.3% LAST QUARTER",
+   "media": [
+    {
+     "key": "exchange_floor",
+     "title": "THE U.S. ECONOMY"
+    }
+   ]
   },
   {
    "scene": "quote",
    "source": "stocktitan",
-   "text": "At his press conference, Warsh called the job market close to full employment. And he said he would be hard-pressed to describe financial conditions as tight.",
+   "text": "At his press conference, Warsh called the job market close to full employment. And he said: I would be hard-pressed to characterize overall financial conditions as tight.",
    "props": {
     "kicker": "THE FED CHAIR",
     "quote": "I would be hard-pressed to characterize overall financial conditions as tight.",
-    "extra": "Job market: “close to full employment”",
-    "extraAt": "close",
     "speaker": "KEVIN WARSH",
-    "role": "Federal Reserve Chair · Dec 9",
-    "tone": "paper"
-   }
+    "role": "Fed Chair · Dec 9",
+    "photo": "warsh_portrait",
+    "notes": [
+     {
+      "cue": "close",
+      "text": "Job market: “close to full employment”"
+     }
+    ]
+   },
+   "headline": "WARSH: JOB MARKET “CLOSE TO FULL EMPLOYMENT”",
+   "media": [
+    {
+     "key": "warsh_podium",
+     "alt": [
+      "warsh_wh"
+     ],
+     "title": "WARSH PRESS CONFERENCE · DEC 9"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -372,7 +597,14 @@
       "small": true
      }
     ]
-   }
+   },
+   "headline": "UNEMPLOYMENT STILL JUST 4%",
+   "media": [
+    {
+     "key": "houses",
+     "title": "MAIN STREET AMERICA"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -395,7 +627,14 @@
       "at": "zero"
      }
     ]
-   }
+   },
+   "headline": "A SMALLER WORKFORCE NEEDS FEWER NEW JOBS",
+   "media": [
+    {
+     "key": "houses",
+     "title": "MAIN STREET AMERICA"
+    }
+   ]
   },
   {
    "scene": "chapter",
@@ -404,27 +643,50 @@
    "props": {
     "num": "2",
     "title": "TRUMP VS. THE FED"
-   }
+   },
+   "headline": "PART 2: TRUMP VS. THE FED",
+   "media": [
+    {
+     "key": "whitehouse",
+     "title": "THE WHITE HOUSE"
+    }
+   ]
   },
   {
-   "scene": "quote",
+   "scene": "social",
    "source": "yahoo",
    "text": "A day before the decision, the president posted that the numbers are not sustainable, and that every point of interest costs six hundred sixty billion dollars.",
    "props": {
-    "kicker": "THE DAY BEFORE",
-    "quote": "These Numbers are not sustainable for the United States of America.",
-    "extra": "“Every point of Interest costs 660 Billion Dollars”",
-    "extraAt": "every",
-    "speaker": "DONALD TRUMP",
-    "role": "President · Truth Social, Dec 8",
-    "tone": "red",
-    "dollars": true
-   }
+    "name": "Donald J. Trump",
+    "handle": "@realDonaldTrump",
+    "platform": "TRUTH SOCIAL",
+    "photo": "trump_portrait",
+    "kicker": "THE DAY BEFORE · DEC 8",
+    "date": "Dec 8, 2026",
+    "text": "To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. … Every point of Interest costs 660 Billion Dollars.",
+    "highlight": "Every point of Interest costs 660 Billion Dollars",
+    "cue": "posted"
+   },
+   "headline": "TRUMP TO THE FED: “NOT SUSTAINABLE”",
+   "media": [
+    {
+     "key": "trump_podium",
+     "alt": [
+      "trump_portrait"
+     ],
+     "title": "PRESIDENT DONALD TRUMP"
+    },
+    {
+     "key": "money_print",
+     "cue": "every",
+     "title": "$660 BILLION PER POINT, TRUMP SAYS"
+    }
+   ]
   },
   {
-   "scene": "headline",
+   "scene": "clipping",
    "source": "fortune",
-   "text": "Then the White House went further. Trump aide Natalie Harp emailed members of the Fed's Board of Governors, demanding a giant rate cut.",
+   "text": "Then the White House went further. Trump aide Natalie Harp emailed members of the Fed's Board of Governors, demanding a giant rate cut. Did the chair get it? Here's Warsh.",
    "props": {
     "kicker": "AN UNUSUAL EMAIL",
     "outlet": "FORTUNE",
@@ -434,34 +696,42 @@
     "stamp": "INBOX",
     "stampAt": "emailed",
     "email": true
-   }
+   },
+   "headline": "WHITE HOUSE AIDE EMAILS FED GOVERNORS",
+   "media": [
+    {
+     "key": "whitehouse",
+     "title": "THE WHITE HOUSE"
+    },
+    {
+     "key": "eccles",
+     "cue": "governors",
+     "title": "FED BOARD OF GOVERNORS"
+    }
+   ]
   },
   {
-   "scene": "quote",
-   "source": "fortune",
-   "text": "Warsh says he never got it. You might be disappointed to hear, he told reporters, I did not receive one of those emails.",
-   "props": {
-    "kicker": "WARSH RESPONDS",
-    "quote": "You might be disappointed to hear I did not receive one of those emails.",
-    "speaker": "KEVIN WARSH",
-    "role": "Federal Reserve Chair · Dec 9",
-    "tone": "paper"
-   }
+   "scene": "soundbite",
+   "source": "presser",
+   "clip": "sb_email",
+   "speaker": "FED CHAIR KEVIN WARSH",
+   "quote": "You might be disappointed to hear I did not receive one of those emails.",
+   "tag": "FED PRESS CONFERENCE · DEC 9",
+   "headline": "WARSH: “I DID NOT RECEIVE ONE OF THOSE EMAILS”",
+   "text": ""
   },
   {
-   "scene": "quote",
-   "source": "fortune",
-   "text": "He also said, independent does not mean isolated. The president, he said, is free to share his views on interest rates.",
-   "props": {
-    "kicker": "FED INDEPENDENCE",
-    "quote": "Independent does not mean isolated.",
-    "speaker": "KEVIN WARSH",
-    "role": "Federal Reserve Chair · Dec 9",
-    "tone": "navy"
-   }
+   "scene": "soundbite",
+   "source": "presser",
+   "clip": "sb_isolated",
+   "speaker": "FED CHAIR KEVIN WARSH",
+   "quote": "Independent does not mean isolated.",
+   "tag": "FED PRESS CONFERENCE · DEC 9",
+   "headline": "WARSH ON FED INDEPENDENCE",
+   "text": ""
   },
   {
-   "scene": "headline",
+   "scene": "clipping",
    "source": "foxpol",
    "text": "And the governors who did get the email? According to Warsh, none of them took it as that consequential. They voted to hike anyway. Twelve to zero.",
    "props": {
@@ -471,26 +741,50 @@
     "headline": "Kevin Warsh didn’t get Trump’s email, but the governors who did shrugged it off and voted to hike",
     "stamp": "12–0",
     "stampAt": "twelve"
-   }
+   },
+   "headline": "GOVERNORS SHRUG OFF EMAIL, VOTE 12–0",
+   "media": [
+    {
+     "key": "eccles",
+     "title": "FEDERAL RESERVE"
+    },
+    {
+     "key": "warsh_wh",
+     "cue": "warsh",
+     "title": "KEVIN WARSH · FED CHAIR"
+    }
+   ]
   },
   {
-   "scene": "quote",
+   "scene": "social",
    "source": "foxpol",
-   "text": "Trump's answer came within hours. Rather than raising rates, he wrote, they should lower them. And then: success does not cause inflation. Stupidity does.",
+   "text": "Trump's answer came within hours. Rather than raising rates, he wrote, they should lower them. Success does not cause inflation. Stupidity does.",
    "props": {
-    "kicker": "TRUMP HITS BACK",
-    "quote": "SUCCESS does not cause Inflation, STUPIDITY does.",
-    "extra": "“Rather than raising Rates, they should lower them.”",
-    "extraAt": "rather",
-    "speaker": "DONALD TRUMP",
-    "role": "President · Truth Social, Dec 9",
-    "tone": "red"
-   }
+    "name": "Donald J. Trump",
+    "handle": "@realDonaldTrump",
+    "platform": "TRUTH SOCIAL",
+    "photo": "trump_portrait",
+    "kicker": "TRUMP HITS BACK · DEC 9",
+    "date": "Dec 9, 2026",
+    "text": "Rather than raising Rates, they should lower them. … SUCCESS does not cause Inflation, STUPIDITY does.",
+    "highlight": "SUCCESS does not cause Inflation, STUPIDITY does.",
+    "cue": "rather"
+   },
+   "headline": "TRUMP: “SUCCESS DOES NOT CAUSE INFLATION”",
+   "media": [
+    {
+     "key": "trump_podium",
+     "alt": [
+      "trump_portrait"
+     ],
+     "title": "PRESIDENT DONALD TRUMP"
+    }
+   ]
   },
   {
    "scene": "bars",
    "source": "euronews",
-   "text": "Here's the irony. Trump picked Warsh to replace Jerome Powell. And Trump has said the Fed's rate should be as low as one percent. Today, it's above four.",
+   "text": "Here's the irony. Trump picked Warsh, and Trump has said the Fed's rate should be as low as one percent. Today, it's above four. In January, Trump called Warsh one of the great Fed chairmen, maybe the best.",
    "props": {
     "kicker": "THE IRONY",
     "max": 5,
@@ -510,7 +804,19 @@
       "at": "today"
      }
     ]
-   }
+   },
+   "headline": "TRUMP WANTS 1% · FED IS ABOVE 4%",
+   "media": [
+    {
+     "key": "trump_portrait",
+     "title": "PRESIDENT DONALD TRUMP"
+    },
+    {
+     "key": "warsh_swearing",
+     "cue": "january",
+     "title": "WARSH SWORN IN · MAY 22, 2026"
+    }
+   ]
   },
   {
    "scene": "chapter",
@@ -519,7 +825,14 @@
    "props": {
     "num": "3",
     "title": "WHAT IT MEANS FOR YOUR MONEY"
-   }
+   },
+   "headline": "PART 3: WHAT IT MEANS FOR YOUR MONEY",
+   "media": [
+    {
+     "key": "money_print",
+     "title": "YOUR MONEY"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -540,7 +853,14 @@
       "sub": "was 7.00% · effective Dec 10"
      }
     ]
-   }
+   },
+   "headline": "PRIME RATE JUMPS TO 7.25%",
+   "media": [
+    {
+     "key": "money_print",
+     "title": "CREDIT CARDS & LOANS"
+    }
+   ]
   },
   {
    "scene": "bars",
@@ -565,7 +885,14 @@
       "at": "seven"
      }
     ]
-   }
+   },
+   "headline": "30-YEAR MORTGAGE AT 7.21%",
+   "media": [
+    {
+     "key": "houses",
+     "title": "BUYING A HOME"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -590,7 +917,14 @@
       "at": "flat"
      }
     ]
-   }
+   },
+   "headline": "STOCKS DROP 1.4%, THEN RECOVER",
+   "media": [
+    {
+     "key": "exchange_floor",
+     "title": "WALL STREET (ARCHIVE)"
+    }
+   ]
   },
   {
    "scene": "stat",
@@ -617,7 +951,14 @@
       "at": "fell"
      }
     ]
-   }
+   },
+   "headline": "10-YEAR YIELD FALLS TO 4.92%",
+   "media": [
+    {
+     "key": "capitol",
+     "title": "U.S. TREASURY MARKET"
+    }
+   ]
   },
   {
    "scene": "chapter",
@@ -626,23 +967,63 @@
    "props": {
     "num": "4",
     "title": "WHAT HAPPENS NEXT"
-   }
+   },
+   "headline": "PART 4: WHAT HAPPENS NEXT",
+   "media": [
+    {
+     "key": "capitol",
+     "title": "WASHINGTON"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cpi",
+   "text": "This morning, the November inflation report came in. Consumer prices were up three point seven percent from a year ago. Core prices were up two point nine. Cheaper gas helped, falling to an average of three dollars and eighty-two cents a gallon.",
+   "props": {
+    "kicker": "NOVEMBER CPI · DEC 10",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "CPI, 12 MONTHS",
+      "value": 3.7,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "red",
+      "at": "three"
+     },
+     {
+      "label": "CORE CPI",
+      "value": 2.9,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "white",
+      "at": "core"
+     },
+     {
+      "label": "GAS, NOV AVG",
+      "text": "$3.82",
+      "color": "white",
+      "at": "gas"
+     }
+    ]
+   },
+   "headline": "NOVEMBER INFLATION: 3.7%",
+   "media": [
+    {
+     "key": "grocery",
+     "title": "PRICES AT THE STORE"
+    }
+   ]
   },
   {
    "scene": "stat",
    "source": "foxpol",
-   "text": "Next, the November inflation report lands. Then the Fed meets again on January twenty-sixth and twenty-seventh.",
+   "text": "The Fed meets again on January twenty-sixth and twenty-seventh. That's the next chance for another hike.",
    "props": {
     "kicker": "ON THE CALENDAR",
-    "tone": "paper",
+    "tone": "navy",
     "cards": [
-     {
-      "label": "INFLATION REPORT",
-      "text": "CPI",
-      "color": "white",
-      "at": "inflation",
-      "sub": "November data"
-     },
      {
       "label": "NEXT FED MEETING",
       "text": "JAN 26–27",
@@ -651,10 +1032,17 @@
       "small": true
      }
     ]
-   }
+   },
+   "headline": "NEXT FED MEETING: JAN 26–27",
+   "media": [
+    {
+     "key": "eccles",
+     "title": "FEDERAL RESERVE"
+    }
+   ]
   },
   {
-   "scene": "headline",
+   "scene": "clipping",
    "source": "sunday",
    "text": "And in Washington, there's a government funding deadline on December eleventh. If Congress doesn't act, parts of the government could shut down.",
    "props": {
@@ -664,7 +1052,14 @@
     "headline": "Government funding runs out December 11 unless Congress acts",
     "stamp": "DEADLINE",
     "stampAt": "deadline"
-   }
+   },
+   "headline": "SHUTDOWN DEADLINE: DEC 11",
+   "media": [
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL"
+    }
+   ]
   },
   {
    "scene": "list",
@@ -675,7 +1070,7 @@
     "question": true,
     "items": [
      {
-      "text": "Inflation: 3.8%",
+      "text": "Inflation: 3.7%",
       "at": "raising"
      },
      {
@@ -687,13 +1082,163 @@
       "at": "president"
      }
     ]
-   }
+   },
+   "headline": "CAN THE FED KEEP RAISING RATES?",
+   "media": [
+    {
+     "key": "eccles",
+     "title": "FEDERAL RESERVE"
+    },
+    {
+     "key": "trump_portrait",
+     "cue": "president",
+     "title": "PRESIDENT DONALD TRUMP"
+    }
+   ]
   },
   {
    "scene": "outro",
    "source": null,
    "text": "This is HUGA News. Subscribe, so you don't miss what happens next.",
    "props": {}
+  }
+ ],
+ "media_sources": [
+  {
+   "key": "warsh_portrait",
+   "commons": "File:Official portrait of Kevin M. Warsh (cropped).jpg",
+   "title": "KEVIN WARSH · FED CHAIR"
+  },
+  {
+   "key": "warsh_wh",
+   "commons": "File:Chair of the Federal Reserve Kevin Warsh at the White House on May 22, 2026 (cropped).jpg",
+   "title": "KEVIN WARSH · FED CHAIR"
+  },
+  {
+   "key": "warsh_swearing",
+   "commons": "File:Federal Reserve Chair Kevin Warsh delivers remarks at his swearing-in ceremony in the East Room of the White House, Friday, May 22, 2026. (Cropped).jpg",
+   "title": "WARSH SWORN IN · MAY 22, 2026"
+  },
+  {
+   "key": "trump_portrait",
+   "commons": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "title": "PRESIDENT DONALD TRUMP"
+  },
+  {
+   "key": "powell",
+   "commons": "File:Jerome H. Powell, Federal Reserve Chair (cropped).jpg",
+   "title": "JEROME POWELL · FORMER FED CHAIR"
+  },
+  {
+   "key": "eccles",
+   "commons": "File:Eccles Building (26088200676).jpg",
+   "title": "FEDERAL RESERVE · WASHINGTON"
+  },
+  {
+   "key": "capitol",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_96224000_20-lZ5sfOvkKZxaupwktQg4W2oZVs4EbG.mp4",
+   "author": "The U.S. Army, via Wikimedia Commons",
+   "license": "Public domain",
+   "title": "U.S. CAPITOL",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "whitehouse",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_91003234_13-rhdG4nZ51GWPIWzVuCgACJZccLBRHA.mp4",
+   "author": "The White House, via Wikimedia Commons",
+   "license": "Public domain",
+   "title": "THE WHITE HOUSE",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "trump_podium",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_164457478_17-I0jXSwaP48qxy6nUHF9OHvVVsvHIqL.mp4",
+   "author": "The Trump White House, via Wikimedia Commons",
+   "license": "Public domain",
+   "title": "PRESIDENT TRUMP · WHITE HOUSE",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "money_print",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/pre_doubtful_dollars_54-mJjKZjruUexdTRvXSoUddQUK2ZzabQ.mp4",
+   "author": "Prelinger Archives, \"Doubtful Dollars\" (1945)",
+   "license": "Public domain",
+   "title": "PRINTING DOLLARS",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "houses",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/pre_ReportToHome_109-vAzYhbBC6dlo2YnKVVlPFD1aHH28j9.mp4",
+   "author": "Prelinger Archives, \"A Report To Home Builders\"",
+   "license": "Public domain",
+   "title": "AMERICAN HOMES",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "exchange_floor",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/pre_big_board_18-mC06GwqceV27PX0UaVu16wzTBTjuYT.mp4",
+   "author": "Prelinger Archives, \"The Big Board\"",
+   "license": "Public domain",
+   "title": "NEW YORK STOCK EXCHANGE (ARCHIVE)",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "fed_plaque",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_92911309_29-bzB4Uw2RE7PRSqnD2ijTLcmrAZdstR.mp4",
+   "author": "US National Archives, via Wikimedia Commons",
+   "license": "Public domain",
+   "title": "FEDERAL RESERVE BANK (ARCHIVE)",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "grocery",
+   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_195467111_4-FNCZppdx5h6zlDhJ3AvZyI4vlBTbZP.mp4",
+   "author": "U.S. Navy video by Seaman Anthony Garro, via Wikimedia Commons",
+   "license": "Public domain",
+   "title": "PRICES AT THE STORE",
+   "note": "Find Any Footage clip (public domain); link valid until 2026-12-17."
+  },
+  {
+   "key": "presser",
+   "video_page": "https://players.brightcove.net/66043936001/default_default/index.html?videoId=6409483368112",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+   "author": "Federal Reserve Board",
+   "license": "Public domain (U.S. Government work)",
+   "title": "FED PRESS CONFERENCE · DEC 9"
+  },
+  {
+   "key": "warsh_podium",
+   "from": "presser",
+   "start": 45,
+   "end": 60,
+   "title": "WARSH PRESS CONFERENCE · DEC 9"
+  },
+  {
+   "key": "sb_further",
+   "from": "presser",
+   "phrase": "further action was needed",
+   "pad": [
+    3.5,
+    0.6
+   ]
+  },
+  {
+   "key": "sb_email",
+   "from": "presser",
+   "phrase": "I did not receive one of those emails",
+   "pad": [
+    0.8,
+    0.6
+   ]
+  },
+  {
+   "key": "sb_isolated",
+   "from": "presser",
+   "phrase": "Independent does not mean isolated",
+   "pad": [
+    0.6,
+    0.8
+   ]
   }
  ]
 }

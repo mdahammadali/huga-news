@@ -8,11 +8,14 @@ import jobs from '../content/jobs-nov-2026/script.json';
 import jobsT from './generated/jobs-nov-2026.json';
 import jensen from '../content/jensen-senate-dec-2026/script.json';
 import jensenT from './generated/jensen-senate-dec-2026.json';
+import fed from '../content/fed-hike-dec-2026-long/script.json';
+import fedT from './generated/fed-hike-dec-2026-long.json';
 
 // One entry per story: [composition id, script, timings from scripts/tts.py]
 const STORIES: [string, unknown, unknown][] = [
   ['NewsPreview', jobs, jobsT],
   ['JensenSenate', jensen, jensenT],
+  ['FedHike', fed, fedT],
 ];
 
 export const Root: React.FC = () => (

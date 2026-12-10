@@ -1,5 +1,5 @@
-import {Word, wordFrame} from '../lib/motion';
-import {C} from '../theme';
+import {Word, wordFrame} from '../../lib/motion';
+import {C} from '../../theme';
 
 /** Frame of the first word starting with `stem` (string from script.json). */
 export const at = (words: Word[], stem: string | undefined, fallback: number) =>

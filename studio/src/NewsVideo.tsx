@@ -21,6 +21,13 @@ import {Senators} from './scenes/kit/Senators';
 import {Market} from './scenes/kit/Market';
 import {Checklist} from './scenes/kit/Checklist';
 import {Next} from './scenes/kit/Next';
+import {RateUp} from './scenes/kit/RateUp';
+import {Stat} from './scenes/kit/Stat';
+import {Bars} from './scenes/kit/Bars';
+import {Clipping} from './scenes/kit/Clipping';
+import {Chapter} from './scenes/kit/Chapter';
+import {ListScene} from './scenes/kit/ListScene';
+import {Social} from './scenes/kit/Social';
 import {BroadcastVideo} from './BroadcastVideo';
 
 export type Story = {
@@ -38,6 +45,7 @@ const SCENES: Record<string, React.FC<SceneProps & any>> = {
   compare: Compare, claims: Claims, fed: Fed, outro: Outro,
   hearing: Hearing, timeline: Timeline, network: Network, quote: Quote,
   senators: Senators, market: Market, checklist: Checklist, next: Next,
+  rateup: RateUp, stat: Stat, bars: Bars, clipping: Clipping, chapter: Chapter, list: ListScene, social: Social,
 };
 
 const WIPE = 14;
@@ -45,7 +53,8 @@ const WIPE = 14;
 export const NewsVideo: React.FC<{story: Story; timings: Timings}> = ({story, timings}) => {
   loadFonts();
   const {fps} = useVideoConfig();
-  if (story.layout === 'broadcast') return <BroadcastVideo story={story} timings={timings} scenes={SCENES} />;
+  // Broadcast is the house style (see RULES.md); only stories that set layout: "paper" use the old full-screen papercut look.
+  if ((story.layout ?? 'broadcast') === 'broadcast') return <BroadcastVideo story={story} timings={timings} scenes={SCENES} />;
   const {slots} = buildTimeline(timings);
   const outroFrom = slots[slots.length - 1].from;
   return (

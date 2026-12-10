@@ -1,36 +1,113 @@
 {
-  "id": "jobs-nov-2026",
-  "title": "America Lost Jobs. Unemployment Fell. Here's Why.",
-  "ticker": "BREAKING: US economy sheds 6,000 jobs in November  •  Unemployment falls to 4.0%  •  Fed meets next week  •  ",
-  "date": "December 4, 2026",
-  "sources": [
-    {"id": "reuters", "label": "Reuters (via GV Wire), Dec 4 2026", "url": "https://gvwire.com/2026/12/04/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0/"},
-    {"id": "bls", "label": "U.S. Bureau of Labor Statistics, Employment Situation, Nov 2026", "url": "https://www.bls.gov/news.release/empsit.nr0.htm"}
-  ],
-  "beats": [
-    {"scene": "hook", "source": "reuters",
-     "text": "Economists expected ninety thousand new jobs in November. Instead, America lost six thousand.",
-     "props": {"expected": 90000, "actual": -6000}},
-    {"scene": "evidence", "source": "reuters",
-     "text": "That's from the Labor Department's report on Friday. And October was revised down too, from one hundred sixty-five thousand to one hundred forty-four thousand.",
-     "props": {"headline": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%", "outlet": "REUTERS", "bars": [{"label": "OCT (first)", "value": 165000}, {"label": "OCT (revised)", "value": 144000}, {"label": "NOV", "value": -6000}]}},
-    {"scene": "rate", "source": "reuters",
-     "text": "But here's the twist. The unemployment rate actually fell, to four percent.",
-     "props": {"from": 4.1, "to": 4.0}},
-    {"scene": "workforce", "source": "reuters",
-     "text": "Why? The workforce is shrinking. Retirements and tougher immigration enforcement mean the economy may now need just zero to forty thousand new jobs a month to keep up.",
-     "props": {"rangeLow": 0, "rangeHigh": 40000}},
-    {"scene": "compare", "source": "reuters",
-     "text": "In twenty twenty-four, that number was above one hundred fifty thousand.",
-     "props": {"bars": [{"label": "2024", "value": 150000, "note": "150K+"}, {"label": "NOW", "value": 40000, "note": "0–40K"}]}},
-    {"scene": "claims", "source": "reuters",
-     "text": "And first-time jobless claims just hit their lowest level in about fifty-seven years.",
-     "props": {"years": 57}},
-    {"scene": "fed", "source": "reuters",
-     "text": "So is this a warning sign, or just a smaller America at work? All eyes now turn to the Federal Reserve. Economists expect a rate hike at next week's meeting.",
-     "props": {"label": "FED MEETING", "day": "NEXT WED"}},
-    {"scene": "outro", "source": null,
-     "text": "This is HUGA News. Subscribe, so you don't miss what happens next.",
-     "props": {}}
-  ]
+ "id": "jobs-nov-2026",
+ "title": "America Lost Jobs. Unemployment Fell. Here's Why.",
+ "ticker": "BREAKING: US economy sheds 6,000 jobs in November  •  Unemployment falls to 4.0%  •  Fed meets next week  •  ",
+ "date": "December 4, 2026",
+ "sources": [
+  {
+   "id": "reuters",
+   "label": "Reuters (via GV Wire), Dec 4 2026",
+   "url": "https://gvwire.com/2026/12/04/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0/"
+  },
+  {
+   "id": "bls",
+   "label": "U.S. Bureau of Labor Statistics, Employment Situation, Nov 2026",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+  }
+ ],
+ "beats": [
+  {
+   "scene": "hook",
+   "source": "reuters",
+   "text": "Economists expected ninety thousand new jobs in November. Instead, America lost six thousand.",
+   "props": {
+    "expected": 90000,
+    "actual": -6000
+   }
+  },
+  {
+   "scene": "evidence",
+   "source": "reuters",
+   "text": "That's from the Labor Department's report on Friday. And October was revised down too, from one hundred sixty-five thousand to one hundred forty-four thousand.",
+   "props": {
+    "headline": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
+    "outlet": "REUTERS",
+    "bars": [
+     {
+      "label": "OCT (first)",
+      "value": 165000
+     },
+     {
+      "label": "OCT (revised)",
+      "value": 144000
+     },
+     {
+      "label": "NOV",
+      "value": -6000
+     }
+    ]
+   }
+  },
+  {
+   "scene": "rate",
+   "source": "reuters",
+   "text": "But here's the twist. The unemployment rate actually fell, to four percent.",
+   "props": {
+    "from": 4.1,
+    "to": 4.0
+   }
+  },
+  {
+   "scene": "workforce",
+   "source": "reuters",
+   "text": "Why? The workforce is shrinking. Retirements and tougher immigration enforcement mean the economy may now need just zero to forty thousand new jobs a month to keep up.",
+   "props": {
+    "rangeLow": 0,
+    "rangeHigh": 40000
+   }
+  },
+  {
+   "scene": "compare",
+   "source": "reuters",
+   "text": "In twenty twenty-four, that number was above one hundred fifty thousand.",
+   "props": {
+    "bars": [
+     {
+      "label": "2024",
+      "value": 150000,
+      "note": "150K+"
+     },
+     {
+      "label": "NOW",
+      "value": 40000,
+      "note": "0–40K"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "claims",
+   "source": "reuters",
+   "text": "And first-time jobless claims just hit their lowest level in about fifty-seven years.",
+   "props": {
+    "years": 57
+   }
+  },
+  {
+   "scene": "fed",
+   "source": "reuters",
+   "text": "So is this a warning sign, or just a smaller America at work? All eyes now turn to the Federal Reserve. Economists expect a rate hike at next week's meeting.",
+   "props": {
+    "label": "FED MEETING",
+    "day": "NEXT WED"
+   }
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, so you don't miss what happens next.",
+   "props": {}
+  }
+ ],
+ "layout": "paper"
 }

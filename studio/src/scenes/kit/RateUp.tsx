@@ -1,10 +1,10 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
-import {C, F} from '../theme';
-import {ease, pop} from '../lib/motion';
-import {PaperBackdrop, PaperPiece} from '../lib/paper';
-import {Camera, Layer} from '../brand/Brand';
-import {Kicker, SceneProps, Stamp} from '../scenes/common';
+import {C, F} from '../../theme';
+import {ease, pop} from '../../lib/motion';
+import {PaperBackdrop, PaperPiece} from '../../lib/paper';
+import {Camera, Layer} from '../../brand/Brand';
+import {Kicker, SceneProps, Stamp} from '../common';
 import {at} from './util';
 
 const Building: React.FC = () => (

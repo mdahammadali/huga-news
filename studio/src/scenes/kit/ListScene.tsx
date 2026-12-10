@@ -1,10 +1,10 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
-import {C, F} from '../theme';
-import {pop} from '../lib/motion';
-import {PaperBackdrop, PaperPiece} from '../lib/paper';
-import {Camera, Layer} from '../brand/Brand';
-import {Kicker, SceneProps} from '../scenes/common';
+import {C, F} from '../../theme';
+import {pop} from '../../lib/motion';
+import {PaperBackdrop, PaperPiece} from '../../lib/paper';
+import {Camera, Layer} from '../../brand/Brand';
+import {Kicker, SceneProps} from '../common';
 import {at} from './util';
 
 /** Paper strips that drop in one by one (agenda or recap). */

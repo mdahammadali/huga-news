@@ -1,14 +1,14 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
-import {C, F} from '../theme';
-import {pop} from '../lib/motion';
-import {PaperBackdrop, PaperPiece} from '../lib/paper';
-import {Camera, Layer} from '../brand/Brand';
-import {Highlight, Kicker, SceneProps, Stamp} from '../scenes/common';
+import {C, F} from '../../theme';
+import {pop} from '../../lib/motion';
+import {PaperBackdrop, PaperPiece} from '../../lib/paper';
+import {Camera, Layer} from '../../brand/Brand';
+import {Highlight, Kicker, SceneProps, Stamp} from '../common';
 import {at} from './util';
 
 /** Newspaper / post clipping that slides in, headline highlighted, optional stamp and envelope. */
-export const Headline: React.FC<SceneProps> = ({dur, words, props}) => {
+export const Clipping: React.FC<SceneProps> = ({dur, words, props}) => {
   const f = useCurrentFrame();
   const inY = (1 - pop(f, 0, 30, 14)) * 700;
   const tS = at(words, props.stampAt, dur - 50);

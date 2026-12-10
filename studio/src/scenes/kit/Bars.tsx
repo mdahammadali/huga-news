@@ -1,10 +1,10 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
-import {C, F} from '../theme';
-import {ease} from '../lib/motion';
-import {PaperBackdrop, PaperPiece} from '../lib/paper';
-import {Camera, Layer} from '../brand/Brand';
-import {Kicker, SceneProps} from '../scenes/common';
+import {C, F} from '../../theme';
+import {ease} from '../../lib/motion';
+import {PaperBackdrop, PaperPiece} from '../../lib/paper';
+import {Camera, Layer} from '../../brand/Brand';
+import {Kicker, SceneProps} from '../common';
 import {at, col} from './util';
 
 type Bar = {label: string; value: number; note: string; color?: string; at?: string};

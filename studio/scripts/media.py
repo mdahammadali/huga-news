@@ -1,0 +1,164 @@
+"""Fetch every picture, b-roll clip and soundbite a story needs, and write public/<id>/media/manifest.json.
+
+Usage:  python scripts/media.py content/<id>/script.json
+
+script.json -> "media_sources": a list of items, each with a unique "key" (what beats refer to) and ONE of:
+  {"key": "warsh", "commons": "File:Official portrait of Kevin M. Warsh (cropped).jpg"}
+        Wikimedia Commons file. Author and licence are read from Commons itself.
+  {"key": "capitol", "url": "https://...mp4", "author": "...", "license": "Public domain"}
+        Direct download (Find Any Footage clip links, agency photo URLs). Give author + licence.
+  {"key": "presser", "video_page": "https://www.federalreserve.gov/...htm", "author": "...", "license": "..."}
+        A full video page (needs `pip install yt-dlp`). Used as the source for soundbites, never shown whole.
+  {"key": "sb_email", "from": "presser", "phrase": "I did not receive one of those emails", "pad": [0.5, 0.6]}
+        Soundbite cut from a downloaded video: the phrase is found with faster-whisper word timings
+        (or give "start"/"end" seconds). The clip keeps its real audio.
+Only public-domain / CC media with a credit. Items already downloaded are skipped. Anything that fails is
+listed at the end; fix it or remove the beats that use it before rendering.
+"""
+import html, json, re, subprocess, sys, urllib.parse, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+UA = {"User-Agent": "huga-studio/1.0 (news video pipeline)"}
+
+
+def get(url, timeout=120):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+
+
+def strip(s):
+    return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+
+
+def commons(title, dst_dir, key):
+    q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600,
+                                "titles": title, "format": "json"})
+    pages = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"]
+    info = next(iter(pages.values()))["imageinfo"][0]
+    meta = info.get("extmetadata", {})
+    url = info.get("thumburl") or info["url"]
+    ext = Path(urllib.parse.urlparse(url).path).suffix.lower() or ".jpg"
+    f = dst_dir / f"{key}{ext}"
+    if not (f.exists() and f.stat().st_size):
+        f.write_bytes(get(url))
+    return f.name, {"author": strip(meta.get("Artist", {}).get("value")) or "Wikimedia Commons",
+                    "license": strip(meta.get("LicenseShortName", {}).get("value")),
+                    "source_url": info.get("descriptionurl")}
+
+
+def plain(url, dst_dir, key):
+    ext = Path(urllib.parse.urlparse(url).path).suffix.lower() or ".bin"
+    f = dst_dir / f"{key}{ext}"
+    if not (f.exists() and f.stat().st_size):
+        f.write_bytes(get(url, 300))
+    return f.name
+
+
+def page_video(url, dst_dir, key):
+    f = dst_dir / f"{key}.mp4"
+    if not (f.exists() and f.stat().st_size):
+        subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "best[height<=720][ext=mp4]/best[height<=720]/best",
+                        "--merge-output-format", "mp4", "-o", str(f), url], check=True)
+    return f.name
+
+
+_W = {}
+
+
+def words_of(path):
+    """Word timings of a long video, cached next to it as <file>.words.json."""
+    cache = path.with_suffix(".words.json")
+    if cache.exists():
+        return json.loads(cache.read_text(encoding="utf-8"))
+    from faster_whisper import WhisperModel
+    m = _W.setdefault("m", WhisperModel("base.en", device="cpu", compute_type="int8"))
+    segs, _ = m.transcribe(str(path), word_timestamps=True, language="en", vad_filter=True)
+    out = [{"w": w.word, "s": round(w.start, 2), "e": round(w.end, 2)} for s in segs for w in (s.words or [])]
+    cache.write_text(json.dumps(out), encoding="utf-8")
+    return out
+
+
+def find_phrase(words, phrase):
+    norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    p = [norm(x) for x in phrase.split() if norm(x)]
+    ws = [norm(w["w"]) for w in words]
+    best = None
+    for i in range(len(ws)):
+        if ws[i] != p[0]:
+            continue
+        # allow a couple of misheard words: score = matched tokens in order within a window
+        j, k, hit = i, 0, 0
+        while j < len(ws) and k < len(p) and j < i + len(p) + 4:
+            if ws[j] == p[k]:
+                hit += 1
+                k += 1
+            elif k + 1 < len(p) and ws[j] == p[k + 1]:
+                k += 2
+                hit += 1
+            j += 1
+        if hit >= max(2, int(len(p) * 0.7)) and (not best or hit > best[2]):
+            best = (words[i]["s"], words[j - 1]["e"], hit)
+    return best
+
+
+def cut(src, dst, start, end):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-to", f"{end:.2f}", "-i", str(src),
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", str(dst)], check=True)
+
+
+def main():
+    story = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    d = ROOT / "public" / story["id"] / "media"
+    d.mkdir(parents=True, exist_ok=True)
+    man_path = d / "manifest.json"
+    manifest = {m["key"]: m for m in (json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else [])}
+    failed = []
+    items = story.get("media_sources", [])
+    for it in sorted(items, key=lambda x: "from" in x):  # sources before the soundbites cut from them
+        k = it["key"]
+        try:
+            entry = {"key": k, "title": it.get("title", ""), "author": it.get("author", ""), "license": it.get("license", ""),
+                     "source_url": it.get("source_url", it.get("url", it.get("video_page", "")))}
+            if "commons" in it:
+                name, meta = commons(it["commons"], d, k)
+                entry.update({kk: v for kk, v in meta.items() if v and not it.get(kk)})
+            elif "url" in it:
+                name = plain(it["url"], d, k)
+            elif "video_page" in it:
+                name = page_video(it["video_page"], d, k)
+            elif "from" in it:
+                src = manifest[it["from"]]
+                srcp = d / src["file"]
+                if "start" in it:
+                    s, e = it["start"], it["end"]
+                else:
+                    hit = find_phrase(words_of(srcp), it["phrase"])
+                    if not hit:
+                        raise RuntimeError(f"phrase not found: {it['phrase']!r}")
+                    pad = it.get("pad", [0.4, 0.6])
+                    s, e = max(0, hit[0] - pad[0]), hit[1] + pad[1]
+                name = f"{k}.mp4"
+                if not (d / name).exists():
+                    cut(srcp, d / name, s, e)
+                entry.update({"author": entry["author"] or src.get("author", ""), "license": entry["license"] or src.get("license", ""),
+                              "source_url": src.get("source_url", ""), "start": round(s, 2), "end": round(e, 2)})
+            else:
+                raise RuntimeError("no commons/url/video_page/from")
+            entry["file"] = name
+            manifest[k] = entry
+            print(f"ok    {k:22} {name}")
+        except Exception as ex:  # keep going; report at the end
+            failed.append((k, str(ex)[:200]))
+            print(f"FAIL  {k:22} {ex}")
+    man_path.write_text(json.dumps(list(manifest.values()), indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"\n{len(manifest)} media items in {man_path}")
+    if failed:
+        print("MISSING (fix, or remove the beats/cues that use them):")
+        for k, e in failed:
+            print(f"  {k}: {e}")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
