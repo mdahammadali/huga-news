@@ -4,7 +4,8 @@ Usage:  python scripts/media.py content/<id>/script.json
 
 script.json -> "media_sources": a list of items, each with a unique "key" (what beats refer to) and ONE of:
   {"key": "warsh", "commons": "File:Official portrait of Kevin M. Warsh (cropped).jpg"}
-        Wikimedia Commons file. Author and licence are read from Commons itself.
+        Wikimedia Commons file. Author and licence are read from Commons itself. Add "commons_search": "<words>"
+        to fall back to the first Commons search hit when the exact file name is missing (or give only that).
   {"key": "capitol", "url": "https://...mp4", "author": "...", "license": "Public domain"}
         Direct download (Find Any Footage clip links, agency photo URLs). Give author + licence.
   {"key": "presser", "video_page": "https://www.federalreserve.gov/...htm", "author": "...", "license": "..."}
@@ -30,11 +31,28 @@ def strip(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
-def commons(title, dst_dir, key):
+def commons_find(query):
+    """First Commons file (photo) matching a search, for when an exact file name is unknown or wrong."""
+    q = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": query + " filetype:bitmap",
+                                "srnamespace": 6, "srlimit": 5, "format": "json"})
+    hits = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["search"]
+    if not hits:
+        raise RuntimeError(f"no Commons file for search {query!r}")
+    return hits[0]["title"]
+
+
+def commons(title, dst_dir, key, search=None):
+    if not title and search:
+        title = commons_find(search)
     q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600,
                                 "titles": title, "format": "json"})
     pages = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"]
-    info = next(iter(pages.values()))["imageinfo"][0]
+    page = next(iter(pages.values()))
+    if "imageinfo" not in page:
+        if search:
+            return commons(commons_find(search), dst_dir, key)
+        raise RuntimeError(f"Commons file not found: {title!r}")
+    info = page["imageinfo"][0]
     meta = info.get("extmetadata", {})
     url = info.get("thumburl") or info["url"]
     ext = Path(urllib.parse.urlparse(url).path).suffix.lower() or ".jpg"
@@ -120,8 +138,8 @@ def main():
         try:
             entry = {"key": k, "title": it.get("title", ""), "author": it.get("author", ""), "license": it.get("license", ""),
                      "source_url": it.get("source_url", it.get("url", it.get("video_page", "")))}
-            if "commons" in it:
-                name, meta = commons(it["commons"], d, k)
+            if "commons" in it or "commons_search" in it:
+                name, meta = commons(it.get("commons"), d, k, it.get("commons_search"))
                 entry.update({kk: v for kk, v in meta.items() if v and not it.get(kk)})
             elif "url" in it:
                 name = plain(it["url"], d, k)

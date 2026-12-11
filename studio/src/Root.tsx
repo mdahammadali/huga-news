@@ -10,12 +10,15 @@ import jensen from '../content/jensen-senate-dec-2026/script.json';
 import jensenT from './generated/jensen-senate-dec-2026.json';
 import fed from '../content/fed-hike-dec-2026-long/script.json';
 import fedT from './generated/fed-hike-dec-2026-long.json';
+import aihack from '../content/ai-hack-dec-2026/script.json';
+import aihackT from './generated/ai-hack-dec-2026.json';
 
 // One entry per story: [composition id, script, timings from scripts/tts.py]
 const STORIES: [string, unknown, unknown][] = [
   ['NewsPreview', jobs, jobsT],
   ['JensenSenate', jensen, jensenT],
   ['FedHike', fed, fedT],
+  ['AiHack', aihack, aihackT],
 ];
 
 export const Root: React.FC = () => (
