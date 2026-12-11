@@ -13,7 +13,9 @@ export const Bars: React.FC<SceneProps> = ({dur, words, props}) => {
   const f = useCurrentFrame();
   const bars = props.bars as Bar[];
   const max = props.max as number;
-  const base = 700, H = 380, bw = 300, gap = 260;
+  const base = 700, H = 380;
+  // 4+ bars must still fit the 1920 frame (4 x 300 + 3 x 260 ran off the left edge)
+  const bw = bars.length > 3 ? 250 : 300, gap = bars.length > 3 ? 170 : 260;
   const left0 = (1920 - (bars.length * bw + (bars.length - 1) * gap)) / 2;
   const tops: number[] = [];
   return (
@@ -32,7 +34,7 @@ export const Bars: React.FC<SceneProps> = ({dur, words, props}) => {
             <div key={i} style={{position: 'absolute', left: left0 + i * (bw + gap), width: bw, top: base - h, height: h}}>
               <PaperPiece seed={'bb' + i + b.label} color={c} style={{inset: 0}} jag={1.2} />
               <div style={{position: 'absolute', left: -60, right: -60, top: -110, textAlign: 'center', fontFamily: F.head, fontSize: 96, color: c, opacity: g, textShadow: '0 4px 10px rgba(0,0,0,.45)'}}>{b.note}</div>
-              <div style={{position: 'absolute', left: -80, right: -80, top: h + 22, textAlign: 'center', fontFamily: F.head, fontSize: 44, color: C.white, opacity: g}}>{b.label}</div>
+              <div style={{position: 'absolute', left: -Math.min(80, gap / 2 - 10), right: -Math.min(80, gap / 2 - 10), top: h + 22, textAlign: 'center', fontFamily: F.head, fontSize: 44, color: C.white, opacity: g}}>{b.label}</div>
             </div>
           );
         })}

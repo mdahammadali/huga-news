@@ -8,6 +8,9 @@ import {Kicker, SceneProps, Stamp} from '../common';
 import {DollarRain} from './DollarRain';
 import {at, col, onCol} from './util';
 
+// shrink a big number/word so it stays inside its card (headline font is ~0.56 em per character)
+const fit = (text: string, size: number, width: number) => Math.min(size, width / (Math.max(1, String(text).length) * 0.56));
+
 type Card = {small?: boolean; label: string; value?: number; text?: string; decimals?: number; suffix?: string; color?: string; at?: string; sub?: string};
 
 export const Stat: React.FC<SceneProps> = ({dur, words, props}) => {
@@ -36,7 +39,7 @@ export const Stat: React.FC<SceneProps> = ({dur, words, props}) => {
             <PaperPiece key={i} seed={'st' + i + c.label} color={bg} style={{left: left0 + i * (w + gap), top: 330, width: w, height: 430, transform: `scale(${s}) rotate(${i % 2 ? 2.5 : -2.5}deg)`}} shadow={1.5} jag={0.8}>
               <div style={{padding: '36px 46px', fontFamily: F.head, color: fg, textAlign: 'center'}}>
                 <div style={{fontSize: n === 3 ? 42 : 50, letterSpacing: 3}}>{c.label}</div>
-                <div style={{fontSize: (n === 1 ? 230 : n === 2 ? 190 : 150) * (c.small ? 0.62 : 1), lineHeight: 1.05, color: c.color === 'white' ? C.navy : fg}}>{shown}</div>
+                <div style={{fontSize: fit(shown, (n === 1 ? 230 : n === 2 ? 190 : 150) * (c.small ? 0.62 : 1), w - 100), lineHeight: 1.05, color: c.color === 'white' ? C.navy : fg}}>{shown}</div>
                 {c.sub && <div style={{fontFamily: F.body, fontWeight: 800, fontSize: 32, opacity: 0.85}}>{c.sub}</div>}
               </div>
             </PaperPiece>
@@ -45,7 +48,7 @@ export const Stat: React.FC<SceneProps> = ({dur, words, props}) => {
       </Layer>
       <Layer depth={1} dur={dur}>
         {props.stamp && (
-          <Stamp text={props.stamp.text} at={at(words, props.stamp.at, dur - 40) + 2} style={{left: n === 1 ? 1320 : 1180, top: n === 1 ? 250 : 760}} color={col(props.stamp.color || 'gold')} size={86} rot={-9} />
+          <Stamp text={props.stamp.text} at={at(words, props.stamp.at, dur - 40) + 2} style={{left: Math.min(n === 1 ? 1320 : 1180, 1860 - props.stamp.text.length * 0.56 * 86), top: n === 1 ? 250 : 760}} color={col(props.stamp.color || 'gold')} size={86} rot={-9} />
         )}
       </Layer>
     </Camera>
