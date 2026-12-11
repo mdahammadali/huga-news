@@ -132,7 +132,9 @@
     {
      "key": "usda",
      "title": "U.S. DEPARTMENT OF AGRICULTURE",
-     "cue": "agriculture"
+     "cue": "agriculture",
+     "fit": "contain",
+     "bg": "#0B1F3A"
     },
     {
      "key": "treasury",
@@ -351,7 +353,7 @@
    "media": [
     {
      "key": "servers",
-     "title": "MILITARY SERVERS (FILE)"
+     "title": "SERVERS (FILE)"
     },
     {
      "key": "typing",
@@ -407,7 +409,9 @@
     {
      "key": "usda",
      "title": "U.S. DEPARTMENT OF AGRICULTURE",
-     "cue": "agriculture"
+     "cue": "agriculture",
+     "fit": "contain",
+     "bg": "#0B1F3A"
     },
     {
      "key": "treasury",
@@ -575,7 +579,7 @@
    "media": [
     {
      "key": "servers",
-     "title": "NETWORK SERVERS (FILE)"
+     "title": "SERVERS (FILE)"
     },
     {
      "key": "typing",
@@ -1124,36 +1128,31 @@
   },
   {
    "scene": "stat",
-   "source": "nacionale",
-   "text": "The administration has also said that some recent government outages were not one coordinated cyberattack. Director of National Intelligence Jay Clayton's view, as reported, is that they mostly came from rushed patching and upgrades.",
+   "source": "nextgov",
+   "text": "The Pentagon, for its part, says it is carrying out planned, highly coordinated upgrades to its unclassified networks. And it says the temporary downtime has no impact on critical missions or classified networks.",
    "props": {
-    "kicker": "THE ADMINISTRATION'S VIEW",
+    "kicker": "THE PENTAGON'S VIEW",
     "tone": "paper",
     "cards": [
      {
-      "label": "RECENT OUTAGES",
-      "text": "NOT COORDINATED",
+      "label": "PENTAGON SAYS",
+      "text": "PLANNED UPGRADES",
       "color": "navy",
-      "at": "coordinated"
+      "at": "planned"
      },
      {
-      "label": "DNI JAY CLAYTON (AS REPORTED)",
-      "text": "RUSHED PATCHES",
+      "label": "CLASSIFIED NETWORKS",
+      "text": "NO IMPACT",
       "color": "red",
-      "at": "rushed"
+      "at": "classified"
      }
     ]
    },
-   "headline": "ADMINISTRATION: OUTAGES NOT ONE COORDINATED ATTACK",
+   "headline": "PENTAGON: DOWNTIME IS PLANNED UPGRADES",
    "media": [
     {
-     "key": "whitehouse",
-     "title": "THE WHITE HOUSE"
-    },
-    {
-     "key": "capitol",
-     "title": "WASHINGTON",
-     "cue": "clayton"
+     "key": "pentagon",
+     "title": "THE PENTAGON"
     }
    ]
   },
@@ -1509,10 +1508,8 @@
   },
   {
    "key": "whitehouse",
-   "url": "https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/com_91003234_13-rhdG4nZ51GWPIWzVuCgACJZccLBRHA.mp4",
-   "author": "The White House, via Wikimedia Commons",
-   "license": "Public domain",
-   "title": "THE WHITE HOUSE"
+   "title": "THE WHITE HOUSE",
+   "commons": "File:The White House North Portico in Washington, D.C.jpg"
   },
   {
    "key": "trump_podium",
@@ -1557,8 +1554,8 @@
   },
   {
    "key": "fort_meade",
-   "commons_search": "United States Cyber Command headquarters Fort Meade building",
-   "title": "U.S. CYBER COMMAND · FORT MEADE"
+   "title": "U.S. CYBER COMMAND · FORT MEADE (2010 FILE)",
+   "commons": "File:Defense.gov News Photo 100521-D-7203C-010 - Secretary of Defense Robert M. Gates speaks during the activation ceremony of U.S. Cyber Command at Fort Meade, Md., on May 21, 2010.jpg"
   },
   {
    "key": "fbi_hq",
@@ -1572,8 +1569,8 @@
   },
   {
    "key": "usda",
-   "commons_search": "Jamie L. Whitten Building USDA Washington",
-   "title": "U.S. DEPARTMENT OF AGRICULTURE"
+   "title": "U.S. DEPARTMENT OF AGRICULTURE",
+   "commons": "File:Seal of the United States Department of Agriculture.svg"
   },
   {
    "key": "treasury",
@@ -1582,8 +1579,8 @@
   },
   {
    "key": "servers",
-   "commons_search": "server racks data center",
-   "title": "SERVERS"
+   "title": "SERVERS",
+   "commons": "File:Wikimedia Foundation Servers-8055 13.jpg"
   },
   {
    "key": "seoul",
@@ -1603,17 +1600,18 @@
   },
   {
    "key": "mace_hearing",
-   "video_page": "https://www.youtube.com/watch?v=rp9UUDfmsas",
+   "video_page": "https://www.youtube.com/watch?v=GpSo2YzAtWw",
    "source_url": "https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/",
    "author": "House Committee on Oversight and Government Reform",
    "license": "Public domain (U.S. Government work)",
-   "title": "HOUSE OVERSIGHT HEARING · DEC 2"
+   "title": "HOUSE OVERSIGHT HEARING · DEC 2",
+   "section": "0-1500"
   },
   {
    "key": "mace_speaking",
    "from": "mace_hearing",
-   "start": 8,
-   "end": 26,
+   "start": 86,
+   "end": 101,
    "title": "HOUSE OVERSIGHT HEARING · DEC 2"
   },
   {

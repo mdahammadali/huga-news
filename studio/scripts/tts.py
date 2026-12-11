@@ -365,6 +365,9 @@ def main():
     ap.add_argument("script")
     ap.add_argument("--provider", default="auto", choices=["auto"] + list(PROVIDERS))
     ap.add_argument("--voice", default=None)
+    ap.add_argument("--redo", default=None,
+                    help="comma list of story beat indexes to re-voice after a text fix; every other beat keeps its "
+                         "existing beat_N.wav and the provider recorded in src/generated/<id>.json is reused")
     a = ap.parse_args()
     load_env()
     story = json.loads(Path(a.script).read_text(encoding="utf-8"))
@@ -373,7 +376,25 @@ def main():
     outdir.mkdir(parents=True, exist_ok=True)
     from soundbites import is_soundbite, merge
     voiced = [b for b in story["beats"] if not is_soundbite(b)]
-    if a.provider == "auto":
+    if a.redo:
+        import shutil, tempfile
+        prev = json.loads((ROOT / "src" / "generated" / f"{sid}.json").read_text(encoding="utf-8"))
+        used = prev["provider"]
+        want = {int(x) for x in a.redo.split(",")}
+        vidx = [i for i, b in enumerate(story["beats"]) if not is_soundbite(b)]
+        voice = a.voice or os.environ.get(f"{used.upper()}_VOICE") or PROVIDERS[used][2]
+        res = []
+        for vi, (si, b) in enumerate(zip(vidx, voiced)):
+            p = outdir / f"beat_{vi}.wav"
+            if si in want:
+                with tempfile.TemporaryDirectory() as td:
+                    (q, words), = produce(used, [b], Path(td), voice)
+                    shutil.move(str(q), str(p))
+                print(f"re-voiced story beat {si} -> {p.name}")
+                res.append((p, words))
+            else:
+                res.append((p, None))
+    elif a.provider == "auto":
         used, res = run_auto(voiced, outdir)
     else:
         _, _, default_voice = PROVIDERS[a.provider]

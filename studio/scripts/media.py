@@ -9,14 +9,15 @@ script.json -> "media_sources": a list of items, each with a unique "key" (what 
   {"key": "capitol", "url": "https://...mp4", "author": "...", "license": "Public domain"}
         Direct download (Find Any Footage clip links, agency photo URLs). Give author + licence.
   {"key": "presser", "video_page": "https://www.federalreserve.gov/...htm", "author": "...", "license": "..."}
-        A full video page (needs `pip install yt-dlp`). Used as the source for soundbites, never shown whole.
+        A full video page (needs `pip install "yt-dlp[default]"` + node for YouTube). Used as the source for
+        soundbites, never shown whole. Add "section": "0-1500" to fetch only those seconds of a long hearing.
   {"key": "sb_email", "from": "presser", "phrase": "I did not receive one of those emails", "pad": [0.5, 0.6]}
         Soundbite cut from a downloaded video: the phrase is found with faster-whisper word timings
         (or give "start"/"end" seconds). The clip keeps its real audio.
 Only public-domain / CC media with a credit. Items already downloaded are skipped. Anything that fails is
 listed at the end; fix it or remove the beats that use it before rendering.
 """
-import html, json, re, subprocess, sys, urllib.parse, urllib.request
+import html, json, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,7 +25,15 @@ UA = {"User-Agent": "huga-studio/1.0 (news video pipeline)"}
 
 
 def get(url, timeout=120):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+    """GET with backoff on 429/5xx (Wikimedia rate-limits bursts of requests)."""
+    for attempt in range(6):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 5:
+                raise
+            wait = int(e.headers.get("Retry-After") or 0) or 5 * 2 ** attempt
+            time.sleep(min(wait, 60))
 
 
 def strip(s):
@@ -72,11 +81,17 @@ def plain(url, dst_dir, key):
     return f.name
 
 
-def page_video(url, dst_dir, key):
+def page_video(url, dst_dir, key, section=None):
     f = dst_dir / f"{key}.mp4"
     if not (f.exists() and f.stat().st_size):
-        subprocess.run([sys.executable, "-m", "yt_dlp", "-f", "best[height<=720][ext=mp4]/best[height<=720]/best",
-                        "--merge-output-format", "mp4", "-o", str(f), url], check=True)
+        cmd = [sys.executable, "-m", "yt_dlp", "-f", "best[height<=720][ext=mp4]/best[height<=720]/best",
+               "--merge-output-format", "mp4", "-o", str(f)]
+        node = shutil.which("node")  # YouTube now needs a JS runtime; yt-dlp only enables deno by default
+        if node and not shutil.which("deno"):
+            cmd += ["--js-runtimes", f"node:{node}"]
+        if section:  # e.g. "0-1500": only these seconds of a long hearing (faster download + transcription)
+            cmd += ["--download-sections", f"*{section}"]
+        subprocess.run(cmd + [url], check=True)
     return f.name
 
 
@@ -144,7 +159,7 @@ def main():
             elif "url" in it:
                 name = plain(it["url"], d, k)
             elif "video_page" in it:
-                name = page_video(it["video_page"], d, k)
+                name = page_video(it["video_page"], d, k, it.get("section"))
             elif "from" in it:
                 src = manifest[it["from"]]
                 srcp = d / src["file"]

@@ -1,3 +1,4 @@
+# NOTE: script.json was hand-edited after this generator ran (media fixes, Mace clip, Pentagon beat). Edit script.json, not this file.
 import json
 FAF="https://jpvxdjswj8wptvqb.public.blob.vercel-storage.com/clips/"
 def M(key,title,cue=None,alt=None,**kw):
@@ -93,9 +94,9 @@ beats=[
 {"scene":"quote","source":"nacionale","text":"And President Trump? He played it down. In a Fox News interview he said: We spy on China, they spy on us. And he added that he thinks America spies better.",
  "props":{"kicker":"TRUMP REACTS","quote":"We spy on China, they spy on us.","speaker":"PRESIDENT DONALD TRUMP","role":"Fox News interview","photo":"trump_portrait","notes":[{"cue":"better","text":"Says the U.S. spies better"}]},
  "headline":"TRUMP: 'WE SPY ON CHINA, THEY SPY ON US'","media":[M("trump_podium","PRESIDENT DONALD TRUMP",alt=["trump_portrait"]),M("whitehouse","THE WHITE HOUSE","added")]},
-{"scene":"stat","source":"nacionale","text":"The administration has also said that some recent government outages were not one coordinated cyberattack. Director of National Intelligence Jay Clayton's view, as reported, is that they mostly came from rushed patching and upgrades.",
- "props":{"kicker":"THE ADMINISTRATION'S VIEW","tone":"paper","cards":[{"label":"RECENT OUTAGES","text":"NOT COORDINATED","color":"navy","at":"coordinated"},{"label":"DNI JAY CLAYTON (AS REPORTED)","text":"RUSHED PATCHES","color":"red","at":"rushed"}]},
- "headline":"ADMINISTRATION: OUTAGES NOT ONE COORDINATED ATTACK","media":[M("whitehouse","THE WHITE HOUSE"),M("capitol","WASHINGTON","clayton")]},
+{"scene":"stat","source":"nextgov","text":"The Pentagon, for its part, says it is carrying out planned, highly coordinated upgrades to its unclassified networks. And it says the temporary downtime has no impact on critical missions or classified networks.",
+ "props":{"kicker":"THE PENTAGON'S VIEW","tone":"paper","cards":[{"label":"PENTAGON SAYS","text":"PLANNED UPGRADES","color":"navy","at":"planned"},{"label":"CLASSIFIED NETWORKS","text":"NO IMPACT","color":"red","at":"classified"}]},
+ "headline":"PENTAGON: DOWNTIME IS PLANNED UPGRADES","media":[M("pentagon","THE PENTAGON")]},
 {"scene":"checklist","source":"nacionale","text":"But here's the honest part. No U.S. agency has officially named who did this. We don't know if the C.I.A., F.B.I. and Agriculture hacks were the same group. We don't know what data was taken. And because Artex is free to copy, almost anyone could be using it.",
  "props":{"kicker":"WHAT WE DON'T KNOW","title":"Still unconfirmed","items":[{"cue":"officially","text":"No agency has named the attacker"},{"cue":"same","text":"Same group behind every hack?"},{"cue":"data","text":"What data was taken"},{"cue":"anyone","text":"Artex is free to copy"}]},
  "headline":"NO AGENCY HAS OFFICIALLY NAMED THE HACKERS","media":[M("capitol","U.S. CAPITOL"),M("typing","CODE (ILLUSTRATIVE)","artex")]},

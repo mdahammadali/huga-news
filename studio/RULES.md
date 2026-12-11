@@ -19,6 +19,11 @@ The engine applies them automatically; a story only opts out on purpose (`"layou
 - All media is listed once in `"media_sources"` and fetched with `python scripts/media.py content/<id>/script.json`
   (writes `public/<id>/media/manifest.json` with author + licence). Only public domain / CC, always credited
   (the outro lists credits automatically).
+- YouTube hearing videos need `pip install -U "yt-dlp[default]"` (JS challenge solver) and node on PATH; give
+  `"section": "0-1500"` to fetch only the part of a long hearing you cut from. Use the committee's own upload
+  (linked on its hearing page), not a re-upload. Commons 429s are retried automatically.
+- Look at every downloaded picture before rendering: `commons_search` can return the wrong building or a
+  construction shot. Prefer an exact `commons` file name.
 
 ## 3. Real soundbites
 - Open cold with a real clip of the key person (`"scene": "soundbite"`), and use 1–3 more in the body.
@@ -43,6 +48,8 @@ The engine applies them automatically; a story only opts out on purpose (`"layou
 - `python scripts/tts.py content/<id>/script.json` (provider `auto`): paid voices first in `TTS_ORDER`,
   Kokoro only as the automatic last resort. **Never deliver a Kokoro-only video**; if every paid voice fails,
   stop and fix the keys.
+- Fixed one beat's text after voicing? `python scripts/tts.py content/<id>/script.json --redo <beat index>`
+  re-voices only that beat with the same provider.
 
 ## 7. Render
 - Always on the owner's PC "opps": `npx remotion render src/index.ts <Comp> out/<id>.mp4 --gl=angle --concurrency=8`.

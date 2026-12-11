@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, staticFile} from 'remotion';
 import {C, F, fontCss} from './theme';
 import {useManifest} from './BroadcastVideo';
 
@@ -70,7 +70,10 @@ export const StoryThumb: React.FC<{id: string; spec: ThumbSpec}> = ({id, spec}) 
   return (
     <AbsoluteFill style={{background: C.navyDeep, fontFamily: F.head, overflow: 'hidden'}}>
       <style>{fontCss}</style>
-      {bg && <Img src={bg} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(2px) brightness(.45) saturate(.8)'}} />}
+      {bg && (/\.(mp4|webm|mov)$/i.test(bg)
+        // b-roll as background: take a still from 2 s in (Img cannot load a video file)
+        ? <OffthreadVideo src={bg} muted startFrom={60} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(2px) brightness(.45) saturate(.8)'}} />
+        : <Img src={bg} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(2px) brightness(.45) saturate(.8)'}} />)}
       <AbsoluteFill style={{background: `linear-gradient(90deg, ${C.navyDeep}F2 0%, ${C.navyDeep}CC 45%, transparent 75%)`}} />
       {right && (
         <div style={{position: 'absolute', right: 0, top: 0, width: 560, height: 720,

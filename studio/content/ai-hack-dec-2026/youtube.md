@@ -6,7 +6,14 @@ China-Linked Hackers Used AI to Break Into Cyber Command, FBI & CIA
 ## Description
 Foreign hackers broke into networks used by U.S. Cyber Command, the military unit that defends America online. It's the latest in a string of breaches at the CIA, FBI, Agriculture Department and Treasury. U.S. officials now suspect China-linked hackers using Artex, a free AI tool that can run almost an entire break-in on its own. China denies it. Here's what was hacked, how Artex works, the hidden wave of thousands of AI attacks, and what it means for you.
 
-CHAPTERS_PLACEHOLDER
+Chapters:
+0:00 Intro: Congress warns, Cyber Command hacked
+0:44 Part 1: What was hacked
+2:46 Part 2: What is Artex?
+4:22 Part 3: The hidden attack wave
+6:42 Part 4: Who's being blamed
+7:50 Part 5: What it means for you
+9:10 What comes next
 
 Sources:
 - Forbes, Dec 10 2026: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/
@@ -22,7 +29,7 @@ Sources:
 Media credits:
 - House Committee on Oversight and Government Reform hearing video (U.S. Government work, public domain)
 - B-roll: DVIDS (U.S. military), "AFCYBER B-Roll Package" and "Cyber Harmony 2024", public domain, via Find Any Footage
-- Capitol and White House footage: U.S. Army / The White House, via Wikimedia Commons, public domain
+- Capitol and White House footage/photos: U.S. Army / The White House, via Wikimedia Commons
 - Photos and seals via Wikimedia Commons (see the credits at the end of the video for authors and licences)
 
 This video is news commentary. Facts are from the sources above; nothing has been officially attributed by U.S. agencies.
