@@ -1,0 +1,682 @@
+{
+ "provider": "deepgram",
+ "beats": [
+  {
+   "audio": "putin-truce-short-dec-2026/beat_0.wav",
+   "duration": 3.72,
+   "words": [
+    {
+     "word": "Putin",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "just",
+     "start": 0.48,
+     "end": 0.76
+    },
+    {
+     "word": "agreed",
+     "start": 0.76,
+     "end": 1.0
+    },
+    {
+     "word": "to",
+     "start": 1.0,
+     "end": 1.22
+    },
+    {
+     "word": "pause",
+     "start": 1.22,
+     "end": 1.52
+    },
+    {
+     "word": "the",
+     "start": 1.52,
+     "end": 1.72
+    },
+    {
+     "word": "war",
+     "start": 1.72,
+     "end": 1.94
+    },
+    {
+     "word": "in",
+     "start": 1.94,
+     "end": 2.06
+    },
+    {
+     "word": "Ukraine.",
+     "start": 2.06,
+     "end": 2.42
+    },
+    {
+     "word": "For",
+     "start": 2.42,
+     "end": 2.86
+    },
+    {
+     "word": "six",
+     "start": 2.86,
+     "end": 3.06
+    },
+    {
+     "word": "days.",
+     "start": 3.06,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "audio": "putin-truce-short-dec-2026/beat_1.wav",
+   "duration": 9.08,
+   "words": [
+    {
+     "word": "Donald",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "word": "Trump",
+     "start": 0.52,
+     "end": 0.76
+    },
+    {
+     "word": "announced",
+     "start": 0.76,
+     "end": 0.98
+    },
+    {
+     "word": "it",
+     "start": 0.98,
+     "end": 1.24
+    },
+    {
+     "word": "Friday,",
+     "start": 1.24,
+     "end": 1.48
+    },
+    {
+     "word": "right",
+     "start": 1.68,
+     "end": 1.86
+    },
+    {
+     "word": "after",
+     "start": 1.86,
+     "end": 2.08
+    },
+    {
+     "word": "they",
+     "start": 2.08,
+     "end": 2.24
+    },
+    {
+     "word": "talked",
+     "start": 2.24,
+     "end": 2.44
+    },
+    {
+     "word": "on",
+     "start": 2.44,
+     "end": 2.62
+    },
+    {
+     "word": "the",
+     "start": 2.62,
+     "end": 2.7
+    },
+    {
+     "word": "phone.",
+     "start": 2.7,
+     "end": 2.92
+    },
+    {
+     "word": "New",
+     "start": 3.22,
+     "end": 3.22
+    },
+    {
+     "word": "Year's,",
+     "start": 3.22,
+     "end": 3.46
+    },
+    {
+     "word": "December",
+     "start": 3.54,
+     "end": 3.74
+    },
+    {
+     "word": "thirty-first",
+     "start": 3.74,
+     "end": 4.38
+    },
+    {
+     "word": "to",
+     "start": 4.38,
+     "end": 4.56
+    },
+    {
+     "word": "January",
+     "start": 4.56,
+     "end": 4.8
+    },
+    {
+     "word": "second.",
+     "start": 4.8,
+     "end": 5.2
+    },
+    {
+     "word": "Then",
+     "start": 6.02,
+     "end": 6.02
+    },
+    {
+     "word": "Orthodox",
+     "start": 6.02,
+     "end": 6.24
+    },
+    {
+     "word": "Christmas,",
+     "start": 6.24,
+     "end": 6.9
+    },
+    {
+     "word": "January",
+     "start": 7.4,
+     "end": 7.8
+    },
+    {
+     "word": "sixth",
+     "start": 7.8,
+     "end": 8.18
+    },
+    {
+     "word": "to",
+     "start": 8.18,
+     "end": 8.4
+    },
+    {
+     "word": "the",
+     "start": 8.4,
+     "end": 8.5
+    },
+    {
+     "word": "eighth.",
+     "start": 8.5,
+     "end": 8.68
+    }
+   ]
+  },
+  {
+   "audio": "putin-truce-short-dec-2026/beat_2.wav",
+   "duration": 8.16,
+   "words": [
+    {
+     "word": "Notice",
+     "start": 0.0,
+     "end": 0.58
+    },
+    {
+     "word": "what's",
+     "start": 0.58,
+     "end": 0.84
+    },
+    {
+     "word": "missing?",
+     "start": 0.84,
+     "end": 1.08
+    },
+    {
+     "word": "December",
+     "start": 1.86,
+     "end": 1.86
+    },
+    {
+     "word": "twenty-fifth.",
+     "start": 1.86,
+     "end": 3.36
+    },
+    {
+     "word": "That's",
+     "start": 3.36,
+     "end": 3.44
+    },
+    {
+     "word": "when",
+     "start": 3.44,
+     "end": 3.54
+    },
+    {
+     "word": "Ukraine",
+     "start": 3.54,
+     "end": 3.7
+    },
+    {
+     "word": "celebrates",
+     "start": 3.7,
+     "end": 4.28
+    },
+    {
+     "word": "Christmas.",
+     "start": 4.28,
+     "end": 4.68
+    },
+    {
+     "word": "And",
+     "start": 5.7,
+     "end": 5.9
+    },
+    {
+     "word": "that",
+     "start": 5.9,
+     "end": 6.1
+    },
+    {
+     "word": "day?",
+     "start": 6.1,
+     "end": 6.36
+    },
+    {
+     "word": "Still",
+     "start": 6.98,
+     "end": 7.28
+    },
+    {
+     "word": "not",
+     "start": 7.28,
+     "end": 7.46
+    },
+    {
+     "word": "agreed.",
+     "start": 7.46,
+     "end": 7.68
+    }
+   ]
+  },
+  {
+   "audio": "putin-truce-short-dec-2026/beat_3.wav",
+   "duration": 8.32,
+   "words": [
+    {
+     "word": "And",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "on",
+     "start": 0.42,
+     "end": 0.54
+    },
+    {
+     "word": "the",
+     "start": 0.54,
+     "end": 0.64
+    },
+    {
+     "word": "very",
+     "start": 0.64,
+     "end": 0.8
+    },
+    {
+     "word": "same",
+     "start": 0.8,
+     "end": 1.04
+    },
+    {
+     "word": "day,",
+     "start": 1.04,
+     "end": 1.3
+    },
+    {
+     "word": "a",
+     "start": 1.4,
+     "end": 1.54
+    },
+    {
+     "word": "car",
+     "start": 1.54,
+     "end": 1.72
+    },
+    {
+     "word": "bomb",
+     "start": 1.72,
+     "end": 1.9
+    },
+    {
+     "word": "in",
+     "start": 1.9,
+     "end": 2.14
+    },
+    {
+     "word": "Kyiv",
+     "start": 2.14,
+     "end": 2.54
+    },
+    {
+     "word": "killed",
+     "start": 2.54,
+     "end": 2.92
+    },
+    {
+     "word": "a",
+     "start": 2.92,
+     "end": 3.1
+    },
+    {
+     "word": "Ukrainian",
+     "start": 3.1,
+     "end": 3.28
+    },
+    {
+     "word": "general.",
+     "start": 3.28,
+     "end": 3.88
+    },
+    {
+     "word": "Then",
+     "start": 5.02,
+     "end": 5.04
+    },
+    {
+     "word": "Russian",
+     "start": 5.04,
+     "end": 5.26
+    },
+    {
+     "word": "strikes",
+     "start": 5.26,
+     "end": 5.68
+    },
+    {
+     "word": "on",
+     "start": 5.68,
+     "end": 5.96
+    },
+    {
+     "word": "two",
+     "start": 5.96,
+     "end": 6.12
+    },
+    {
+     "word": "buses",
+     "start": 6.12,
+     "end": 6.34
+    },
+    {
+     "word": "killed",
+     "start": 6.34,
+     "end": 6.74
+    },
+    {
+     "word": "at",
+     "start": 6.74,
+     "end": 6.94
+    },
+    {
+     "word": "least",
+     "start": 6.94,
+     "end": 7.06
+    },
+    {
+     "word": "twenty-five",
+     "start": 7.06,
+     "end": 7.66
+    },
+    {
+     "word": "people.",
+     "start": 7.66,
+     "end": 7.96
+    }
+   ]
+  },
+  {
+   "audio": "putin-truce-short-dec-2026/beat_4.wav",
+   "duration": 3.24,
+   "words": [
+    {
+     "word": "Two",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "word": "days",
+     "start": 0.36,
+     "end": 0.66
+    },
+    {
+     "word": "before",
+     "start": 0.66,
+     "end": 1.12
+    },
+    {
+     "word": "the",
+     "start": 1.12,
+     "end": 1.32
+    },
+    {
+     "word": "deal,",
+     "start": 1.32,
+     "end": 1.5
+    },
+    {
+     "word": "Marco",
+     "start": 1.74,
+     "end": 1.88
+    },
+    {
+     "word": "Rubio",
+     "start": 1.88,
+     "end": 2.26
+    },
+    {
+     "word": "said",
+     "start": 2.26,
+     "end": 2.68
+    },
+    {
+     "word": "this.",
+     "start": 2.68,
+     "end": 2.96
+    }
+   ]
+  },
+  {
+   "clip": "sb_verge",
+   "duration": 7.074,
+   "words": []
+  },
+  {
+   "audio": "putin-truce-short-dec-2026/beat_5.wav",
+   "duration": 6.52,
+   "words": [
+    {
+     "word": "But",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "word": "here's",
+     "start": 0.52,
+     "end": 0.74
+    },
+    {
+     "word": "the",
+     "start": 0.74,
+     "end": 0.84
+    },
+    {
+     "word": "good",
+     "start": 0.84,
+     "end": 0.96
+    },
+    {
+     "word": "news.",
+     "start": 0.96,
+     "end": 1.2
+    },
+    {
+     "word": "More",
+     "start": 2.02,
+     "end": 2.02
+    },
+    {
+     "word": "than",
+     "start": 2.02,
+     "end": 2.18
+    },
+    {
+     "word": "three",
+     "start": 2.18,
+     "end": 2.42
+    },
+    {
+     "word": "thousand",
+     "start": 2.42,
+     "end": 2.74
+    },
+    {
+     "word": "prisoners",
+     "start": 2.74,
+     "end": 3.08
+    },
+    {
+     "word": "are",
+     "start": 3.08,
+     "end": 3.52
+    },
+    {
+     "word": "supposed",
+     "start": 3.52,
+     "end": 3.72
+    },
+    {
+     "word": "to",
+     "start": 3.72,
+     "end": 4.02
+    },
+    {
+     "word": "go",
+     "start": 4.02,
+     "end": 4.16
+    },
+    {
+     "word": "home,",
+     "start": 4.16,
+     "end": 4.48
+    },
+    {
+     "word": "maybe",
+     "start": 4.96,
+     "end": 5.18
+    },
+    {
+     "word": "as",
+     "start": 5.18,
+     "end": 5.44
+    },
+    {
+     "word": "soon",
+     "start": 5.44,
+     "end": 5.6
+    },
+    {
+     "word": "as",
+     "start": 5.6,
+     "end": 5.76
+    },
+    {
+     "word": "Tuesday.",
+     "start": 5.76,
+     "end": 5.94
+    }
+   ]
+  },
+  {
+   "audio": "putin-truce-short-dec-2026/beat_6.wav",
+   "duration": 4.24,
+   "words": [
+    {
+     "word": "Ukraine",
+     "start": 0.46,
+     "end": 0.62
+    },
+    {
+     "word": "says",
+     "start": 0.62,
+     "end": 0.86
+    },
+    {
+     "word": "it's",
+     "start": 0.86,
+     "end": 1.12
+    },
+    {
+     "word": "in.",
+     "start": 1.12,
+     "end": 1.22
+    },
+    {
+     "word": "So,",
+     "start": 1.42,
+     "end": 1.5
+    },
+    {
+     "word": "will",
+     "start": 1.66,
+     "end": 1.7
+    },
+    {
+     "word": "Putin",
+     "start": 1.7,
+     "end": 1.98
+    },
+    {
+     "word": "actually",
+     "start": 1.98,
+     "end": 2.38
+    },
+    {
+     "word": "keep",
+     "start": 2.38,
+     "end": 2.68
+    },
+    {
+     "word": "his",
+     "start": 2.68,
+     "end": 2.88
+    },
+    {
+     "word": "word?",
+     "start": 2.88,
+     "end": 3.08
+    },
+    {
+     "word": "Tell",
+     "start": 3.26,
+     "end": 3.3
+    },
+    {
+     "word": "me",
+     "start": 3.3,
+     "end": 3.42
+    },
+    {
+     "word": "what",
+     "start": 3.42,
+     "end": 3.56
+    },
+    {
+     "word": "you",
+     "start": 3.56,
+     "end": 3.64
+    },
+    {
+     "word": "think.",
+     "start": 3.64,
+     "end": 3.82
+    }
+   ]
+  }
+ ]
+}

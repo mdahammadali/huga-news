@@ -6,6 +6,8 @@ script.json -> "media_sources": a list of items, each with a unique "key" (what 
   {"key": "warsh", "commons": "File:Official portrait of Kevin M. Warsh (cropped).jpg"}
         Wikimedia Commons file. Author and licence are read from Commons itself. Add "commons_search": "<words>"
         to fall back to the first Commons search hit when the exact file name is missing (or give only that).
+  {"key": "kyiv", "commons_video": "File:....webm"}
+        Real footage on Wikimedia Commons: fetched and converted to a 720p H.264 MP4 (add "ss"/"t" to trim).
   {"key": "capitol", "url": "https://...mp4", "author": "...", "license": "Public domain"}
         Direct download (Find Any Footage clip links, agency photo URLs). Give author + licence.
   {"key": "presser", "video_page": "https://www.federalreserve.gov/...htm", "author": "...", "license": "..."}
@@ -13,7 +15,7 @@ script.json -> "media_sources": a list of items, each with a unique "key" (what 
         soundbites, never shown whole. Add "section": "0-1500" to fetch only those seconds of a long hearing.
   {"key": "sb_email", "from": "presser", "phrase": "I did not receive one of those emails", "pad": [0.5, 0.6]}
         Soundbite cut from a downloaded video: the phrase is found with faster-whisper word timings
-        (or give "start"/"end" seconds). The clip keeps its real audio.
+        (or give "start"/"end" seconds). The clip keeps its real audio. "crop": "w:h:x:y" removes burned-in banners.
 Only public-domain / CC media with a credit. Items already downloaded are skipped. Anything that fails is
 listed at the end; fix it or remove the beats that use it before rendering.
 """
@@ -21,7 +23,7 @@ import html, json, re, shutil, subprocess, sys, time, urllib.error, urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = {"User-Agent": "huga-studio/1.0 (news video pipeline)"}
+UA = {"User-Agent": "news-video-pipeline/1.0 (automated media fetch)"}
 
 
 def get(url, timeout=120):
@@ -50,13 +52,26 @@ def commons_find(query):
     return hits[0]["title"]
 
 
+_PAGES = {}
+
+
+def prefetch(titles):
+    """One Commons API call for up to 50 files: per-file calls trip the 429 rate limit."""
+    for i in range(0, len(titles), 50):
+        q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1280,
+                                    "titles": "|".join(titles[i:i + 50]), "format": "json"})
+        r = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]
+        back = {n["to"]: n["from"] for n in r.get("normalized", [])}
+        for page in r["pages"].values():
+            _PAGES[page["title"]] = _PAGES[back.get(page["title"], page["title"])] = page
+
+
 def commons(title, dst_dir, key, search=None):
     if not title and search:
         title = commons_find(search)
-    q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600,
+    q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1280,
                                 "titles": title, "format": "json"})
-    pages = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"]
-    page = next(iter(pages.values()))
+    page = _PAGES.get(title) or next(iter(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values()))
     if "imageinfo" not in page:
         if search:
             return commons(commons_find(search), dst_dir, key)
@@ -67,7 +82,36 @@ def commons(title, dst_dir, key, search=None):
     ext = Path(urllib.parse.urlparse(url).path).suffix.lower() or ".jpg"
     f = dst_dir / f"{key}{ext}"
     if not (f.exists() and f.stat().st_size):
-        f.write_bytes(get(url))
+        time.sleep(2)  # spaced requests + standard thumbnail widths (960/1280) keep Wikimedia from answering 429
+        try:
+            f.write_bytes(get(url))
+        except urllib.error.HTTPError:
+            if "/thumb/" not in url:  # small original: ask for the standard 960 px thumbnail instead of the full file
+                q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url", "iiurlwidth": 960, "titles": title, "format": "json"})
+                url = next(iter(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values()))["imageinfo"][0]["thumburl"]
+            f.write_bytes(get(url))
+    return f.name, {"author": strip(meta.get("Artist", {}).get("value")) or "Wikimedia Commons",
+                    "license": strip(meta.get("LicenseShortName", {}).get("value")),
+                    "source_url": info.get("descriptionurl")}
+
+
+def commons_video(title, dst_dir, key, ss=None, t=None):
+    """Real footage from Commons -> silent-safe H.264 MP4 (Remotion and Chrome decode it reliably)."""
+    q = urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata", "titles": title, "format": "json"})
+    page = _PAGES.get(title) or next(iter(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values()))
+    if "imageinfo" not in page:
+        raise RuntimeError(f"Commons file not found: {title!r}")
+    info = page["imageinfo"][0]
+    meta = info.get("extmetadata", {})
+    f = dst_dir / f"{key}.mp4"
+    if not (f.exists() and f.stat().st_size):
+        raw = dst_dir / f"{key}.raw{Path(urllib.parse.urlparse(info['url']).path).suffix}"
+        raw.write_bytes(get(info["url"], 300))
+        trim = (["-ss", str(ss)] if ss else []) + (["-t", str(t)] if t else [])
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *trim, "-i", str(raw), "-vf", "scale=-2:min(1080\\,ih),fps=30",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
+                        "-movflags", "+faststart", str(f)], check=True)
+        raw.unlink()
     return f.name, {"author": strip(meta.get("Artist", {}).get("value")) or "Wikimedia Commons",
                     "license": strip(meta.get("LicenseShortName", {}).get("value")),
                     "source_url": info.get("descriptionurl")}
@@ -134,10 +178,12 @@ def find_phrase(words, phrase):
     return best
 
 
-def cut(src, dst, start, end):
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-to", f"{end:.2f}", "-i", str(src),
+def cut(src, dst, start, end, crop=None):
+    vf = (f"crop={crop}," if crop else "") + "scale=trunc(iw/2)*2:trunc(ih/2)*2"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-to", f"{end:.2f}", "-i", str(src), "-vf", vf,
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
-                    "-movflags", "+faststart", str(dst)], check=True)
+                    "-movflags", "+faststart", str(dst.with_suffix(".part.mp4"))], check=True)
+    dst.with_suffix(".part.mp4").replace(dst)  # an interrupted run never leaves a broken clip behind
 
 
 def main():
@@ -148,12 +194,30 @@ def main():
     manifest = {m["key"]: m for m in (json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else [])}
     failed = []
     items = story.get("media_sources", [])
+    if story.get("media_from"):  # a Short cut from the long video's media: same files, no second download
+        src = ROOT / "public" / story["media_from"] / "media"
+        used = {c["key"] for b in story["beats"] for c in b.get("media", [])} | {b["clip"] for b in story["beats"] if b.get("clip")}
+        for m in json.loads((src / "manifest.json").read_text(encoding="utf-8")):
+            if m["key"] in used:
+                shutil.copy2(src / m["file"], d / m["file"])
+                manifest[m["key"]] = m
+        missing = used - set(manifest) - {i["key"] for i in items}
+        if missing:
+            sys.exit(f"not in {story['media_from']} media: {', '.join(sorted(missing))}")
+    save = lambda: man_path.write_text(json.dumps(list(manifest.values()), indent=1, ensure_ascii=False), encoding="utf-8")
+    try:
+        prefetch([t for it in items for t in [it.get("commons") or it.get("commons_video")] if t])
+    except Exception as ex:
+        print(f"prefetch failed ({ex}); falling back to one call per file")
     for it in sorted(items, key=lambda x: "from" in x):  # sources before the soundbites cut from them
         k = it["key"]
         try:
             entry = {"key": k, "title": it.get("title", ""), "author": it.get("author", ""), "license": it.get("license", ""),
                      "source_url": it.get("source_url", it.get("url", it.get("video_page", "")))}
-            if "commons" in it or "commons_search" in it:
+            if "commons_video" in it:
+                name, meta = commons_video(it["commons_video"], d, k, it.get("ss"), it.get("t"))
+                entry.update({kk: v for kk, v in meta.items() if v and not it.get(kk)})
+            elif "commons" in it or "commons_search" in it:
                 name, meta = commons(it.get("commons"), d, k, it.get("commons_search"))
                 entry.update({kk: v for kk, v in meta.items() if v and not it.get(kk)})
             elif "url" in it:
@@ -173,17 +237,18 @@ def main():
                     s, e = max(0, hit[0] - pad[0]), hit[1] + pad[1]
                 name = f"{k}.mp4"
                 if not (d / name).exists():
-                    cut(srcp, d / name, s, e)
+                    cut(srcp, d / name, s, e, it.get("crop"))
                 entry.update({"author": entry["author"] or src.get("author", ""), "license": entry["license"] or src.get("license", ""),
                               "source_url": src.get("source_url", ""), "start": round(s, 2), "end": round(e, 2)})
             else:
                 raise RuntimeError("no commons/url/video_page/from")
             entry["file"] = name
             manifest[k] = entry
-            print(f"ok    {k:22} {name}")
+            save()  # an interrupted run keeps what it has
+            print(f"ok    {k:22} {name}", flush=True)
         except Exception as ex:  # keep going; report at the end
             failed.append((k, str(ex)[:200]))
-            print(f"FAIL  {k:22} {ex}")
+            print(f"FAIL  {k:22} {ex}", flush=True)
     man_path.write_text(json.dumps(list(manifest.values()), indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"\n{len(manifest)} media items in {man_path}")
     if failed:

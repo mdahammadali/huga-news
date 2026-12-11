@@ -48,7 +48,7 @@ export const Stat: React.FC<SceneProps> = ({dur, words, props}) => {
       </Layer>
       <Layer depth={1} dur={dur}>
         {props.stamp && (
-          <Stamp text={props.stamp.text} at={at(words, props.stamp.at, dur - 40) + 2} style={{left: Math.min(n === 1 ? 1320 : 1180, 1860 - props.stamp.text.length * 0.56 * 86), top: n === 1 ? 250 : 760}} color={col(props.stamp.color || 'gold')} size={86} rot={-9} />
+          <Stamp text={props.stamp.text} at={at(words, props.stamp.at, dur - 40) + 2} style={{left: Math.min(1180, 1500 - props.stamp.text.length * 0.56 * 86), top: 800}} color={col(props.stamp.color || 'gold')} size={86} rot={-4} />
         )}
       </Layer>
     </Camera>

@@ -35,11 +35,11 @@ export const Timeline: React.FC<SceneProps> = ({dur, words, props}) => {
           const lift = on ? ease(f, t - 3, t + 6, 0, -26) : ease(f, times[i + 1] ?? last, (times[i + 1] ?? last) + 8, -26, 0);
           const red = i === 1;
           return (
-            <div key={i} style={{position: 'absolute', left: x, top: 290 + lift, width: 320, transform: `translateY(${(1 - s) * -400}px)`, opacity: on || f < (times[i + 1] ?? 1e9) ? 1 : 0.7}}>
+            <div key={i} style={{position: 'absolute', left: x, top: 290 + lift, width: 340, transform: `translateY(${(1 - s) * -400}px)`, opacity: on || f < (times[i + 1] ?? 1e9) ? 1 : 0.7}}>
               <PaperPiece seed={'ev' + i} color={on ? (red ? C.red : C.navy) : C.white} style={{position: 'relative', height: 200}} jag={1} shadow={on ? 1.5 : 0.8}>
                 <div style={{padding: '22px 20px', textAlign: 'center'}}>
-                  <div style={{fontFamily: F.head, fontSize: 64, color: on ? C.white : C.navy, lineHeight: 1}}>{e.date}</div>
-                  <div style={{fontFamily: F.body, fontWeight: 800, fontSize: 32, color: on ? C.white : C.ink, marginTop: 14}}>{e.label}</div>
+                  <div style={{fontFamily: F.head, whiteSpace: 'nowrap', fontSize: Math.min(64, 560 / e.date.length), color: on ? C.white : C.navy, lineHeight: 1}}>{e.date}</div>
+                  <div style={{fontFamily: F.body, fontWeight: 800, fontSize: e.label.length > 18 ? 27 : 32, lineHeight: 1.15, color: on ? C.white : C.ink, marginTop: 14}}>{e.label}</div>
                 </div>
               </PaperPiece>
               <div style={{position: 'absolute', left: 148, top: 232 - lift, width: 24, height: 24, borderRadius: 12, background: on ? C.red : C.navy, border: `5px solid ${C.white}`, boxShadow: '0 3px 6px rgba(0,0,0,.3)'}} />

@@ -54,3 +54,13 @@ The engine applies them automatically; a story only opts out on purpose (`"layou
 ## 7. Render
 - Always on the owner's PC "opps": `npx remotion render src/index.ts <Comp> out/<id>.mp4 --gl=angle --concurrency=8`.
 - Order: `media.py` → `tts.py` → `npx tsc --noEmit` → render → watch it.
+
+## 8. Owner's rules of 2026-12-12 (every video)
+- The very first picture is **real video footage** (`"scene": "footage"`, full screen), never a graphic or a logo.
+- Every person named shows their **real face** while they are talked about (`"people"` in script.json).
+- Titles have at most 5 words. Thumbnail `"style": "faces"`: two real faces and 2-4 big words that differ from the title.
+- One vertical Short per story with its own writing (`"media_from": "<long id>"`, `src/ShortVideo.tsx`), 45-60 s.
+- Never repeat a topic: `covered-topics.md`.
+- A story registers itself in `Root.tsx` once script.json has a `"comp"` name and the voice is made.
+- Order: `check_story.py` -> `media.py` -> look at every photo -> `tts.py` -> `stills.mjs` -> render -> `loud.py` (-14 LUFS) -> `describe.py` -> upload.
+- The hourly loop is `scripts/hourly_run.ps1` (Task Scheduler "HUGA NEWS hourly"); the writer's brief is `HOURLY_BRIEF.md`. Pause it by creating `_work/PAUSE`.

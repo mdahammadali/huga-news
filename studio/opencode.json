@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "huga-writer": {
+      "mode": "primary",
+      "description": "Researches and writes one HUGA NEWS story as JSON. No shell, writes only in content/.",
+      "permission": {
+        "bash": "deny",
+        "task": "deny",
+        "external_directory": "deny",
+        "webfetch": "allow",
+        "websearch": "allow",
+        "edit": {
+          "*": "deny",
+          "content/**": "allow"
+        },
+        "execute": "deny",
+        "browse*": "deny",
+        "question": "deny",
+        "skill": "deny",
+        "automation*": "deny",
+        "opencode*": "deny",
+        "generate_*": "deny"
+      }
+    }
+  }
+}

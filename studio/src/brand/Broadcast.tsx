@@ -1,5 +1,5 @@
 import React from 'react';
-import {Img, OffthreadVideo, staticFile, useCurrentFrame} from 'remotion';
+import {Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {C, F} from '../theme';
 import {Word, cueFrame, ease} from '../lib/motion';
 
@@ -159,6 +159,43 @@ export const Soundbite: React.FC<{src: string; speaker: string; quote: string; t
         <div style={{background: 'rgba(255,255,255,.96)', color: '#0A0F1C', fontFamily: F.head, fontSize: quote.length > 70 ? 44 : 54, lineHeight: 1.12, padding: '14px 24px', maxWidth: 1500, opacity: q, transform: `translateY(${(1 - q) * 16}px)`}}>“{quote}”</div>
       </div>
       <div style={{position: 'absolute', inset: 0, background: '#FFFFFF', opacity: flash}} />
+    </div>
+  );
+};
+
+/** Full-screen real footage under the narration (cold opens, key events). Cuts between clips on cue words;
+ *  each clip carries its own place/date strap and source, so file footage is never passed off as today's. */
+export const Footage: React.FC<{cues: MediaCue[]; media: Record<string, MediaItem>; words: Word[]; dir: string; dur: number; headline: string}> = ({cues, media, words, dir, dur, headline}) => {
+  const f = useCurrentFrame();
+  const items = cues.filter((c) => media[c.key]);
+  const starts = items.map((c, i) => (i === 0 ? 0 : cueFrame(words, c.cue, Math.round((dur * i) / items.length)) - 4));
+  const cur = starts.reduce((a, t, i) => (f >= t ? i : a), 0);
+  const strap = ease(f, 8, 20, 0, 1);
+  return (
+    <div style={{position: 'absolute', inset: 0, background: '#000', overflow: 'hidden'}}>
+      {items.map((c, i) => {
+        if (i !== cur) return null;
+        const m = media[c.key];
+        const src = staticFile(`${dir}/media/${m.file}`);
+        const local = f - starts[i];
+        const style: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.focus || '50% 30%', transform: `scale(${1.02 + Math.min(local, 300) * 0.00018})`};
+        return (
+          <Sequence key={i} from={starts[i]} layout="none">
+            {isVideo(m.file) ? <OffthreadVideo src={src} muted style={style} /> : <Img src={src} style={style} />}
+            <div style={{position: 'absolute', inset: 0, background: '#FFF', opacity: ease(local, 0, 5, i ? 0.5 : 0, 0)}} />
+            <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 60%, rgba(0,0,0,.6) 100%)'}} />
+            <div style={{position: 'absolute', right: 40, top: 54, background: 'rgba(0,0,0,.65)', color: C.white, fontFamily: F.body, fontWeight: 600, fontSize: 18, padding: '5px 10px'}}>Source: {[m.author, m.license].filter(Boolean).join(' · ')}</div>
+            <div style={{position: 'absolute', left: 60, bottom: 196, background: C.red, color: C.white, fontFamily: F.head, fontSize: 34, letterSpacing: 1.5, padding: '5px 16px 3px'}}>{c.title}</div>
+          </Sequence>
+        );
+      })}
+      <div style={{position: 'absolute', left: 60, top: 50, display: 'flex', alignItems: 'stretch', filter: 'drop-shadow(0 6px 10px rgba(0,0,0,.4))'}}>
+        <div style={{background: C.white, color: C.navy, fontFamily: F.head, fontSize: 40, lineHeight: 1, padding: '7px 11px 3px'}}>HUGA</div>
+        <div style={{background: C.red, color: C.white, fontFamily: F.head, fontSize: 26, padding: '0 12px', display: 'flex', alignItems: 'center', letterSpacing: 2}}>NEWS</div>
+      </div>
+      <div style={{position: 'absolute', left: 60, right: 60, bottom: 70, opacity: strap, transform: `translateY(${(1 - strap) * 20}px)`}}>
+        <div style={{display: 'inline-block', background: 'rgba(255,255,255,.96)', color: '#0A0F1C', fontFamily: F.head, fontSize: headline.length > 48 ? 54 : 70, lineHeight: 1.1, padding: '14px 26px 10px'}}>{headline}</div>
+      </div>
     </div>
   );
 };

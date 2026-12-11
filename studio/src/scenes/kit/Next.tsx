@@ -24,23 +24,24 @@ export const Next: React.FC<SceneProps> = ({dur, words, props}) => {
     <Camera dur={dur} to={1.06} drift={12}>
       <PaperBackdrop tone="navy" />
       <Kicker text={props.kicker} />
-      <Layer depth={0.3} dur={dur}>
+      {/* the Capitol and its label belong to one story only: opt in with props.capitol (and props.capitolLabel) */}
+      {props.capitol && <Layer depth={0.3} dur={dur}>
         <div style={{position: 'absolute', left: 1080, top: 380, opacity: 0.35 + 0.65 * out, transform: `scale(${pop(f, 0, 30, 14)})`}}>
           <Capitol w={720} tint={dome} />
           {blue > 0 && (
-            <div style={{position: 'absolute', left: 0, right: 0, top: -70, textAlign: 'center', opacity: blue * out, fontFamily: F.head, fontSize: 42, color: C.white, letterSpacing: 3}}>DEMOCRATIC MAJORITY</div>
+            <div style={{position: 'absolute', left: 0, right: 0, top: -70, textAlign: 'center', opacity: blue * out, fontFamily: F.head, fontSize: 42, color: C.white, letterSpacing: 3}}>{props.capitolLabel}</div>
           )}
         </div>
-      </Layer>
+      </Layer>}
       <Layer depth={0.75} dur={dur}>
         <div style={{opacity: out, position: 'absolute', inset: 0}}>
           {cards.map((c, i) => {
             const t = ts[i];
             if (f < t - 3) return null;
             return (
-              <PaperPiece key={i} seed={'cal' + i} color={C.paper} style={{left: 140 + i * 60, top: 260 + i * 270, width: 820, transform: `scale(${pop(f, t - 3)}) rotate(${i ? 1.5 : -2}deg)`}} jag={0.7} shadow={1.3}>
+              <PaperPiece key={i} seed={'cal' + i} color={C.paper} style={{left: (props.capitol ? 140 : 340) + i * 60, top: (cards.length > 2 ? 310 : 260) + i * (cards.length > 2 ? 205 : 270), width: props.capitol ? 820 : 1080, transform: `scale(${pop(f, t - 3)}) rotate(${i ? 1.5 : -2}deg)`}} jag={0.7} shadow={1.3}>
                 <div style={{display: 'flex'}}>
-                  <div style={{background: i ? '#2A55A8' : C.red, color: C.white, fontFamily: F.head, fontSize: 52, padding: '26px 26px', width: 250, textAlign: 'center', lineHeight: 1}}>{c.date}</div>
+                  <div style={{background: i ? '#2A55A8' : C.red, color: C.white, fontFamily: F.head, fontSize: 52, padding: '26px 26px', width: props.capitol ? 250 : 320, textAlign: 'center', lineHeight: 1}}>{c.date}</div>
                   <div style={{padding: '22px 30px'}}>
                     <div style={{fontFamily: F.head, fontSize: 58, color: C.navy, lineHeight: 1}}>{c.title}</div>
                     <div style={{fontFamily: F.body, fontWeight: 700, fontSize: 28, color: C.ink, marginTop: 8}}>{c.sub}</div>
@@ -53,7 +54,7 @@ export const Next: React.FC<SceneProps> = ({dur, words, props}) => {
         {q && f >= tQ - 6 && (
           <PaperPiece seed="sq" color={C.white} style={{left: 330, top: 330, width: 1260, transform: `scale(${pop(f, tQ - 6)}) rotate(-1.5deg)`}} jag={0.7} shadow={1.6}>
             <div style={{padding: '40px 50px', display: 'flex', alignItems: 'center', gap: 36}}>
-              <Portrait k="chuck_schumer" size={220} ring={C.navy} />
+              <Portrait k={(q as any).photo || ''} size={220} ring={C.navy} />
               <div>
                 <div style={{fontFamily: F.head, fontSize: 110, color: C.navy, lineHeight: 1}}>“{q.text}”</div>
                 <div style={{fontFamily: F.body, fontWeight: 800, fontSize: 32, color: C.red, marginTop: 18}}>— {q.by}</div>

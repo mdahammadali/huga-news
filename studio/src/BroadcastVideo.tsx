@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Wipe} from './brand/Brand';
-import {BroadcastBug, Frame, LowerBar, MediaItem, PANEL, PanelScene, Soundbite, SourceWindow, StudioBg} from './brand/Broadcast';
+import {BroadcastBug, Footage, Frame, LowerBar, MediaItem, PANEL, PanelScene, Soundbite, SourceWindow, StudioBg} from './brand/Broadcast';
 import {ease} from './lib/motion';
 import {MediaCtx} from './lib/media';
 import {Slot, Timings, buildTimeline} from './timeline';
@@ -64,7 +64,7 @@ export const BroadcastVideo: React.FC<{story: Story; timings: Timings; scenes: R
         <Frame x={PANEL.x} y={PANEL.y} w={PANEL.w} h={PANEL.h}>
           {slots.slice(0, -1).map((s: Slot, i) => {
             const beat = story.beats[i];
-            if (beat.scene === 'soundbite') return null;
+            if (beat.scene === 'soundbite' || beat.scene === 'footage') return null;
             const Scene = scenes[beat.scene];
             return (
               <Sequence key={i} from={s.from} durationInFrames={s.dur} name={`${i} ${beat.scene}`}>
@@ -97,6 +97,15 @@ export const BroadcastVideo: React.FC<{story: Story; timings: Timings; scenes: R
           );
         })}
       </Sequence>
+      {slots.slice(0, -1).map((s, i) => {
+        const beat = story.beats[i] as any;
+        if (beat.scene !== 'footage') return null;
+        return (
+          <Sequence key={'ft' + i} from={s.from} durationInFrames={s.dur} name={`footage ${i}`}>
+            <Footage cues={beat.media || []} media={media} words={s.words} dir={story.id} dur={s.dur} headline={beat.headline || story.title} />
+          </Sequence>
+        );
+      })}
       {slots.slice(0, -1).map((s, i) => {
           const beat = story.beats[i] as any;
           if (beat.scene !== 'soundbite' || !media[beat.clip]) return null;

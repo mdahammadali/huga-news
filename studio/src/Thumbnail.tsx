@@ -52,7 +52,7 @@ export const JensenThumb: React.FC = () => {
 };
 
 type ThumbSpec = {
-  bg?: string; right?: string; rightFocus?: string; badge: string;
+  style?: 'story' | 'faces'; bg?: string; left?: string; right?: string; leftFocus?: string; rightFocus?: string; badge?: string;
   lines: {text: string; color?: string; size?: number}[];
   quote?: {text: string; by: string; photo?: string};
 };
@@ -61,6 +61,7 @@ type ThumbSpec = {
 export const StoryThumb: React.FC<{id: string; spec: ThumbSpec}> = ({id, spec}) => {
   const m = useManifest(id);
   if (!m) return null;
+  if (spec.style === 'faces') return <FacesThumb id={id} spec={spec} m={m} />;
   const url = (k?: string) => (k && m[k] ? staticFile(`${id}/media/${m[k].file}`) : null);
   const bg = url(spec.bg);
   const right = url(spec.right);
@@ -98,6 +99,37 @@ export const StoryThumb: React.FC<{id: string; spec: ThumbSpec}> = ({id, spec}) 
         </div>
       )}
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 14, background: `linear-gradient(90deg, ${C.red} 0 33%, ${C.white} 33% 66%, #1F4FB8 66%)`}} />
+    </AbsoluteFill>
+  );
+};
+
+/** High-CTR face thumbnail: two real leader photos at the edges, two or three huge words between and below them. */
+const FacesThumb: React.FC<{id: string; spec: ThumbSpec; m: Record<string, {file: string}>}> = ({id, spec, m}) => {
+  const url = (k?: string) => (k && m[k] ? staticFile(`${id}/media/${m[k].file}`) : null);
+  const bg = url(spec.bg);
+  const full: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'brightness(.62) saturate(1.25)'};
+  const face = (k: string | undefined, side: 'left' | 'right', focus?: string) => {
+    const u = url(k);
+    if (!u) return null;
+    const mask = `linear-gradient(${side === 'left' ? 270 : 90}deg, transparent 0%, #000 22%)`;
+    return <Img src={u} style={{position: 'absolute', [side]: 0, top: 0, width: 590, height: 720, objectFit: 'cover', objectPosition: focus || '50% 15%', filter: 'contrast(1.08) saturate(1.12)', WebkitMaskImage: mask, maskImage: mask}} />;
+  };
+  return (
+    <AbsoluteFill style={{background: C.navyDeep, fontFamily: F.head, overflow: 'hidden'}}>
+      <style>{fontCss}</style>
+      {bg && (/\.(mp4|webm|mov)$/i.test(bg) ? <OffthreadVideo src={bg} muted startFrom={60} style={full} /> : <Img src={bg} style={full} />)}
+      {face(spec.left, 'left', spec.leftFocus)}
+      {face(spec.right, 'right', spec.rightFocus)}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.82) 100%)'}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 28, display: 'flex', justifyContent: 'center'}}>
+        <div style={{background: C.white, color: C.navy, fontSize: 48, lineHeight: 1, padding: '9px 14px 4px'}}>HUGA</div>
+        <div style={{background: C.red, color: C.white, fontSize: 48, lineHeight: 1, padding: '9px 14px 4px'}}>NEWS</div>
+      </div>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 18, textAlign: 'center', lineHeight: 1.02}}>
+        {spec.lines.map((l, i) => (
+          <div key={i} style={{display: 'inline-block', margin: '0 16px', color: (C as any)[l.color || 'white'] || l.color, fontSize: l.size || 150, WebkitTextStroke: '16px #000', paintOrder: 'stroke fill', filter: 'drop-shadow(0 8px 10px rgba(0,0,0,.7))'}}>{l.text}</div>
+        ))}
+      </div>
     </AbsoluteFill>
   );
 };

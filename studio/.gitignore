@@ -6,3 +6,7 @@ models/
 __pycache__/
 public/jensen-senate-dec-2026/
 public/fed-hike-dec-2026-long/
+public/*-20[0-9][0-9]/
+content/_next.json
+_work/
+_src/

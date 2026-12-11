@@ -23,9 +23,9 @@ export const Outro: React.FC<SceneProps & {sources: {label: string}[]; credits?:
           </div>
         </div>
       </div>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontFamily: F.body, fontWeight: 800, fontSize: 34, color: C.white, letterSpacing: 8}}>TRUSTED · INFORMED · UNITED</div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 600, textAlign: 'center', fontFamily: F.body, fontWeight: 800, fontSize: 34, color: C.white, letterSpacing: 8}}>TRUSTED · INFORMED · UNITED</div>
       {f >= tSub - 4 && (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 650, display: 'flex', justifyContent: 'center', transform: `scale(${pop(f, tSub - 4) * press})`}}>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 680, display: 'flex', justifyContent: 'center', transform: `scale(${pop(f, tSub - 4) * press})`}}>
           <PaperPiece seed="sub" color={subbed ? '#555' : C.white} style={{position: 'relative'}} jag={1.5}>
             <div style={{fontFamily: F.head, fontSize: 70, color: subbed ? C.white : C.red, padding: '12px 60px 6px', letterSpacing: 3}}>{subbed ? 'SUBSCRIBED ✓' : 'SUBSCRIBE'}</div>
           </PaperPiece>

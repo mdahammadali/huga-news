@@ -1,0 +1,147 @@
+{
+ "id": "putin-truce-short-dec-2026",
+ "comp": "PutinTruceShort",
+ "media_from": "putin-truce-dec-2026",
+ "title": "Putin Agrees to Holiday Ceasefire",
+ "beats": [
+  {
+   "scene": "footage",
+   "hook": "PUTIN SAID YES",
+   "text": "Putin just agreed to pause the war in Ukraine. For six days.",
+   "media": [
+    {
+     "key": "summit_walk",
+     "title": "TRUMP & PUTIN · CHINA · NOV 19",
+     "focus": "42% 30%"
+    },
+    {
+     "key": "fire_street",
+     "title": "KYIV · DEC 2",
+     "cue": "war"
+    },
+    {
+     "key": "putin_1210",
+     "title": "PUTIN · DEC 10",
+     "cue": "six"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "TWO SHORT BREAKS",
+   "text": "Donald Trump announced it Friday, right after they talked on the phone. New Year's, December thirty-first to January second. Then Orthodox Christmas, January sixth to the eighth.",
+   "media": [
+    {
+     "key": "trump_talk",
+     "title": "TRUMP · DEC 10",
+     "focus": "42% 30%"
+    },
+    {
+     "key": "alaska_walk",
+     "title": "ALASKA · AUG 2025",
+     "cue": "phone"
+    },
+    {
+     "key": "putin_qa1",
+     "title": "PUTIN · DEC 10",
+     "cue": "orthodox",
+     "focus": "33% 30%"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "WHAT'S MISSING?",
+   "text": "Notice what's missing? December twenty-fifth. That's when Ukraine celebrates Christmas. And that day? Still not agreed.",
+   "media": [
+    {
+     "key": "kyiv_dmg",
+     "title": "KYIV · DEC 1"
+    },
+    {
+     "key": "zel_talk",
+     "title": "ZELENSKYY · DEC 11",
+     "cue": "ukraine",
+     "focus": "50% 30%"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "THE SAME DAY",
+   "text": "And on the very same day, a car bomb in Kyiv killed a Ukrainian general. Then Russian strikes on two buses killed at least twenty-five people.",
+   "media": [
+    {
+     "key": "fire_crews",
+     "title": "KYIV · DEC 2 (FILE)"
+    },
+    {
+     "key": "zap_photo",
+     "title": "ZAPORIZHZHIA · OCT 10 (FILE)",
+     "cue": "russian"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "text": "Two days before the deal, Marco Rubio said this.",
+   "media": [
+    {
+     "key": "rubio_talk",
+     "title": "MARCO RUBIO · DEC 9"
+    }
+   ]
+  },
+  {
+   "scene": "soundbite",
+   "text": "",
+   "clip": "sb_verge",
+   "speaker": "SEC. MARCO RUBIO · DEC 9",
+   "quote": "We should all operate under the assumption that a war that's gone on for almost five years is not on the verge of a resolution."
+  },
+  {
+   "scene": "footage",
+   "hook": "3,404 GO HOME",
+   "text": "But here's the good news. More than three thousand prisoners are supposed to go home, maybe as soon as Tuesday.",
+   "media": [
+    {
+     "key": "pow",
+     "title": "PRISONER EXCHANGE · JUN 5 (FILE)"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "WILL HE KEEP IT?",
+   "text": "Ukraine says it's in. So, will Putin actually keep his word? Tell me what you think.",
+   "media": [
+    {
+     "key": "zel_talk2",
+     "title": "ZELENSKYY · DEC 11",
+     "focus": "50% 30%"
+    },
+    {
+     "key": "putin_1210",
+     "title": "PUTIN · DEC 10",
+     "cue": "putin"
+    }
+   ]
+  }
+ ],
+ "summary": "Putin agreed to pause the war in Ukraine for six days. One important date is missing.",
+ "tags": [
+  "putin ceasefire",
+  "ukraine ceasefire",
+  "trump putin",
+  "ukraine news",
+  "zelenskyy",
+  "breaking news",
+  "shorts"
+ ],
+ "hashtags": [
+  "#Putin",
+  "#Ukraine",
+  "#Trump",
+  "#Shorts"
+ ]
+}

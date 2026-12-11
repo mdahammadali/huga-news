@@ -1,0 +1,1373 @@
+{
+ "id": "putin-truce-dec-2026",
+ "comp": "PutinTruce",
+ "layout": "broadcast",
+ "title": "Putin Agrees to Holiday Ceasefire",
+ "date": "December 11, 2026",
+ "ticker": "TRUMP: PUTIN AGREED TO TWO HOLIDAY CEASEFIRES  •  DEC 31–JAN 2 AND JAN 6–8  •  3,404 PRISONERS TO BE EXCHANGED  •  DEC 24–26 STILL BEING CONSIDERED  •  ZELENSKYY: UKRAINE SUPPORTS IT  •  CAR BOMB IN KYIV KILLS FOUR  •  ",
+ "sources": [
+  {
+   "id": "cbs",
+   "label": "CBS News, Dec 11 2026",
+   "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+  },
+  {
+   "id": "ap",
+   "label": "Associated Press via KSAT, Dec 11 2026",
+   "url": "https://www.ksat.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/"
+  },
+  {
+   "id": "ap2",
+   "label": "AP via PBS NewsHour, Dec 11 2026",
+   "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+  },
+  {
+   "id": "reuters",
+   "label": "Reuters via Star-Advertiser, Dec 11 2026",
+   "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/kyiv-car-bomb-kills-general-25-dead-in-insane-bus-strikes/"
+  },
+  {
+   "id": "cnbc",
+   "label": "CNBC, Dec 11 2026",
+   "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+  },
+  {
+   "id": "cnn",
+   "label": "CNN via KEYT, Dec 11 2026",
+   "url": "https://keyt.com/politics/cnn-us-politics/2026/12/11/trump-says-putin-has-agreed-to-two-temporary-ceasefires-in-ukraine-war-over-the-holidays/"
+  },
+  {
+   "id": "aj",
+   "label": "Al Jazeera, Dec 11 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+  },
+  {
+   "id": "ki",
+   "label": "Kyiv Independent, Dec 11 2026",
+   "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+  },
+  {
+   "id": "msnow",
+   "label": "MS NOW, Dec 11 2026",
+   "url": "https://www.ms.now/rachel-maddow-show/maddowblog/trump-holiday-ceasefire-putin-russia-ukraine-zelenskyy"
+  },
+  {
+   "id": "ibt",
+   "label": "IBTimes UK, Dec 11 2026",
+   "url": "https://www.ibtimes.co.uk/putin-ukraine-holiday-ceasefires-christmas-prisoner-swap-1838221"
+  },
+  {
+   "id": "irish",
+   "label": "Reuters via Irish Examiner, Dec 10 2026",
+   "url": "https://www.irishexaminer.com/world/arid-41949136.html"
+  },
+  {
+   "id": "state",
+   "label": "U.S. State Department press conference, Dec 9 2026",
+   "url": "https://www.youtube.com/watch?v=-71_rVlVRe4"
+  },
+  {
+   "id": "cbs12",
+   "label": "The National News Desk, Dec 11 2026",
+   "url": "https://cbs12.com/news/nation-world/trump-vladimir-putin-ukraine-russia-holiday-ceasefire-prisoner-exchange-abu-dhabi-orthodox-christmas-new-years-ceasefire-russia-ukraine-war"
+  }
+ ],
+ "credits": [],
+ "media_sources": [
+  {
+   "key": "summit",
+   "commons_video": "File:President Trump, Xi and Putin Hold Trilateral Talks in China.webm",
+   "title": "TRUMP, XI, PUTIN · CHINA · NOV 19"
+  },
+  {
+   "key": "alaska",
+   "commons_video": "File:President Trump Greets the President of the Russian Federation (20250815).webm",
+   "title": "TRUMP MEETS PUTIN · ALASKA 2025"
+  },
+  {
+   "key": "kyiv_fire1",
+   "commons_video": "File:Destructions in Kyiv after Russian attack, 2026-12-02 (006).webm",
+   "title": "KYIV · DEC 2"
+  },
+  {
+   "key": "kyiv_fire2",
+   "commons_video": "File:Destructions in Kyiv after Russian attack, 2026-12-02 (007).webm",
+   "title": "KYIV · DEC 2"
+  },
+  {
+   "key": "zap_video",
+   "commons_video": "File:Destructions in Komyshuvakha after Russian attack, 2026-11-02 (000).webm",
+   "title": "ZAPORIZHZHIA REGION · NOV 2"
+  },
+  {
+   "key": "putin_1210",
+   "commons": "File:Владимир Путин - 03 (2026-12-10).jpg",
+   "title": "VLADIMIR PUTIN · DEC 10"
+  },
+  {
+   "key": "putin_qa1",
+   "commons": "File:Итоги года с Владимиром Путиным - 07 (2026-12-10).jpg",
+   "title": "PUTIN'S YEAR-END Q&A · DEC 10"
+  },
+  {
+   "key": "putin_qa2",
+   "commons": "File:Итоги года с Владимиром Путиным - 19 (2026-12-10).jpg",
+   "title": "PUTIN'S YEAR-END Q&A · DEC 10"
+  },
+  {
+   "key": "putin_qa3",
+   "commons": "File:Итоги года с Владимиром Путиным - 26 (2026-12-10).jpg",
+   "title": "PUTIN'S YEAR-END Q&A · DEC 10"
+  },
+  {
+   "key": "trump_portrait",
+   "commons": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "title": "PRESIDENT DONALD TRUMP"
+  },
+  {
+   "key": "rubio",
+   "commons": "File:Official portrait of Secretary Marco Rubio, January 2025.jpg",
+   "title": "MARCO RUBIO"
+  },
+  {
+   "key": "ushakov",
+   "commons": "File:Yuri Ushakov at a meeting with Steve Witkoff and Jared Kushner.jpg",
+   "title": "YURI USHAKOV · PUTIN AIDE"
+  },
+  {
+   "key": "ushakov_face",
+   "commons": "File:Yuri Ushakov (2023-05-23).jpg",
+   "title": "YURI USHAKOV · PUTIN AIDE"
+  },
+  {
+   "key": "witkoff_kushner",
+   "commons": "File:Kushner Witkoff Putin.jpg",
+   "title": "KUSHNER & WITKOFF WITH PUTIN · SEP 5"
+  },
+  {
+   "key": "zel_trump",
+   "commons": "File:President Donald J. Trump participates in a bilateral meeting with Ukraine’s President Volodymyr Zelenskyy at the 2026 NATO Summit (55383427124).jpg",
+   "title": "ZELENSKYY & TRUMP · NATO 2026"
+  },
+  {
+   "key": "zel_photo",
+   "commons": "File:NYCW 2026 - Volodymyr Zelenskyy 07.jpg",
+   "title": "VOLODYMYR ZELENSKYY"
+  },
+  {
+   "key": "pow",
+   "commons": "File:Exchange of captured soldiers between Ukraine and Russia, 2026-06-05 (01).webp",
+   "title": "PRISONER EXCHANGE · JUN 5"
+  },
+  {
+   "key": "kyiv_dmg",
+   "commons": "File:Destructions in Kyiv after Russian attack, 2026-12-01 (11).jpg",
+   "title": "KYIV · DEC 1"
+  },
+  {
+   "key": "zap_photo",
+   "commons": "File:Destructions in Zaporizhzhia after Russian attack, 2026-10-10 (01).jpg",
+   "title": "ZAPORIZHZHIA · OCT 10"
+  },
+  {
+   "key": "melania",
+   "commons": "File:Official Portrait of First Lady Melania Trump, 2025.jpg",
+   "commons_search": "Melania Trump official portrait 2025",
+   "title": "FIRST LADY MELANIA TRUMP"
+  },
+  {
+   "key": "whitehouse",
+   "commons": "File:The White House North Portico in Washington, D.C.jpg",
+   "title": "THE WHITE HOUSE"
+  },
+  {
+   "key": "kremlin",
+   "commons_search": "Moscow Kremlin Spasskaya Tower Red Square",
+   "title": "THE KREMLIN, MOSCOW"
+  },
+  {
+   "key": "rubio_a",
+   "video_page": "https://www.youtube.com/watch?v=-71_rVlVRe4",
+   "section": "430-600",
+   "author": "U.S. Department of State",
+   "license": "Public domain (U.S. Government work)",
+   "title": "STATE DEPARTMENT · DEC 9"
+  },
+  {
+   "key": "rubio_b",
+   "video_page": "https://www.youtube.com/watch?v=-71_rVlVRe4",
+   "section": "1930-2060",
+   "author": "U.S. Department of State",
+   "license": "Public domain (U.S. Government work)",
+   "title": "STATE DEPARTMENT · DEC 9"
+  },
+  {
+   "key": "trump_gaggle",
+   "video_page": "https://www.youtube.com/watch?v=nvp44nBUwAU",
+   "author": "The White House",
+   "license": "Public domain (U.S. Government work)",
+   "title": "PRESIDENT TRUMP · DEC 10"
+  },
+  {
+   "key": "zel_address",
+   "video_page": "https://www.youtube.com/watch?v=p-RL53bUsRY",
+   "author": "Office of the President of Ukraine",
+   "license": "CC BY 4.0",
+   "title": "ZELENSKYY · DEC 11 ADDRESS"
+  },
+  {
+   "key": "summit_walk",
+   "from": "summit",
+   "start": 0,
+   "end": 11,
+   "title": "TRUMP & PUTIN · CHINA · NOV 19"
+  },
+  {
+   "key": "alaska_walk",
+   "from": "alaska",
+   "start": 150,
+   "end": 195,
+   "crop": "iw*0.79:ih*0.79:iw*0.105:0",
+   "title": "TRUMP & PUTIN · ALASKA · AUG 2025"
+  },
+  {
+   "key": "fire_street",
+   "from": "kyiv_fire1",
+   "start": 0,
+   "end": 30,
+   "title": "KYIV · RUSSIAN STRIKE · DEC 2"
+  },
+  {
+   "key": "fire_crews",
+   "from": "kyiv_fire2",
+   "start": 4,
+   "end": 14,
+   "title": "KYIV · RESCUE CREWS · DEC 2"
+  },
+  {
+   "key": "zap_ruins",
+   "from": "zap_video",
+   "start": 4,
+   "end": 30,
+   "crop": "iw*0.76:ih*0.76:iw*0.06:ih*0.04",
+   "title": "ZAPORIZHZHIA REGION · NOV 2"
+  },
+  {
+   "key": "trump_talk",
+   "from": "trump_gaggle",
+   "start": 225,
+   "end": 250,
+   "title": "PRESIDENT TRUMP · DEC 10"
+  },
+  {
+   "key": "trump_press",
+   "from": "trump_gaggle",
+   "start": 372,
+   "end": 400,
+   "title": "PRESIDENT TRUMP · DEC 10"
+  },
+  {
+   "key": "zel_talk",
+   "from": "zel_address",
+   "start": 12,
+   "end": 40,
+   "title": "ZELENSKYY'S ADDRESS · DEC 11"
+  },
+  {
+   "key": "zel_talk2",
+   "from": "zel_address",
+   "start": 95,
+   "end": 125,
+   "title": "ZELENSKYY'S ADDRESS · DEC 11"
+  },
+  {
+   "key": "rubio_talk",
+   "from": "rubio_b",
+   "start": 90,
+   "end": 112,
+   "title": "MARCO RUBIO · DEC 9"
+  },
+  {
+   "key": "sb_verge",
+   "from": "rubio_b",
+   "phrase": "We should all operate under the assumption that a war that's gone on for almost five years is not on the verge of a resolution",
+   "pad": [
+    0.25,
+    0.5
+   ],
+   "title": "STATE DEPARTMENT · DEC 9"
+  },
+  {
+   "key": "sb_wrong",
+   "from": "rubio_b",
+   "start": 59.3,
+   "end": 69.05,
+   "title": "STATE DEPARTMENT · DEC 9"
+  },
+  {
+   "key": "sb_grateful",
+   "from": "rubio_a",
+   "start": 111.1,
+   "end": 118.2,
+   "title": "STATE DEPARTMENT · DEC 9"
+  }
+ ],
+ "thumbnail": {
+  "style": "faces",
+  "bg": "fire_street",
+  "left": "trump_portrait",
+  "leftFocus": "50% 0%",
+  "right": "putin_1210",
+  "lines": [
+   {
+    "text": "ONLY",
+    "color": "white",
+    "size": 210
+   },
+   {
+    "text": "6 DAYS",
+    "color": "gold",
+    "size": 210
+   }
+  ]
+ },
+ "summary": "Donald Trump says Vladimir Putin has agreed to two short holiday ceasefires in Ukraine, plus a swap of more than 3,400 prisoners. On the same day, a car bomb in Kyiv killed a general and Russian strikes hit two passenger buses.\nHere is what was agreed, why the dates matter, and how earlier truces turned out.",
+ "tags": [
+  "putin ceasefire",
+  "ukraine ceasefire",
+  "trump putin call",
+  "russia ukraine war",
+  "holiday ceasefire",
+  "zelenskyy",
+  "prisoner swap",
+  "marco rubio",
+  "ukraine news",
+  "breaking news",
+  "trump news",
+  "world news"
+ ],
+ "hashtags": [
+  "#Putin",
+  "#Ukraine",
+  "#Trump",
+  "#Ceasefire"
+ ],
+ "people": [
+  {
+   "name": "Donald Trump",
+   "key": "trump_talk"
+  },
+  {
+   "name": "Vladimir Putin",
+   "key": "putin_1210"
+  },
+  {
+   "name": "Volodymyr Zelenskyy",
+   "key": "zel_talk"
+  },
+  {
+   "name": "Marco Rubio",
+   "key": "rubio_talk"
+  },
+  {
+   "name": "Yuri Ushakov",
+   "key": "ushakov_face"
+  },
+  {
+   "name": "Steve Witkoff",
+   "key": "witkoff_kushner"
+  },
+  {
+   "name": "Jared Kushner",
+   "key": "witkoff_kushner"
+  },
+  {
+   "name": "Melania Trump",
+   "key": "melania"
+  }
+ ],
+ "beats": [
+  {
+   "scene": "footage",
+   "source": "ap",
+   "headline": "PUTIN AGREES TO A HOLIDAY TRUCE",
+   "text": "This is Kyiv, nine days before the announcement. A street on fire after a Russian strike. And now Donald Trump says Vladimir Putin has agreed to stop. But only for six days. And so far, not on Christmas.",
+   "props": {},
+   "media": [
+    {
+     "key": "fire_street",
+     "title": "KYIV · RUSSIAN STRIKE · DEC 2"
+    },
+    {
+     "key": "trump_talk",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "donald"
+    },
+    {
+     "key": "summit_walk",
+     "title": "TRUMP & PUTIN · CHINA · NOV 19",
+     "cue": "vladimir"
+    }
+   ]
+  },
+  {
+   "scene": "soundbite",
+   "source": "state",
+   "clip": "sb_verge",
+   "speaker": "SEC. OF STATE MARCO RUBIO",
+   "quote": "We should all operate under the assumption that a war that's gone on for almost five years is not on the verge of a resolution.",
+   "tag": "STATE DEPARTMENT · DEC 9",
+   "headline": "RUBIO: NO QUICK END TO THE WAR",
+   "text": ""
+  },
+  {
+   "scene": "footage",
+   "source": "ap",
+   "headline": "TWO DAYS LATER, TRUMP ANNOUNCED A TRUCE",
+   "text": "That was Secretary of State Marco Rubio on Wednesday. Two days later, his boss announced a truce. Same war, same week, two very different pictures.",
+   "props": {},
+   "media": [
+    {
+     "key": "rubio_talk",
+     "title": "MARCO RUBIO · DEC 9"
+    },
+    {
+     "key": "trump_press",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "boss"
+    },
+    {
+     "key": "fire_crews",
+     "title": "KYIV · RESCUE CREWS · DEC 2",
+     "cue": "war"
+    }
+   ]
+  },
+  {
+   "scene": "list",
+   "source": null,
+   "headline": "PUTIN'S HOLIDAY CEASEFIRE: WHAT WE KNOW",
+   "text": "So let's go through it. What Putin actually agreed to. Why the dates matter so much. What happened in Ukraine on the very same day. How the last truces ended. And what to watch next.",
+   "props": {
+    "kicker": "IN THIS VIDEO",
+    "items": [
+     {
+      "text": "What Putin agreed to",
+      "at": "agreed"
+     },
+     {
+      "text": "Why the dates matter",
+      "at": "dates"
+     },
+     {
+      "text": "The same day in Ukraine",
+      "at": "happened"
+     },
+     {
+      "text": "How past truces ended",
+      "at": "truces"
+     },
+     {
+      "text": "What to watch next",
+      "at": "watch"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "alaska_walk",
+     "title": "TRUMP & PUTIN · ALASKA · AUG 2025"
+    },
+    {
+     "key": "kyiv_dmg",
+     "title": "KYIV · DEC 1",
+     "cue": "happened"
+    },
+    {
+     "key": "putin_qa1",
+     "title": "PUTIN'S YEAR-END Q&A · DEC 10",
+     "cue": "truces"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 1: THE DEAL",
+   "text": "Part one. The deal.",
+   "props": {
+    "num": "1",
+    "title": "THE DEAL"
+   },
+   "media": [
+    {
+     "key": "summit_walk",
+     "title": "TRUMP & PUTIN · CHINA · NOV 19"
+    }
+   ]
+  },
+  {
+   "scene": "social",
+   "source": "cbs",
+   "headline": "TRUMP: PUTIN 'AGREED TO A HOLIDAY CEASEFIRE'",
+   "text": "It started with a phone call on Friday, and then this post from President Trump. He says he had a very productive conversation with Putin, during which Putin agreed to a holiday ceasefire.",
+   "props": {
+    "kicker": "TRUMP'S ANNOUNCEMENT",
+    "platform": "TRUTH SOCIAL",
+    "name": "Donald J. Trump",
+    "handle": "@realDonaldTrump",
+    "date": "December 11, 2026",
+    "text": "I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one minute past midnight.",
+    "highlight": "he agreed to a Holiday Ceasefire",
+    "photo": "trump_portrait"
+   },
+   "media": [
+    {
+     "key": "trump_press",
+     "title": "PRESIDENT TRUMP · DEC 10"
+    },
+    {
+     "key": "putin_1210",
+     "title": "VLADIMIR PUTIN · DEC 10",
+     "cue": "putin"
+    }
+   ]
+  },
+  {
+   "scene": "timeline",
+   "source": "cbs",
+   "headline": "TWO PAUSES, THREE DAYS EACH",
+   "text": "There are two pauses, three days each. The first runs from December thirty-first through January second, for New Year. The second runs from January sixth through January eighth, for Orthodox Christmas. Trump also asked for December twenty-fourth to twenty-sixth. That part is still being considered.",
+   "props": {
+    "kicker": "THE CEASEFIRE DATES",
+    "events": [
+     {
+      "cue": "thirty-first",
+      "date": "DEC 31–JAN 2",
+      "label": "New Year · agreed"
+     },
+     {
+      "cue": "sixth",
+      "date": "JAN 6–8",
+      "label": "Orthodox Christmas · agreed"
+     },
+     {
+      "cue": "twenty-fourth",
+      "date": "DEC 24–26",
+      "label": "Still being considered"
+     }
+    ],
+    "stamp": {
+     "cue": "considered",
+     "text": "NOT AGREED YET"
+    }
+   },
+   "media": [
+    {
+     "key": "summit_walk",
+     "title": "TRUMP & PUTIN · CHINA · NOV 19"
+    },
+    {
+     "key": "trump_talk",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "trump"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cnbc",
+   "headline": "3,404 PRISONERS SET TO GO HOME",
+   "text": "The other half of the deal may matter even more. A prisoner swap. Three thousand four hundred and four people going home, split evenly, one thousand seven hundred and two from each side. Ukraine's president says it would be the largest exchange of the war.",
+   "props": {
+    "kicker": "THE PRISONER SWAP",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "PRISONERS GOING HOME",
+      "value": 3404,
+      "color": "red",
+      "at": "three"
+     },
+     {
+      "label": "FROM EACH COUNTRY",
+      "value": 1702,
+      "color": "navy",
+      "at": "evenly"
+     }
+    ],
+    "stamp": {
+     "text": "LARGEST OF THE WAR",
+     "at": "largest",
+     "color": "red"
+    }
+   },
+   "media": [
+    {
+     "key": "pow",
+     "title": "PRISONER EXCHANGE · JUN 5"
+    },
+    {
+     "key": "zel_talk",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "president"
+    }
+   ]
+  },
+  {
+   "scene": "social",
+   "source": "cbs",
+   "headline": "TRUMP: 'END THIS RIDICULOUS, BLOODSTAINED WAR'",
+   "text": "Trump called the swap a wonderful gift for these families. And he said the real goal is to end the war as soon as possible.",
+   "props": {
+    "kicker": "THE GOAL",
+    "platform": "TRUTH SOCIAL",
+    "name": "Donald J. Trump",
+    "handle": "@realDonaldTrump",
+    "date": "December 11, 2026",
+    "text": "Our goal is to bring home all prisoners and, most importantly, end this ridiculous, bloodstained War, as soon as possible!",
+    "highlight": "end this ridiculous, bloodstained War",
+    "photo": "trump_portrait"
+   },
+   "media": [
+    {
+     "key": "pow",
+     "title": "PRISONER EXCHANGE · JUN 5"
+    },
+    {
+     "key": "trump_talk",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "real"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "ap",
+   "headline": "KREMLIN: THIS WAS PUTIN'S IDEA",
+   "text": "Now, who came up with it? Ask Moscow, and you get a different story. Putin's aide, Yuri Ushakov, says the Russian president proposed the truce himself, on a forty-five minute call. And he says Trump immediately supported our proposal.",
+   "props": {
+    "kicker": "THE KREMLIN'S VERSION",
+    "quote": "Donald Trump immediately supported our proposal.",
+    "speaker": "YURI USHAKOV",
+    "role": "Putin's foreign policy aide · Dec 11",
+    "photo": "ushakov_face",
+    "notes": [
+     {
+      "cue": "proposed",
+      "text": "Says Putin proposed the truce"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "kremlin",
+     "title": "THE KREMLIN, MOSCOW"
+    },
+    {
+     "key": "ushakov_face",
+     "title": "YURI USHAKOV · PUTIN AIDE",
+     "cue": "yuri"
+    },
+    {
+     "key": "alaska_walk",
+     "title": "TRUMP & PUTIN · ALASKA · AUG 2025",
+     "cue": "trump"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "ap",
+   "headline": "PUTIN: TRUMP ALSO AGREED TO FREE A RUSSIAN REPORTER",
+   "text": "And there was something extra in it for Moscow. Putin said Trump also agreed to release a Russian state TV reporter, arrested by Homeland Security this month. Putin thanked him, and said Russia had shown the same approach to citizens of the United States.",
+   "props": {
+    "kicker": "PUTIN THANKS TRUMP",
+    "quote": "We also showed the same approach to citizens of the United States.",
+    "speaker": "VLADIMIR PUTIN",
+    "role": "President of Russia · Dec 11 · via AP",
+    "photo": "putin_1210"
+   },
+   "media": [
+    {
+     "key": "putin_qa2",
+     "title": "PUTIN'S YEAR-END Q&A · DEC 10"
+    },
+    {
+     "key": "whitehouse",
+     "title": "THE WHITE HOUSE",
+     "cue": "homeland"
+    },
+    {
+     "key": "putin_1210",
+     "title": "VLADIMIR PUTIN · DEC 10",
+     "cue": "thanked"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 2: WHY THE DATES MATTER",
+   "text": "Part two. Why the dates matter.",
+   "props": {
+    "num": "2",
+    "title": "WHY THE DATES MATTER"
+   },
+   "media": [
+    {
+     "key": "kyiv_dmg",
+     "title": "KYIV · DEC 1"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "ibt",
+   "headline": "THE TRUCE SKIPS UKRAINE'S CHRISTMAS",
+   "text": "Look at the calendar again. Russia celebrates Christmas on January seventh. Ukraine used to. But in twenty twenty-three, Volodymyr Zelenskyy signed a law moving it to December twenty-fifth. So the dates Putin agreed to cover Russia's Christmas, and not Ukraine's.",
+   "props": {
+    "kicker": "TWO CHRISTMASES",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "RUSSIA'S CHRISTMAS",
+      "text": "JAN 7",
+      "color": "navy",
+      "at": "january",
+      "sub": "covered by the truce"
+     },
+     {
+      "label": "UKRAINE'S CHRISTMAS",
+      "text": "DEC 25",
+      "color": "red",
+      "at": "december",
+      "sub": "not agreed yet"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "kremlin",
+     "title": "THE KREMLIN, MOSCOW"
+    },
+    {
+     "key": "zel_photo",
+     "title": "VOLODYMYR ZELENSKYY",
+     "cue": "volodymyr"
+    },
+    {
+     "key": "putin_qa1",
+     "title": "PUTIN'S YEAR-END Q&A · DEC 10",
+     "cue": "putin"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "ibt",
+   "headline": "LAST CHRISTMAS EVE, RUSSIA STRUCK UKRAINE'S POWER GRID",
+   "text": "And Ukrainians remember last year. On Christmas Eve, Zelenskyy said Russia had rejected a Christmas truce proposed by the Pope, and then launched a major attack on the energy system. That's why those three missing days are such a big deal.",
+   "props": {},
+   "media": [
+    {
+     "key": "zap_ruins",
+     "title": "ZAPORIZHZHIA REGION · NOV 2"
+    },
+    {
+     "key": "zel_talk2",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "zelenskyy"
+    },
+    {
+     "key": "fire_crews",
+     "title": "KYIV · RESCUE CREWS · DEC 2",
+     "cue": "launched"
+    }
+   ]
+  },
+  {
+   "scene": "social",
+   "source": "aj",
+   "headline": "ZELENSKYY: 'UKRAINE SUPPORTS IT'",
+   "text": "Even so, Ukraine said yes. After his own call with Trump, about fifty minutes long, Zelenskyy posted that the American president proposed a ceasefire, and Ukraine supports it. And he listed all three windows. Nine days, not six.",
+   "props": {
+    "kicker": "ZELENSKYY RESPONDS",
+    "platform": "X",
+    "platformColor": "#0F1419",
+    "name": "Volodymyr Zelenskyy",
+    "handle": "@ZelenskyyUa",
+    "date": "December 11, 2026",
+    "text": "The American President proposed a ceasefire, and Ukraine supports it. For Christmas and New Year. The dates under discussion are December 24-26, December 31-January 2, and January 6-8.",
+    "highlight": "Ukraine supports it",
+    "photo": "zel_photo"
+   },
+   "media": [
+    {
+     "key": "zel_talk",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11"
+    },
+    {
+     "key": "zel_trump",
+     "title": "ZELENSKYY & TRUMP · NATO 2026",
+     "cue": "trump"
+    },
+    {
+     "key": "zel_talk2",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "listed"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "aj",
+   "headline": "ZELENSKYY: 'AVOID HAVING TO RETURN TO WAR'",
+   "text": "And he wants it to be more than a pause. In his words: we would really like to avoid having to return to war after this truce.",
+   "props": {
+    "kicker": "MORE THAN A PAUSE?",
+    "quote": "We would really like to avoid having to return to war after this truce.",
+    "speaker": "VOLODYMYR ZELENSKYY",
+    "role": "President of Ukraine · on X · Dec 11",
+    "photo": "zel_photo"
+   },
+   "media": [
+    {
+     "key": "zel_talk2",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 3: THE SAME DAY",
+   "text": "Part three. The same day.",
+   "props": {
+    "num": "3",
+    "title": "THE SAME DAY"
+   },
+   "media": [
+    {
+     "key": "fire_crews",
+     "title": "KYIV · RESCUE CREWS · DEC 2"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "ap",
+   "headline": "CAR BOMB IN KYIV KILLS FOUR, INCLUDING A GENERAL",
+   "text": "Because while those calls were happening, Friday was one of the most violent days of the war. In central Kyiv, a car bomb killed four people, including a decorated Ukrainian general. Ukraine's security service blamed Russia. Moscow had no immediate comment.",
+   "props": {
+    "kicker": "KYIV · DECEMBER 11",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "KILLED BY A CAR BOMB",
+      "value": 4,
+      "color": "red",
+      "at": "four",
+      "sub": "including a brigadier general"
+     }
+    ],
+    "stamp": {
+     "text": "UKRAINE BLAMES RUSSIA",
+     "at": "blamed",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "fire_crews",
+     "title": "KYIV · RESCUE CREWS · DEC 2"
+    },
+    {
+     "key": "kyiv_dmg",
+     "title": "KYIV · DEC 1",
+     "cue": "kyiv"
+    },
+    {
+     "key": "kremlin",
+     "title": "THE KREMLIN, MOSCOW",
+     "cue": "moscow"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "reuters",
+   "headline": "RUSSIAN STRIKES ON BUSES KILL AT LEAST 25",
+   "text": "Hours later, in the southern city of Zaporizhzhia, Russian strikes hit two passenger buses. At least twenty-five people were killed. Zelenskyy called it insane and savage. Russia says it does not target civilians.",
+   "props": {
+    "kicker": "ZAPORIZHZHIA · DECEMBER 11",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "KILLED ON TWO BUSES",
+      "value": 25,
+      "suffix": "+",
+      "color": "red",
+      "at": "twenty-five"
+     }
+    ],
+    "stamp": {
+     "text": "“INSANE AND SAVAGE”",
+     "at": "insane",
+     "color": "red"
+    }
+   },
+   "media": [
+    {
+     "key": "zap_photo",
+     "title": "ZAPORIZHZHIA · OCT 10"
+    },
+    {
+     "key": "zel_talk",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "zelenskyy"
+    },
+    {
+     "key": "zap_ruins",
+     "title": "ZAPORIZHZHIA REGION · NOV 2",
+     "cue": "russia"
+    }
+   ]
+  },
+  {
+   "scene": "bars",
+   "source": "ap",
+   "headline": "UN: CIVILIAN CASUALTIES UP 76%",
+   "text": "And that's not a one-off. The United Nations says that between June and the end of November, more than two thousand civilians were killed, and more than twelve thousand were wounded. That's up seventy-six percent from a year earlier.",
+   "props": {
+    "kicker": "CIVILIANS · JUNE–NOVEMBER 2026",
+    "max": 15500,
+    "bars": [
+     {
+      "label": "KILLED",
+      "value": 2087,
+      "note": "2,087",
+      "color": "red",
+      "at": "two"
+     },
+     {
+      "label": "WOUNDED",
+      "value": 12390,
+      "note": "12,390",
+      "color": "white",
+      "at": "twelve"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "zap_ruins",
+     "title": "ZAPORIZHZHIA REGION · NOV 2"
+    },
+    {
+     "key": "kyiv_dmg",
+     "title": "KYIV · DEC 1",
+     "cue": "wounded"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "irish",
+   "headline": "PUTIN: TAKING DONETSK IS 'INEVITABLE'",
+   "text": "And here's what Putin himself said, just one day before the call. At his year-end question and answer show, he was asked when the war would end. His answer: the complete liberation of Donetsk is inevitable. The question, of course, is one of timing.",
+   "props": {
+    "kicker": "ONE DAY EARLIER",
+    "quote": "The question, of course, is one of timing.",
+    "speaker": "VLADIMIR PUTIN",
+    "role": "Year-end Q&A · Dec 10 · via Reuters",
+    "photo": "putin_1210",
+    "notes": [
+     {
+      "cue": "inevitable",
+      "text": "Calls taking all of Donetsk “inevitable”"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "putin_qa1",
+     "title": "PUTIN'S YEAR-END Q&A · DEC 10"
+    },
+    {
+     "key": "putin_qa3",
+     "title": "PUTIN'S YEAR-END Q&A · DEC 10",
+     "cue": "asked"
+    },
+    {
+     "key": "putin_1210",
+     "title": "VLADIMIR PUTIN · DEC 10",
+     "cue": "answer"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 4: THE TRACK RECORD",
+   "text": "Part four. The track record.",
+   "props": {
+    "num": "4",
+    "title": "THE TRACK RECORD"
+   },
+   "media": [
+    {
+     "key": "putin_qa2",
+     "title": "PUTIN'S YEAR-END Q&A · DEC 10"
+    }
+   ]
+  },
+  {
+   "scene": "social",
+   "source": "msnow",
+   "headline": "IN OCTOBER, TRUMP ANNOUNCED AN 'ENERGY CEASEFIRE'",
+   "text": "So will this one hold? History says, be careful. In October, Trump announced an energy ceasefire, effective immediately, and said both parties had agreed. They had not. Russian strikes on Ukraine's power grid kept coming.",
+   "props": {
+    "kicker": "OCTOBER 2026",
+    "platform": "TRUTH SOCIAL",
+    "name": "Donald J. Trump",
+    "handle": "@realDonaldTrump",
+    "date": "October 2026",
+    "text": "Effective immediately, there is an ENERGY CEASEFIRE in the War between Russia and Ukraine. Both parties have agreed.",
+    "highlight": "Both parties have agreed",
+    "photo": "trump_portrait"
+   },
+   "media": [
+    {
+     "key": "trump_press",
+     "title": "PRESIDENT TRUMP · DEC 10"
+    },
+    {
+     "key": "fire_crews",
+     "title": "KYIV · RESCUE CREWS · DEC 2",
+     "cue": "strikes"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "ki",
+   "headline": "EASTER TRUCE: UKRAINE COUNTED 10,721 VIOLATIONS",
+   "text": "In April, Putin declared a truce for Orthodox Easter. It lasted thirty-two hours. Ukraine's military says Russia broke it more than ten thousand times. And in May, around Victory Day, each side accused the other of breaking the truce.",
+   "props": {
+    "kicker": "THE EASTER TRUCE · APRIL 2026",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "HOURS",
+      "value": 32,
+      "color": "navy",
+      "at": "thirty-two"
+     },
+     {
+      "label": "VIOLATIONS, SAYS UKRAINE",
+      "value": 10721,
+      "color": "red",
+      "at": "ten"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "putin_1210",
+     "title": "VLADIMIR PUTIN · DEC 10"
+    },
+    {
+     "key": "zap_ruins",
+     "title": "ZAPORIZHZHIA REGION · NOV 2",
+     "cue": "ukraine's"
+    },
+    {
+     "key": "kremlin",
+     "title": "THE KREMLIN, MOSCOW",
+     "cue": "victory"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "ap",
+   "headline": "ONE TRUCE THAT DID WORK",
+   "text": "But one did work. In late October, First Lady Melania Trump helped broker a local ceasefire around the occupied city of Oleshky. For six days it let about eight hundred people get out, and food and water get in. Small, but real.",
+   "props": {
+    "kicker": "OLESHKY · OCT 27 – NOV 1",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "PEOPLE EVACUATED",
+      "text": "~800",
+      "color": "navy",
+      "at": "eight"
+     }
+    ],
+    "stamp": {
+     "text": "THIS ONE HELD",
+     "at": "real",
+     "color": "red"
+    }
+   },
+   "media": [
+    {
+     "key": "melania",
+     "title": "FIRST LADY MELANIA TRUMP"
+    },
+    {
+     "key": "whitehouse",
+     "title": "THE WHITE HOUSE",
+     "cue": "ceasefire"
+    },
+    {
+     "key": "melania",
+     "title": "FIRST LADY MELANIA TRUMP",
+     "cue": "small"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 5: WHAT TO WATCH",
+   "text": "Part five. What to watch.",
+   "props": {
+    "num": "5",
+    "title": "WHAT TO WATCH"
+   },
+   "media": [
+    {
+     "key": "witkoff_kushner",
+     "title": "KUSHNER & WITKOFF WITH PUTIN · SEP 5"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "ap",
+   "headline": "WASHINGTON AND KYIV ARE ON BAD TERMS",
+   "text": "All of this lands while Washington and Kyiv are barely getting along. Zelenskyy said this week that he doesn't think the Trump administration wants Ukraine to win. Rubio did not like that.",
+   "props": {},
+   "media": [
+    {
+     "key": "zel_trump",
+     "title": "ZELENSKYY & TRUMP · NATO 2026"
+    },
+    {
+     "key": "zel_talk",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "zelenskyy"
+    },
+    {
+     "key": "rubio_talk",
+     "title": "MARCO RUBIO · DEC 9",
+     "cue": "rubio"
+    }
+   ]
+  },
+  {
+   "scene": "soundbite",
+   "source": "state",
+   "clip": "sb_grateful",
+   "speaker": "SEC. OF STATE MARCO RUBIO",
+   "quote": "So I think that the only expressions towards the United States that I recommend President Zelenskyy make are ones of appreciation and of gratitude.",
+   "tag": "STATE DEPARTMENT · DEC 9",
+   "headline": "RUBIO TO ZELENSKYY: SHOW 'GRATITUDE'",
+   "text": ""
+  },
+  {
+   "scene": "next",
+   "source": "ap",
+   "headline": "THE DATES TO WATCH",
+   "text": "So, the dates to watch. December fifteenth and sixteenth, when the Kremlin says the prisoner swap should happen. That's the first real test. Then Christmas Eve, to see if those extra three days get agreed. And then December thirty-first, one minute past midnight.",
+   "props": {
+    "kicker": "WHAT COMES NEXT",
+    "cards": [
+     {
+      "cue": "fifteenth",
+      "date": "DEC 15–16",
+      "title": "Prisoner swap",
+      "sub": "The first real test"
+     },
+     {
+      "cue": "christmas",
+      "date": "DEC 24",
+      "title": "Christmas pause?",
+      "sub": "Still being considered"
+     },
+     {
+      "cue": "thirty-first",
+      "date": "DEC 31",
+      "title": "Truce begins",
+      "sub": "12:01 a.m."
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "pow",
+     "title": "PRISONER EXCHANGE · JUN 5"
+    },
+    {
+     "key": "fire_street",
+     "title": "KYIV · RUSSIAN STRIKE · DEC 2",
+     "cue": "christmas"
+    },
+    {
+     "key": "summit_walk",
+     "title": "TRUMP & PUTIN · CHINA · NOV 19",
+     "cue": "thirty-first"
+    }
+   ]
+  },
+  {
+   "scene": "checklist",
+   "source": "cbs12",
+   "headline": "WHAT WE STILL DON'T KNOW",
+   "text": "And here's what nobody has explained yet. Who will monitor it? What happens if someone breaks it? And does it lead to real peace talks? Trump's envoys, Steve Witkoff and Jared Kushner, were on the call with Zelenskyy, and he says he wants the details worked out fast.",
+   "props": {
+    "kicker": "STILL UNANSWERED",
+    "title": "Open questions",
+    "items": [
+     {
+      "cue": "monitor",
+      "text": "Who monitors the truce?"
+     },
+     {
+      "cue": "breaks",
+      "text": "What if someone breaks it?"
+     },
+     {
+      "cue": "lead",
+      "text": "Does it lead to peace talks?"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "kremlin",
+     "title": "THE KREMLIN, MOSCOW"
+    },
+    {
+     "key": "witkoff_kushner",
+     "title": "KUSHNER & WITKOFF WITH PUTIN · SEP 5",
+     "cue": "envoys"
+    },
+    {
+     "key": "zel_talk2",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "zelenskyy"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "state",
+   "headline": "RUBIO LEFT THE DOOR OPEN",
+   "text": "Remember Rubio's warning from the start of this video? Right after it, he added one more line.",
+   "props": {},
+   "media": [
+    {
+     "key": "rubio_talk",
+     "title": "MARCO RUBIO · DEC 9"
+    }
+   ]
+  },
+  {
+   "scene": "soundbite",
+   "source": "state",
+   "clip": "sb_wrong",
+   "speaker": "SEC. OF STATE MARCO RUBIO",
+   "quote": "If I'm wrong and we are on the verge of a breakthrough and suddenly the Russians and the Ukrainians agree to something in the next two or three weeks, we will all be very pleasantly surprised and happy about it.",
+   "tag": "STATE DEPARTMENT · DEC 9",
+   "headline": "RUBIO: 'IF I'M WRONG…'",
+   "text": ""
+  },
+  {
+   "scene": "checklist",
+   "source": null,
+   "headline": "THE BOTTOM LINE",
+   "text": "So, the bottom line. Putin has agreed to six days. Ukraine wants nine. More than three thousand prisoners could be home before Christmas. But the strikes haven't stopped, and the last big promises fell apart.",
+   "props": {
+    "kicker": "THE BOTTOM LINE",
+    "title": "In 20 seconds",
+    "items": [
+     {
+      "cue": "six",
+      "text": "Putin agreed to 6 days"
+     },
+     {
+      "cue": "nine",
+      "text": "Ukraine wants 9"
+     },
+     {
+      "cue": "three",
+      "text": "3,404 prisoners could go home"
+     },
+     {
+      "cue": "promises",
+      "text": "Past promises fell apart"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "summit_walk",
+     "title": "TRUMP & PUTIN · CHINA · NOV 19"
+    },
+    {
+     "key": "zel_talk",
+     "title": "ZELENSKYY'S ADDRESS · DEC 11",
+     "cue": "ukraine"
+    },
+    {
+     "key": "pow",
+     "title": "PRISONER EXCHANGE · JUN 5",
+     "cue": "prisoners"
+    },
+    {
+     "key": "fire_street",
+     "title": "KYIV · RUSSIAN STRIKE · DEC 2",
+     "cue": "strikes"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": null,
+   "headline": "WILL THE TRUCE HOLD?",
+   "text": "Now you tell us. Do you think this truce will hold? Yes or no, in the comments.",
+   "props": {
+    "kicker": "YOUR TURN",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "WILL THE TRUCE HOLD?",
+      "text": "YES / NO",
+      "color": "red",
+      "at": "hold"
+     }
+    ],
+    "stamp": {
+     "text": "COMMENT BELOW",
+     "at": "comments",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "alaska_walk",
+     "title": "TRUMP & PUTIN · ALASKA · AUG 2025"
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, and we'll tell you what happens on the thirty-first.",
+   "props": {}
+  }
+ ]
+}
