@@ -1,0 +1,933 @@
+{
+ "id": "sean-dilley-eyes-dec-2026",
+ "comp": "SeanDilleyEyes",
+ "layout": "broadcast",
+ "title": "BBC Reporter Sean Dilley Has Both Eyes Removed to End the Pain",
+ "date": "December 12, 2026",
+ "summary": "BBC News correspondent Sean Dilley, blind since he was fourteen, has had both of his eyes removed at the Lister Hospital in Stevenage. He says the horrible operation ends twenty-eight months of agony from glaucoma, and prosthetic eyes should follow by April.",
+ "points": [
+  "Why a blind man's eyes can still cause agony",
+  "What surgeons did in a bilateral evisceration",
+  "How prosthetic eyes could change his life next"
+ ],
+ "question": "Would you have made the same choice in his place?",
+ "tags": [
+  "sean dilley",
+  "bbc reporter eyes removed",
+  "sean dilley eyes",
+  "bbc news correspondent",
+  "blind journalist",
+  "eyes removed surgery",
+  "glaucoma pain",
+  "evisceration surgery",
+  "lister hospital stevenage",
+  "prosthetic eyes",
+  "uk news",
+  "bbc news"
+ ],
+ "hashtags": [
+  "#SeanDilley",
+  "#BBC",
+  "#Glaucoma",
+  "#Blind"
+ ],
+ "people": [
+  {
+   "name": "Sean Dilley",
+   "key": "sean"
+  }
+ ],
+ "sources": [
+  {
+   "id": "ind",
+   "label": "The Independent, Dec 11 2026",
+   "url": "https://www.independent.co.uk/arts-entertainment/tv/news/sean-dilley-bbc-news-blind-operation-b3101132.html"
+  },
+  {
+   "id": "x",
+   "label": "Sean Dilley on X, Dec 11 2026",
+   "url": "https://x.com/seandilleyNEWS/status/2131275884397281474"
+  },
+  {
+   "id": "xprofile",
+   "label": "Sean Dilley on X (profile)",
+   "url": "https://x.com/seandilleyNEWS"
+  },
+  {
+   "id": "ladbible",
+   "label": "LADbible, Dec 11 2026",
+   "url": "https://www.ladbible.com/lifestyle/bbc-journalist-blind-sean-dilley-eyes-removed-048133-20261211"
+  },
+  {
+   "id": "thenews",
+   "label": "The News International, Dec 11 2026",
+   "url": "https://www.thenews.com.pk/latest/1427336-bbc-journalist-sean-dilley-shares-update-after-eye-removal-surgery"
+  },
+  {
+   "id": "bbc",
+   "label": "BBC News, Dec 2026",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo"
+  },
+  {
+   "id": "ghanamma",
+   "label": "Report of BBC News interview, Dec 11 2026",
+   "url": "https://www.ghanamma.com/2026/12/11/blind-bbc-news-correspondent-has-surgery-to-remove-both-eyes/"
+  },
+  {
+   "id": "tldr",
+   "label": "TLDR Daily News, Dec 2026",
+   "url": "https://tldrdailynews.com/news/world/health/bbc-correspondent-sean-dilley-undergoes-bilateral-eye-removal-to-end-chronic-pain-d584uiadyk"
+  },
+  {
+   "id": "mirror",
+   "label": "Daily Mirror via inkl",
+   "url": "https://inkl.com/news/blind-bbc-journalist-took-running-jump-and-safely-detained-thief-who-stole-mobile-phone"
+  },
+  {
+   "id": "nhs",
+   "label": "Cambridge University Hospitals NHS: eye removal",
+   "url": "https://www.cuh.nhs.uk/patient-information/removal-of-an-eye-enucleation-and-evisceration/"
+  }
+ ],
+ "credits": [],
+ "media_sources": [
+  {
+   "key": "prk",
+   "commons_video": "File:LRMC medical team performs PRK surgery B-Roll (994950).webm",
+   "title": "EYE SURGERY · FILE FOOTAGE"
+  },
+  {
+   "key": "prk_a",
+   "from": "prk",
+   "start": 0,
+   "end": 12,
+   "title": "EYE SURGERY · FILE FOOTAGE"
+  },
+  {
+   "key": "prk_b",
+   "from": "prk",
+   "start": 14,
+   "end": 28,
+   "title": "EYE SURGERY · FILE FOOTAGE"
+  },
+  {
+   "key": "surg",
+   "commons_video": "File:B-Roll- US, Italy, Senegal conduct surgeries during African Lion 2026 (1005790).webm",
+   "title": "OPERATING THEATRE · FILE FOOTAGE"
+  },
+  {
+   "key": "surg_a",
+   "from": "surg",
+   "start": 4,
+   "end": 16,
+   "title": "OPERATING THEATRE · FILE FOOTAGE"
+  },
+  {
+   "key": "surg_b",
+   "from": "surg",
+   "start": 26,
+   "end": 38,
+   "title": "OPERATING THEATRE · FILE FOOTAGE"
+  },
+  {
+   "key": "guide",
+   "commons_video": "File:Dag van de blindengeleidehond.webm",
+   "title": "A GUIDE DOG AT WORK · FILE FOOTAGE"
+  },
+  {
+   "key": "guide_a",
+   "from": "guide",
+   "start": 8,
+   "end": 20,
+   "title": "A GUIDE DOG AT WORK · FILE FOOTAGE"
+  },
+  {
+   "key": "guide_b",
+   "from": "guide",
+   "start": 40,
+   "end": 52,
+   "title": "A GUIDE DOG AT WORK · FILE FOOTAGE"
+  },
+  {
+   "key": "guide_c",
+   "from": "guide",
+   "start": 75,
+   "end": 87,
+   "title": "A GUIDE DOG AT WORK · FILE FOOTAGE"
+  },
+  {
+   "key": "hosp",
+   "commons_video": "File:Interior View of Chelsea and Westminster Hospital, London.webm",
+   "title": "A LONDON HOSPITAL · FILE FOOTAGE"
+  },
+  {
+   "key": "hosp_a",
+   "from": "hosp",
+   "start": 4,
+   "end": 16,
+   "title": "A LONDON HOSPITAL · FILE FOOTAGE"
+  },
+  {
+   "key": "hosp_b",
+   "from": "hosp",
+   "start": 40,
+   "end": 52,
+   "title": "A LONDON HOSPITAL · FILE FOOTAGE"
+  },
+  {
+   "key": "glauc_anim",
+   "commons_video": "File:Glaucoma Animation.webm",
+   "title": "HOW GLAUCOMA DAMAGES THE EYE"
+  },
+  {
+   "key": "sean",
+   "url": "https://pbs.twimg.com/profile_images/1633542358959546385/3Fj0Z01I_400x400.jpg",
+   "author": "Sean Dilley (X profile photo)",
+   "license": "Fair use: news reporting (posted publicly by Sean Dilley on X)",
+   "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+  },
+  {
+   "key": "sean_hosp",
+   "url": "https://pbs.twimg.com/media/HZPQHhtWwAAmXyo?format=jpg&name=large",
+   "author": "Sean Dilley (X, Dec 11 2026)",
+   "license": "Fair use: news reporting (posted publicly by Sean Dilley on X)",
+   "title": "SEAN DILLEY AFTER SURGERY · DEC 11"
+  },
+  {
+   "key": "lister",
+   "commons": "File:Lister Hospital, Stevenage.jpg",
+   "title": "LISTER HOSPITAL, STEVENAGE · FILE"
+  },
+  {
+   "key": "lister_air",
+   "commons": "File:Lister Hospital from the air - geograph.org.uk - 7829482.jpg",
+   "title": "LISTER HOSPITAL FROM THE AIR · 2024"
+  },
+  {
+   "key": "bbc_bh",
+   "commons": "File:BBC Broadcasting House, Portland Place (geograph 5077949).jpg",
+   "title": "BBC BROADCASTING HOUSE, LONDON · FILE"
+  },
+  {
+   "key": "bbc_studio",
+   "commons": "File:BBC Broadcasting House news studio from the back.jpg",
+   "title": "BBC NEWSROOM · FILE"
+  },
+  {
+   "key": "glauc_view",
+   "commons": "File:Depiction of vision for a Glaucoma patient.png",
+   "title": "HOW GLAUCOMA NARROWS VISION (ILLUSTRATION)"
+  },
+  {
+   "key": "guide_equip",
+   "commons": "File:Guide dog equip.jpg",
+   "title": "A GUIDE DOG IN HARNESS · FILE"
+  },
+  {
+   "key": "prosthesis",
+   "commons": "File:Eye-prosthesis-brown.jpg",
+   "title": "A PROSTHETIC EYE · FILE"
+  },
+  {
+   "key": "art_eye",
+   "commons": "File:Artificial Eye 1.JPG",
+   "title": "A CUSTOM ARTIFICIAL EYE · FILE"
+  }
+ ],
+ "ticker": "BBC CORRESPONDENT SEAN DILLEY HAS BOTH EYES REMOVED  •  LISTER HOSPITAL, STEVENAGE  •  28 MONTHS OF GLAUCOMA PAIN  •  BILATERAL EVISCERATION  •  PROSTHETIC EYES EXPECTED BY APRIL  •  ",
+ "thumbnail": {
+  "style": "faces",
+  "bg": "lister",
+  "left": "sean",
+  "right": "sean_hosp",
+  "rightFocus": "50% 20%",
+  "lines": [
+   {
+    "text": "BOTH EYES",
+    "color": "white",
+    "size": 210
+   },
+   {
+    "text": "GONE",
+    "color": "gold",
+    "size": 210
+   }
+  ]
+ },
+ "beats": [
+  {
+   "scene": "footage",
+   "source": "ind",
+   "headline": "BBC REPORTER HAS BOTH EYES REMOVED",
+   "text": "An operating theatre. Two hours of surgery. And at the end of it, a BBC News correspondent who has been blind since he was a teenager no longer has his eyes. Sean Dilley says it was horrible. He also says it was the only way out of twenty-eight months of pain.",
+   "props": {},
+   "media": [
+    {
+     "key": "surg_a",
+     "title": "OPERATING THEATRE · FILE FOOTAGE"
+    },
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT",
+     "cue": "sean"
+    },
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11",
+     "cue": "horrible"
+    }
+   ]
+  },
+  {
+   "scene": "social",
+   "source": "x",
+   "headline": "HIS POST: 'PEACE IS ON THE WAY'",
+   "text": "This is the photo he shared on X, from his hospital bed. Bandages over both eye sockets, a hospital gown, and a thumbs up. And these words.",
+   "props": {
+    "kicker": "SEAN DILLEY ON X",
+    "platform": "X",
+    "platformColor": "#0F1419",
+    "name": "Sean Dilley NEWS",
+    "handle": "@seandilleyNEWS",
+    "date": "December 11, 2026",
+    "text": "I’ve just had both painful blind eyes removed at the Lister Hospital Stevenage. Please help me show some love to Consultant Miss Shafi and the entire team. A horrible operation but peace is on the way.",
+    "highlight": "A horrible operation but peace is on the way.",
+    "photo": "sean"
+   },
+   "media": [
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11"
+    },
+    {
+     "key": "lister",
+     "title": "LISTER HOSPITAL, STEVENAGE · FILE",
+     "cue": "words"
+    }
+   ]
+  },
+  {
+   "scene": "list",
+   "source": "ladbible",
+   "headline": "WHAT WE KNOW SO FAR",
+   "text": "So why would anyone choose this? Here's what we'll cover. Who Sean Dilley is. The pain that started it. What surgeons actually did. And what comes next for him.",
+   "props": {
+    "kicker": "IN THIS VIDEO",
+    "items": [
+     {
+      "text": "Who Sean Dilley is",
+      "at": "who"
+     },
+     {
+      "text": "The pain that started it",
+      "at": "pain"
+     },
+     {
+      "text": "What surgeons actually did",
+      "at": "surgeons"
+     },
+     {
+      "text": "What comes next",
+      "at": "next"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+    },
+    {
+     "key": "hosp_a",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "pain"
+    },
+    {
+     "key": "prk_a",
+     "title": "EYE SURGERY · FILE FOOTAGE",
+     "cue": "surgeons"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 1: THE REPORTER",
+   "text": "Part one. The reporter.",
+   "props": {
+    "num": "1",
+    "title": "THE REPORTER"
+   },
+   "media": [
+    {
+     "key": "bbc_bh",
+     "title": "BBC BROADCASTING HOUSE, LONDON · FILE"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "ind",
+   "headline": "BLIND SINCE HE WAS 14",
+   "text": "Sean Dilley was born with very poor eyesight. He had some sight as a child, until he was fourteen. Then it was gone. Doctors have linked his blindness to several conditions, including glaucoma and high blood pressure.",
+   "props": {},
+   "media": [
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+    },
+    {
+     "key": "glauc_view",
+     "title": "HOW GLAUCOMA NARROWS VISION (ILLUSTRATION)",
+     "cue": "glaucoma"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "thenews",
+   "headline": "A GUIDE DOG SINCE 1998",
+   "text": "A year later he applied for his first guide dog. That was nineteen ninety-eight. Guide dogs have been part of his life ever since, and so has the fight for blind people's rights.",
+   "props": {},
+   "media": [
+    {
+     "key": "guide_a",
+     "title": "A GUIDE DOG AT WORK · FILE FOOTAGE"
+    },
+    {
+     "key": "guide_equip",
+     "title": "A GUIDE DOG IN HARNESS · FILE",
+     "cue": "guide"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "xprofile",
+   "headline": "A CORRESPONDENT FOR BBC NEWS",
+   "text": "He built a career in broadcast news, and today he is a correspondent for BBC News, based in London. He reports, he presents, and he still covers stories about disability. Just this month, on December third, he investigated so-called fake assistance dogs for the BBC.",
+   "props": {},
+   "media": [
+    {
+     "key": "bbc_bh",
+     "title": "BBC BROADCASTING HOUSE, LONDON · FILE"
+    },
+    {
+     "key": "bbc_studio",
+     "title": "BBC NEWSROOM · FILE",
+     "cue": "presents"
+    },
+    {
+     "key": "guide_b",
+     "title": "A GUIDE DOG AT WORK · FILE FOOTAGE",
+     "cue": "assistance"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "mirror",
+   "headline": "'WRONG BLIND PERSON, WRONG DAY'",
+   "text": "And he doesn't scare easily. A few years ago, a man on a bike snatched his phone outside BBC Broadcasting House. Dilley jumped, knocked him off the bike, and held him until help came. His verdict afterwards was short.",
+   "props": {
+    "kicker": "OUTSIDE THE BBC",
+    "quote": "wrong blind person wrong day",
+    "speaker": "SEAN DILLEY",
+    "role": "After stopping a phone thief, as reported by the Daily Mirror",
+    "photo": "sean"
+   },
+   "media": [
+    {
+     "key": "bbc_bh",
+     "title": "BBC BROADCASTING HOUSE · FILE",
+     "cue": "broadcasting"
+    },
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT",
+     "cue": "verdict"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 2: THE PAIN",
+   "text": "Part two. The pain.",
+   "props": {
+    "num": "2",
+    "title": "THE PAIN"
+   },
+   "media": [
+    {
+     "key": "hosp_a",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "ladbible",
+   "headline": "2024: AGONY IN EYES THAT COULDN'T SEE",
+   "text": "Here's the thing many people don't know. An eye can be completely blind and still hurt. In twenty twenty-four, Dilley developed acute angle closure glaucoma. Fluid builds up inside the eye, the pressure shoots up, and the pain can be extreme.",
+   "props": {},
+   "media": [
+    {
+     "key": "glauc_anim",
+     "title": "HOW GLAUCOMA DAMAGES THE EYE",
+     "cue": "glaucoma"
+    },
+    {
+     "key": "hosp_b",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "pain"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "ladbible",
+   "headline": "TWO YEARS OF DROPS AND LASERS",
+   "text": "He went to hospital with severe eye pain in May twenty twenty-four. For about two years, doctors tried to control it with eye drops and laser treatment. Surgery was too risky at first, because his eyes were too unstable. And the pain kept coming back.",
+   "props": {
+    "kicker": "THE LONG FIGHT",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "PAIN STARTED",
+      "text": "MAY 2024",
+      "color": "navy",
+      "at": "may"
+     },
+     {
+      "label": "TREATMENTS THAT FAILED",
+      "text": "DROPS + LASER",
+      "color": "red",
+      "at": "drops"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "prk_a",
+     "title": "EYE SURGERY · FILE FOOTAGE",
+     "cue": "laser"
+    },
+    {
+     "key": "hosp_a",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "hospital"
+    }
+   ]
+  },
+  {
+   "scene": "social",
+   "source": "x",
+   "headline": "OCTOBER: '28 MONTHS OF ABSOLUTE AGONY'",
+   "text": "By October, he was writing about it openly. Twenty-eight months, he said, of absolute agony.",
+   "props": {
+    "kicker": "SEAN DILLEY ON X",
+    "platform": "X",
+    "platformColor": "#0F1419",
+    "name": "Sean Dilley NEWS",
+    "handle": "@seandilleyNEWS",
+    "date": "October 20, 2026",
+    "text": "Well then, 28 months of absolute agony from end stage glaucoma non seeing eyes and other things in life that may normally feel earth shattering somehow feel like just another day.",
+    "highlight": "28 months of absolute agony",
+    "photo": "sean"
+   },
+   "media": [
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+    },
+    {
+     "key": "hosp_b",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "agony"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "ghanamma",
+   "headline": "PAIN THAT KEPT HIM FROM WORK",
+   "text": "He has described the pain as uncontrollable. Some days he couldn't open his eyes at all. And for someone whose job is to be on air, that hit his work too. So in the end, he and his doctors looked at one last option.",
+   "props": {},
+   "media": [
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+    },
+    {
+     "key": "bbc_studio",
+     "title": "BBC NEWSROOM · FILE",
+     "cue": "air"
+    },
+    {
+     "key": "surg_b",
+     "title": "OPERATING THEATRE · FILE FOOTAGE",
+     "cue": "option"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "ladbible",
+   "headline": "1 IN 10 BLIND PEOPLE",
+   "text": "He is not alone. One study in the Indian Journal of Ophthalmology found that for every ten people who are blind, about one has a painful blind eye. Most often the cause is glaucoma, or an injury.",
+   "props": {
+    "kicker": "A HIDDEN PROBLEM",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "BLIND PEOPLE WITH A PAINFUL BLIND EYE",
+      "text": "1 IN 10",
+      "color": "red",
+      "at": "ten"
+     },
+     {
+      "label": "MOST COMMON CAUSE",
+      "text": "GLAUCOMA",
+      "color": "navy",
+      "at": "glaucoma"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "glauc_view",
+     "title": "HOW GLAUCOMA NARROWS VISION (ILLUSTRATION)"
+    },
+    {
+     "key": "hosp_b",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "injury"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 3: THE OPERATION",
+   "text": "Part three. The operation.",
+   "props": {
+    "num": "3",
+    "title": "THE OPERATION"
+   },
+   "media": [
+    {
+     "key": "surg_a",
+     "title": "OPERATING THEATRE · FILE FOOTAGE"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "ghanamma",
+   "headline": "SURGERY AT LISTER HOSPITAL",
+   "text": "The operation took place on Wednesday at the Lister Hospital in Stevenage, north of London. It took just over two hours. On Thursday he posted that photo. And by Friday, he had been sent home.",
+   "props": {},
+   "media": [
+    {
+     "key": "lister_air",
+     "title": "LISTER HOSPITAL FROM THE AIR · 2024",
+     "cue": "lister"
+    },
+    {
+     "key": "surg_b",
+     "title": "OPERATING THEATRE · FILE FOOTAGE",
+     "cue": "hours"
+    },
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11",
+     "cue": "photo"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "nhs",
+   "headline": "WHAT IS AN EVISCERATION?",
+   "text": "The procedure is called a bilateral evisceration. Bilateral means both sides. The surgeon removes the inside of each eye, but keeps the white outer wall, the sclera. A round implant goes in to fill the space.",
+   "props": {
+    "kicker": "THE PROCEDURE",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "EYES OPERATED ON",
+      "value": 2,
+      "color": "red",
+      "at": "both"
+     },
+     {
+      "label": "TIME IN SURGERY",
+      "text": "2+ HOURS",
+      "color": "navy",
+      "at": "sclera"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "prk_b",
+     "title": "EYE SURGERY · FILE FOOTAGE"
+    },
+    {
+     "key": "art_eye",
+     "title": "A CUSTOM ARTIFICIAL EYE · FILE",
+     "cue": "implant"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "nhs",
+   "headline": "WHY NOT REMOVE THE WHOLE EYE?",
+   "text": "That's different from removing the whole eyeball, which doctors call enucleation. According to Britain's National Health Service, evisceration is a little quicker, needs less time under anaesthetic, and can let an artificial eye move more naturally.",
+   "props": {},
+   "media": [
+    {
+     "key": "prk_b",
+     "title": "EYE SURGERY · FILE FOOTAGE"
+    },
+    {
+     "key": "prosthesis",
+     "title": "A PROSTHETIC EYE · FILE",
+     "cue": "artificial"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "ghanamma",
+   "headline": "'THE BEST IN THE BUSINESS'",
+   "text": "He thanked his consultant surgeon and the whole team at the Lister. And he didn't hold back.",
+   "props": {
+    "kicker": "HIS THANKS",
+    "quote": "Each and every last person has been on top of their game, the best in the business.",
+    "speaker": "SEAN DILLEY",
+    "role": "On the team at the Lister Hospital",
+    "photo": "sean"
+   },
+   "media": [
+    {
+     "key": "lister",
+     "title": "LISTER HOSPITAL, STEVENAGE · FILE"
+    },
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT",
+     "cue": "thanked"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "ghanamma",
+   "headline": "'A LIBERATION'",
+   "text": "He has called the surgery a liberation, and life enhancing. Not because it was easy. Because of what it should end.",
+   "props": {
+    "kicker": "HOW HE SEES IT",
+    "quote": "A few more days of quite significant pain for what I hope will be a lifetime of freedom from the agony I had.",
+    "speaker": "SEAN DILLEY",
+    "role": "After the operation",
+    "photo": "sean"
+   },
+   "media": [
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11"
+    },
+    {
+     "key": "hosp_a",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "end"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 4: WHAT COMES NEXT",
+   "text": "Part four. What comes next.",
+   "props": {
+    "num": "4",
+    "title": "WHAT COMES NEXT"
+   },
+   "media": [
+    {
+     "key": "art_eye",
+     "title": "A CUSTOM ARTIFICIAL EYE · FILE"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "source": "ghanamma",
+   "headline": "PROSTHETIC EYES BY APRIL",
+   "text": "Next come the moulds. Once the swelling settles, specialists will take impressions of his eye sockets, and custom prosthetic eyes should be fitted by April next year.",
+   "props": {
+    "kicker": "WHAT COMES NEXT",
+    "cards": [
+     {
+      "cue": "swelling",
+      "date": "WEEKS",
+      "title": "Swelling settles",
+      "sub": "Dressings come off"
+     },
+     {
+      "cue": "moulds",
+      "date": "EARLY 2027",
+      "title": "Moulds taken",
+      "sub": "Impressions of each socket"
+     },
+     {
+      "cue": "april",
+      "date": "BY APRIL 2027",
+      "title": "Prosthetic eyes fitted",
+      "sub": "Custom-made"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "prosthesis",
+     "title": "A PROSTHETIC EYE · FILE"
+    },
+    {
+     "key": "art_eye",
+     "title": "A CUSTOM ARTIFICIAL EYE · FILE",
+     "cue": "prosthetic"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "ghanamma",
+   "headline": "'ACTUALLY LIFE CHANGING'",
+   "text": "And that part matters to him. Being able to open his eyes again, even artificial ones, he says is actually life changing. A personal confidence boost.",
+   "props": {
+    "kicker": "LOOKING AHEAD",
+    "quote": "…is actually life changing.",
+    "speaker": "SEAN DILLEY",
+    "role": "On being able to open his eyes again",
+    "photo": "sean"
+   },
+   "media": [
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+    },
+    {
+     "key": "art_eye",
+     "title": "A CUSTOM ARTIFICIAL EYE · FILE",
+     "cue": "artificial"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "tldr",
+   "headline": "NO DATE YET FOR HIS RETURN",
+   "text": "He hasn't said when he'll be back on air. For now, he's recovering at home. And thousands of people have replied to his post, wishing him a fast and pain-free recovery.",
+   "props": {},
+   "media": [
+    {
+     "key": "bbc_bh",
+     "title": "BBC BROADCASTING HOUSE, LONDON · FILE"
+    },
+    {
+     "key": "guide_c",
+     "title": "A GUIDE DOG AT WORK · FILE FOOTAGE",
+     "cue": "home"
+    },
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11",
+     "cue": "replied"
+    }
+   ]
+  },
+  {
+   "scene": "checklist",
+   "source": null,
+   "headline": "THE BOTTOM LINE",
+   "text": "So, the bottom line. A BBC reporter, blind since his teens. More than two years of pain in eyes that could not see. Two hours of surgery. And, he hopes, a lifetime without that pain.",
+   "props": {
+    "kicker": "THE BOTTOM LINE",
+    "title": "In 20 seconds",
+    "items": [
+     {
+      "cue": "reporter",
+      "text": "BBC reporter, blind since 14"
+     },
+     {
+      "cue": "pain",
+      "text": "28 months of pain"
+     },
+     {
+      "cue": "surgery",
+      "text": "Both eyes removed"
+     },
+     {
+      "cue": "lifetime",
+      "text": "Prosthetics by April"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT"
+    },
+    {
+     "key": "surg_a",
+     "title": "OPERATING THEATRE · FILE FOOTAGE",
+     "cue": "surgery"
+    },
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11",
+     "cue": "lifetime"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": null,
+   "headline": "WOULD YOU HAVE DONE THE SAME?",
+   "text": "Now I want to hear from you. If you were in his place, would you have made the same choice? Tell me in the comments.",
+   "props": {
+    "kicker": "YOUR TURN",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "THE SAME CHOICE?",
+      "text": "YES / NO",
+      "color": "red",
+      "at": "choice"
+     }
+    ],
+    "stamp": {
+     "text": "COMMENT BELOW",
+     "at": "comments",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11"
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, and we'll keep you on the stories that matter.",
+   "props": {}
+  }
+ ]
+}

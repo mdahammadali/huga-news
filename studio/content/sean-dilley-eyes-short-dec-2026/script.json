@@ -1,0 +1,140 @@
+{
+ "id": "sean-dilley-eyes-short-dec-2026",
+ "comp": "SeanDilleyEyesShort",
+ "media_from": "sean-dilley-eyes-dec-2026",
+ "title": "BBC Reporter Loses Both Eyes",
+ "summary": "BBC correspondent Sean Dilley chose to have both blind eyes removed after 28 months of agony.",
+ "question": "Would you have made the same choice?",
+ "tags": [
+  "sean dilley",
+  "bbc reporter",
+  "eyes removed",
+  "blind journalist",
+  "glaucoma",
+  "shorts"
+ ],
+ "hashtags": [
+  "#SeanDilley",
+  "#BBC",
+  "#Shorts"
+ ],
+ "beats": [
+  {
+   "scene": "footage",
+   "hook": "BOTH EYES GONE",
+   "text": "A BBC reporter just had both his eyes removed. On purpose.",
+   "media": [
+    {
+     "key": "surg_a",
+     "title": "OPERATING THEATRE · FILE FOOTAGE"
+    },
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11",
+     "cue": "reporter"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "BLIND AT 14",
+   "text": "Sean Dilley has been blind since he was fourteen. His eyes couldn't see. But they could still hurt.",
+   "media": [
+    {
+     "key": "guide_a",
+     "title": "A GUIDE DOG AT WORK · FILE FOOTAGE"
+    },
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT",
+     "cue": "sean"
+    },
+    {
+     "key": "hosp_a",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "hurt"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "28 MONTHS",
+   "text": "In twenty twenty-four, glaucoma sent the pressure inside them soaring. He called it twenty-eight months of absolute agony.",
+   "media": [
+    {
+     "key": "glauc_anim",
+     "title": "HOW GLAUCOMA DAMAGES THE EYE"
+    },
+    {
+     "key": "hosp_b",
+     "title": "A LONDON HOSPITAL · FILE FOOTAGE",
+     "cue": "twenty-eight"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "DROPS. LASERS.",
+   "text": "Eye drops didn't fix it. Laser treatment didn't fix it. So doctors took out the inside of both eyes.",
+   "media": [
+    {
+     "key": "prk_a",
+     "title": "EYE SURGERY · FILE FOOTAGE"
+    },
+    {
+     "key": "surg_b",
+     "title": "OPERATING THEATRE · FILE FOOTAGE",
+     "cue": "doctors"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "\"PEACE IS ON THE WAY\"",
+   "text": "Afterwards he posted this photo from his hospital bed, with a thumbs up. A horrible operation, he wrote, but peace is on the way.",
+   "media": [
+    {
+     "key": "sean_hosp",
+     "title": "SEAN DILLEY AFTER SURGERY · DEC 11"
+    },
+    {
+     "key": "lister",
+     "title": "LISTER HOSPITAL, STEVENAGE · FILE",
+     "cue": "hospital"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "BY APRIL",
+   "text": "Next, moulds for prosthetic eyes, which should be fitted by April. He says that will be life changing.",
+   "media": [
+    {
+     "key": "prk_b",
+     "title": "EYE SURGERY · FILE FOOTAGE"
+    },
+    {
+     "key": "art_eye",
+     "title": "A CUSTOM ARTIFICIAL EYE · FILE",
+     "cue": "prosthetic"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "YOUR CALL",
+   "text": "Two hours of surgery to end years of pain. Would you have made the same choice?",
+   "media": [
+    {
+     "key": "surg_a",
+     "title": "OPERATING THEATRE · FILE FOOTAGE"
+    },
+    {
+     "key": "sean",
+     "title": "SEAN DILLEY · BBC NEWS CORRESPONDENT",
+     "cue": "would"
+    }
+   ]
+  }
+ ]
+}
