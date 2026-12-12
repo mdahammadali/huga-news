@@ -19,6 +19,7 @@ Owner's standing order (2026-12-12): every hour, one long video and one Short on
 - Sources allowed: Wikimedia Commons files that are public domain or CC BY / CC BY-SA, and official government video pages (White House, State Department, Congress, Fed, NASA, Pentagon). Nothing from TV channels, agencies, YouTube creators or AI generators.
 - Find Commons files with fetches like
   `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=<words>+filetype:video&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=extmetadata|size|url&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription&format=json` (`filetype:bitmap` for photos). Use the exact `File:` title it returns. One request at a time.
+- No clip with a TV channel logo burned in (C-SPAN included), even if Commons calls it public domain.
 - At least **3 real video clips** and **10 media items** in all. The first beat of the long video and of the Short **starts on real video footage**, never a graphic, never a logo.
 - **Every person named in the narration shows their real face** while they are being talked about: list them in `"people"` as `{"name": "...", "key": "<media key>"}` and use that key in a beat that names them. No free photo of somebody? Then do not name them (use their role).
 - Read the file's description to be sure who and what is in it. Every `title` says what is shown and **its real date** ("KYIV · DEC 2", "SENATE · FILE 2025"). Never let old footage look like today's event.
