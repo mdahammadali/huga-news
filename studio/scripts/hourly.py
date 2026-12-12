@@ -192,7 +192,7 @@ def review(st):
 def look(st):
     a, b = script(st["long"])["comp"], script(st["short"])["comp"]
     return claude(f"You check finished news video frames. Look at out/stills/{a}/sheet.jpg (long video, one frame per beat), out/stills/{b}/sheet.jpg (vertical Short) and out/{st['long']}-thumb.png (working folder: {ROOT}). "
-                  "FAIL only for: cut-off or overlapping text, an empty or black frame, a wrong or hidden main face, a misleading thumbnail." + REPLY, "Read")
+                  "FAIL only for: cut-off or overlapping text, an empty or black frame, a wrong main face, text over somebody's eyes or mouth (above all in the thumbnail), a misleading thumbnail." + REPLY, "Read")
 
 
 # ---------- making ----------

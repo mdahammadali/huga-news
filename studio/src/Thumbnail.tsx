@@ -114,6 +114,8 @@ const FacesThumb: React.FC<{id: string; spec: ThumbSpec; m: Record<string, {file
     const mask = `linear-gradient(${side === 'left' ? 270 : 90}deg, transparent 0%, #000 22%)`;
     return <Img src={u} style={{position: 'absolute', [side]: 0, top: 0, width: 590, height: 720, objectFit: 'cover', objectPosition: focus || '50% 15%', filter: 'contrast(1.08) saturate(1.12)', WebkitMaskImage: mask, maskImage: mask}} />;
   };
+  // One line along the bottom, as big as it fits, so the words never cover a face.
+  const fit = Math.min(210, 1180 / (spec.lines.map((l) => l.text).join(' ').length * 0.43));
   return (
     <AbsoluteFill style={{background: C.navyDeep, fontFamily: F.head, overflow: 'hidden'}}>
       <style>{fontCss}</style>
@@ -125,9 +127,9 @@ const FacesThumb: React.FC<{id: string; spec: ThumbSpec; m: Record<string, {file
         <div style={{background: C.white, color: C.navy, fontSize: 48, lineHeight: 1, padding: '9px 14px 4px'}}>HUGA</div>
         <div style={{background: C.red, color: C.white, fontSize: 48, lineHeight: 1, padding: '9px 14px 4px'}}>NEWS</div>
       </div>
-      <div style={{position: 'absolute', left: 0, right: 0, bottom: 18, textAlign: 'center', lineHeight: 1.02}}>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 18, textAlign: 'center', whiteSpace: 'nowrap', lineHeight: 1.02}}>
         {spec.lines.map((l, i) => (
-          <div key={i} style={{display: 'inline-block', margin: '0 16px', color: (C as any)[l.color || 'white'] || l.color, fontSize: l.size || 150, WebkitTextStroke: '16px #000', paintOrder: 'stroke fill', filter: 'drop-shadow(0 8px 10px rgba(0,0,0,.7))'}}>{l.text}</div>
+          <div key={i} style={{display: 'inline-block', margin: '0 16px', color: (C as any)[l.color || 'white'] || l.color, fontSize: fit, WebkitTextStroke: '16px #000', paintOrder: 'stroke fill', filter: 'drop-shadow(0 8px 10px rgba(0,0,0,.7))'}}>{l.text}</div>
         ))}
       </div>
     </AbsoluteFill>

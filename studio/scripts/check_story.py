@@ -131,6 +131,10 @@ for m in L["media_sources"]:
         if not OFFICIAL.search(h) and not h.endswith("wikimedia.org"):
             bad.append(f"media {m['key']}: {h} is not an official government site")
 t = L["thumbnail"]
+if len(" ".join(x["text"] for x in t.get("lines", []))) > 18:
+    bad.append("thumbnail: the words are too long for one line (16 letters)")
+if t.get("bg") in {t.get("left"), t.get("right"), *(p.get("key") for p in L["people"])}:
+    bad.append("thumbnail bg: use a place or an event, not a face")
 for k in ("bg", "left", "right"):
     if t.get(k) not in keys:
         bad.append(f"thumbnail {k}: {t.get(k)!r} is not a media key")
@@ -151,6 +155,9 @@ if media:
         if not re.search(r"public domain|pdm|cc0|cc by(-sa)? ?\d|cc-by", lic) or "nc" in lic or "nd" in lic.split("-"):
             bad.append(f"media {k}: licence {m.get('license')!r} is not allowed")
     vids = {k for k, m in man.items() if m["file"].endswith(".mp4")}
+    clips = sum((b.get("media") or [{}])[0].get("key") in vids or b["scene"] == "soundbite" for b in S["beats"])
+    if clips * 2 < len(S["beats"]):
+        bad.append(f"short: only {clips} of {len(S['beats'])} beats start on a real video clip, needs half")
     if len(vids) < 3:
         bad.append(f"only {len(vids)} real video clips, needs 3")
     for n, s in (("long", L), ("short", S)):

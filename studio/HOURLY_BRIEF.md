@@ -35,12 +35,13 @@ Top-level keys: `id`, `comp` (letters only, unique, e.g. `PutinTruce`), `layout:
 - `cue` / `at` is one word that is really spoken in that beat's `text`, lowercase, the moment the thing should appear.
 - A quote on a `quote` card has at most 14 words, word for word (cut whole parts with "…", never reword).
 - Soundbites are optional: only from an official video page, with `phrase` = the exact words from an official transcript.
-- `thumbnail`: `{"style": "faces", "bg": "<key>", "left": "<face key>", "right": "<face key>", "lines": [...]}` with 2-4 big words that are **different from the title** and true.
+- `thumbnail`: `{"style": "faces", "bg": "<key>", "left": "<face key>", "right": "<face key>", "lines": [...]}` with 2-4 big words (at most 16 letters in all, they sit on one line) that are **different from the title** and true. `bg` is a place or an event, never another face.
 
 ## 5. The Short: `content/<id-with-short>/script.json`
 Copy `content/putin-truce-short-dec-2026/script.json`. `id`, `comp` (unique, ends in `Short`), `media_from` = the long video's id, its own `title` (max 5 words), `summary` (1-2 lines), `tags`, `hashtags`, `beats`.
 - Its own writing, not the long script cut down: 110-140 words, 6-9 `footage` beats, 45-60 seconds.
 - First sentence: the single most surprising true fact, under 12 words. Last beat: a question.
+- People and real clips carry the Short: at least half of the beats start on a video clip, and at most 2 beats show a building. Use `alt` cues so the picture changes every 3-4 seconds.
 - `hook` = 1-3 words on the red chip. Only media keys from the long story.
 
 ## 6. Finish
