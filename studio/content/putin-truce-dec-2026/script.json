@@ -2,7 +2,7 @@
  "id": "putin-truce-dec-2026",
  "comp": "PutinTruce",
  "layout": "broadcast",
- "title": "Putin Agrees to Holiday Ceasefire",
+ "title": "Trump Says Putin Agreed to Pause Ukraine War, But Skipped Christmas",
  "date": "December 11, 2026",
  "ticker": "TRUMP: PUTIN AGREED TO TWO HOLIDAY CEASEFIRES  •  DEC 31–JAN 2 AND JAN 6–8  •  3,404 PRISONERS TO BE EXCHANGED  •  DEC 24–26 STILL BEING CONSIDERED  •  ZELENSKYY: UKRAINE SUPPORTS IT  •  CAR BOMB IN KYIV KILLS FOUR  •  ",
  "sources": [
@@ -331,7 +331,7 @@
    }
   ]
  },
- "summary": "Putin just said yes to a ceasefire in Ukraine. But it lasts six days, and it skips Christmas.\nThe same day, a car bomb killed a general in Kyiv. So can anyone trust this truce?",
+ "summary": "Donald Trump says Vladimir Putin has agreed to two short holiday ceasefires in Ukraine, alongside a prisoner swap of more than 3,400 people. Yet on the exact same day, a car bomb in Kyiv killed a senior Ukrainian general and Russian strikes hit two passenger buses in Zaporizhzhia.",
  "tags": [
   "putin ceasefire",
   "ukraine ceasefire",
@@ -387,6 +387,11 @@
   }
  ],
  "question": "Will Putin keep his word?",
+ "points": [
+  "What Putin and Trump actually agreed to",
+  "Why the truce dates skip Ukraine's official Christmas",
+  "How past truces played out on the front lines"
+ ],
  "beats": [
   {
    "scene": "footage",

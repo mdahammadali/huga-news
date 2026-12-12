@@ -187,7 +187,7 @@ def review(st):
     return claude(f"You check a news script before it is voiced. Read content/{st['long']}/script.json, content/{st['short']}/script.json, covered-topics.md, _work/sources.txt (the text of all the sources) and the picture _work/media.jpg (working folder: {ROOT}). "
                   "Check each claim against ALL the source texts before you call it unsupported: one supporting source is enough, and a different wording in another outlet is not an error. "
                   "FAIL if: a number, name, date or quote is in no source; a quote or post is not word for word; a claim about a person is unfair or unproven; "
-                  "the topic repeats covered-topics.md; a picture shows somebody other than its title says, or a named person's face is missing; old footage is not dated; the title is over 5 words or misleading. Style is not a reason to fail." + REPLY, "Read,WebFetch")
+                  "the topic repeats covered-topics.md; a picture shows somebody other than its title says, or a named person's face is missing; old footage is not dated; a title is misleading. Style is not a reason to fail." + REPLY, "Read,WebFetch")
 
 
 def look(st):

@@ -58,10 +58,10 @@ The engine applies them automatically; a story only opts out on purpose (`"layou
 ## 8. Owner's rules of 2026-12-12 (every video)
 - The very first picture is **real video footage** (`"scene": "footage"`, full screen), never a graphic or a logo.
 - Every person named shows their **real face** while they are talked about (`"people"` in script.json).
-- Titles have at most 5 words. Thumbnail `"style": "faces"`: two real faces and 2-4 big words that differ from the title.
+- Titles: the owner's style, see HOURLY_BRIEF.md 5b (long up to 11 words, Short up to 5). Thumbnail `"style": "faces"`: two real faces and 2-4 big words that differ from the title.
 - One vertical Short per story with its own writing (`"media_from": "<long id>"`, `src/ShortVideo.tsx`), 45-60 s.
 - Never repeat a topic: `covered-topics.md`.
 - A story registers itself in `Root.tsx` once script.json has a `"comp"` name and the voice is made.
 - Order: `check_story.py` -> `media.py` -> look at every photo -> `tts.py` -> `stills.mjs` -> render -> `loud.py` (-14 LUFS) -> `describe.py` -> upload.
 - The loop is `scripts/hourly_run.ps1`: 4 stories a day at 01:00, 07:00, 13:00, 19:00 (Task Scheduler "HUGA NEWS 6-hourly"), and "HUGA NEWS resume" finishes a stopped story every hour; the writer's brief is `HOURLY_BRIEF.md`. Pause it by creating `_work/PAUSE`.
-- Uploads are public (fb, 2026-12-12). Descriptions sound human: short: hook, question, chapters, one source link, subscribe line, 5 hashtags (a Short: 1-2 lines, the full video's link, hashtags). No source list, no voice or tool talk. `describe.py` adds the high-search tags to the description and the video tags.
+- Uploads are public (fb, 2026-12-12). Descriptions follow the owner's edits: two sentences, 3 points, chapters, question, subscribe line, up to 8 hashtags (a Short: 1-2 lines, the full video's link, hashtags). No source list, no voice or tool talk. `describe.py` adds the high-search tags to the description and the video tags.

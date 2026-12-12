@@ -67,8 +67,12 @@ for p in (ROOT / "content").glob("*/script.json"):
         if o.get("comp") in (L["comp"], S["comp"]):
             bad.append(f"comp name already used by {p.parent.name}")
 for n, s in (("long", L), ("short", S)):
-    if len(s["title"].split()) > 5:
-        bad.append(f"{n}: title has more than 5 words")
+    if n == "short" and len(s["title"].split()) > 5:
+        bad.append("short: title has more than 5 words")
+    if n == "long" and (len(s["title"]) > 70 or len(s["title"].split()) > 12):
+        bad.append("long: title is over 70 characters or 12 words")
+    if n == "long" and len(s.get("points") or []) != 3:
+        bad.append('long: "points" needs exactly 3 short lines')
     if not re.fullmatch(r"[A-Za-z][A-Za-z0-9]+", s["comp"]):
         bad.append(f"{n}: comp must be letters only")
     if not 3 <= len(s["hashtags"]) <= 5:
