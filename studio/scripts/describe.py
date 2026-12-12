@@ -29,7 +29,7 @@ spoken = " ".join(b.get("text", "") for b in s["beats"]).lower()
 trump = spoken.count("trump") >= 2 or "trump" in s["title"].lower()
 
 out = [s["summary"].strip(), ""]
-if s.get("question"):
+if s.get("question") and not short:
     out += [s["question"].strip() + " Tell us in the comments 👇", ""]
 if short:
     if s.get("long_url"):
@@ -43,15 +43,13 @@ else:
             chapters.append((frame // 30, name[:1] + name[1:].lower()))
         frame += (0 if i else 10) + math.ceil(t["duration"] * 30) + (2 if t.get("clip") else 12)
     out += [f"{sec // 60}:{sec % 60:02d} {name}" for sec, name in chapters] + [""]
-    names = list(dict.fromkeys(re.split(r",| via ", x["label"])[0].strip() for x in base["sources"]))[:2]
-    out += [f"Source: {', '.join(names)}", ""]
-out += [SUBSCRIBE[sum(map(ord, sid)) % len(SUBSCRIBE)], ""]
+    out += [f"Source: {base['sources'][0]['url']}", ""]
+if not short:
+    out += [SUBSCRIBE[sum(map(ord, sid)) % len(SUBSCRIBE)], ""]
 
-# Hashtags: the story first (YouTube shows the first three above the title), then the big search words. Under 12 in all:
-# YouTube treats long tag lists in a description as spam.
-hashes = s["hashtags"][:5] + (["#TrumpNews"] if trump else []) + ["#News", "#BreakingNews", "#USNews", "#TodayNews", "#NewsLive"]
-hashes = [h for h in hashes if h.lower() != "#shorts"]
-out += [" ".join({h.lower(): h for h in reversed(hashes)}[k] for k in dict.fromkeys(h.lower() for h in hashes))]
+# Five hashtags: two about the story, three that many people search. A long row reads as spam to YouTube and to people.
+hashes = [h for h in s["hashtags"] if h.lower() not in ("#shorts", "#news", "#usnews", "#breakingnews", "#todaynews", "#trumpnews")][:2]
+out += [" ".join([*hashes, "#TrumpNews" if trump else "#TodayNews", "#USNews", "#BreakingNews"])]
 text = "\n".join(out)
 
 # Video tags: YouTube allows 500 characters, and counts two extra for a tag with a space plus one comma each.
