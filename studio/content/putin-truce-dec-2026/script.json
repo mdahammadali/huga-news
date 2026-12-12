@@ -331,7 +331,7 @@
    }
   ]
  },
- "summary": "Donald Trump says Vladimir Putin has agreed to two short holiday ceasefires in Ukraine, plus a swap of more than 3,400 prisoners. On the same day, a car bomb in Kyiv killed a general and Russian strikes hit two passenger buses.\nHere is what was agreed, why the dates matter, and how earlier truces turned out.",
+ "summary": "Putin just said yes to a ceasefire in Ukraine. But it lasts six days, and it skips Christmas.\nThe same day, a car bomb killed a general in Kyiv. So can anyone trust this truce?",
  "tags": [
   "putin ceasefire",
   "ukraine ceasefire",
@@ -386,6 +386,7 @@
    "key": "melania"
   }
  ],
+ "question": "Will Putin keep his word?",
  "beats": [
   {
    "scene": "footage",

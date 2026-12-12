@@ -1,13 +1,21 @@
-"""YouTube description + tags file from the story itself, so chapters, sources and credits are never typed by hand.
+"""YouTube description + video tags from the story itself.
    python scripts/describe.py content/<id>/script.json     -> out/<id>-description.txt, out/<id>-tags.txt
 
-script.json needs:  "summary": "2-3 plain lines", "tags": ["..."], "hashtags": ["#..."]
-A Short also takes "long_url" (the full video's link). Chapters come from the real voice timings.
+script.json needs:  "summary": hook, 2-3 short lines, "question": "...?", "tags": ["..."], "hashtags": ["#..."]
+A Short also takes "long_url". Chapters come from the real voice timings.
+Owner's rule (2026-12-12): reads like a person wrote it. No long source list, no voice or tool talk, high-search tags in
+both places. Photo credits stay on screen in the video (outro / corner label), which the CC licences need.
 """
-import json, math, sys
+import json, math, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+GENERIC = ["news", "today news", "us news", "today us news", "breaking news", "news live", "latest news", "news today",
+           "usa news", "world news", "breaking news today", "us news today", "politics news", "latest us news"]
+TRUMP = ["trump news today", "trump news", "trump"]          # only when the story really is about him
+SUBSCRIBE = ["Subscribe to HUGA News for the next update.", "Follow HUGA News, we post every day.",
+             "New here? Subscribe and stay ahead of the news."]
+
 s = json.loads(Path(sys.argv[1]).read_text(encoding="utf8"))
 sid = s["id"]
 for need in ("summary", "tags", "hashtags"):
@@ -15,37 +23,47 @@ for need in ("summary", "tags", "hashtags"):
         sys.exit(f'script.json needs "{need}"')
 if len(s["title"].split()) > 5:
     sys.exit(f'title is longer than 5 words: {s["title"]}')
-if not 3 <= len(s["hashtags"]) <= 5:
-    sys.exit("use 3-5 hashtags")
 short = s.get("layout") == "short" or bool(s.get("media_from"))
-media_id = s.get("media_from", sid)
-srcs = s.get("sources") or json.loads((ROOT / "content" / media_id / "script.json").read_text(encoding="utf8"))["sources"]
-out = [s["summary"].strip(), ""]
+base = json.loads((ROOT / "content" / s["media_from"] / "script.json").read_text(encoding="utf8")) if s.get("media_from") else s
+spoken = " ".join(b.get("text", "") for b in s["beats"]).lower()
+trump = spoken.count("trump") >= 2 or "trump" in s["title"].lower()
 
+out = [s["summary"].strip(), ""]
+if s.get("question"):
+    out += [s["question"].strip() + " Tell us in the comments 👇", ""]
 if short:
     if s.get("long_url"):
-        out += [f"Full story: {s['long_url']}", ""]
+        out += [f"Watch the full story: {s['long_url']}", ""]
 else:
     timings = json.loads((ROOT / "src" / "generated" / f"{sid}.json").read_text(encoding="utf8"))["beats"]
-    frame, chapters = 0, [(0, "The story in 30 seconds")]  # same clock as src/timeline.ts
+    frame, chapters = 0, [(0, "What happened")]  # same clock as src/timeline.ts
     for i, (b, t) in enumerate(zip(s["beats"], timings)):
-        name = b.get("chapter_title") or ((b.get("headline") or "") if b.get("scene") == "chapter" else "")
-        if name:
-            name = name.split(":", 1)[-1].strip()
-            chapters.append((frame // 30, name[0] + name[1:].lower()))
+        if b.get("scene") == "chapter":
+            name = b.get("headline", "").split(":", 1)[-1].strip()
+            chapters.append((frame // 30, name[:1] + name[1:].lower()))
         frame += (0 if i else 10) + math.ceil(t["duration"] * 30) + (2 if t.get("clip") else 12)
     out += [f"{sec // 60}:{sec % 60:02d} {name}" for sec, name in chapters] + [""]
+    names = list(dict.fromkeys(re.split(r",| via ", x["label"])[0].strip() for x in base["sources"]))[:2]
+    out += [f"Source: {', '.join(names)}", ""]
+out += [SUBSCRIBE[sum(map(ord, sid)) % len(SUBSCRIBE)], ""]
 
-out += ["Sources:"] + [f"{x['label']}: {x['url']}" for x in (srcs[:4] if short else srcs)] + [""]
-if not short:
-    man = json.loads((ROOT / "public" / media_id / "media" / "manifest.json").read_text(encoding="utf8"))
-    cred = sorted({f"{(m.get('author') or 'Unknown')[:60].strip()} ({m.get('license')})" for m in man})
-    out += ["Photos and footage: " + "; ".join(cred) + ".", ""]
-out += ["Narration is an AI voice. Photos, footage and soundbites are real; file footage shows its date on screen.", ""]
-out += [" ".join(s["hashtags"])]
+# Hashtags: the story first (YouTube shows the first three above the title), then the big search words. Under 12 in all:
+# YouTube treats long tag lists in a description as spam.
+hashes = s["hashtags"][:5] + (["#TrumpNews"] if trump else []) + ["#News", "#BreakingNews", "#USNews", "#TodayNews", "#NewsLive"]
+hashes = [h for h in hashes if h.lower() != "#shorts"]
+out += [" ".join({h.lower(): h for h in reversed(hashes)}[k] for k in dict.fromkeys(h.lower() for h in hashes))]
 text = "\n".join(out)
-if len(text) > 4900:
-    sys.exit(f"description is {len(text)} characters; YouTube allows 5000")
+
+# Video tags: YouTube allows 500 characters, and counts two extra for a tag with a space plus one comma each.
+tags, used = [], 0
+lead = GENERIC[:6] + (TRUMP if trump else [])
+for t in [*s["tags"][:5], *lead, *s["tags"][5:], *GENERIC[6:]]:
+    t = re.sub(r'[",<>]', "", t).strip().lower()
+    cost = len(t) + (2 if " " in t else 0) + 1
+    if t and t != "shorts" and t not in tags and used + cost <= 490:
+        tags.append(t)
+        used += cost
 (ROOT / "out" / f"{sid}-description.txt").write_text(text, encoding="utf8")
-(ROOT / "out" / f"{sid}-tags.txt").write_text(",".join(s["tags"]), encoding="utf8")
+(ROOT / "out" / f"{sid}-tags.txt").write_text(",".join(tags), encoding="utf8")
 print(text)
+print(f"[{len(tags)} tags, {used} characters]", ", ".join(tags))

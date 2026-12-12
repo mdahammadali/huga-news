@@ -73,6 +73,10 @@ for n, s in (("long", L), ("short", S)):
         bad.append(f"{n}: comp must be letters only")
     if not 3 <= len(s["hashtags"]) <= 5:
         bad.append(f"{n}: 3-5 hashtags")
+    if not str(s.get("question", "")).strip().endswith("?"):
+        bad.append(f"{n}: \"question\" is missing (one question for the comments, ends with ?)")
+    if re.search(r"\b(AI voice|text.to.speech|TTS|delve|in this video|stay tuned|here is what)\b|\u2014", s["summary"], re.I):
+        bad.append(f"{n}: summary sounds like a machine: no 'in this video' / 'here is what', no long dashes, no voice or tool talk")
     for i, b in enumerate(s["beats"]):
         at = f"{n} beat {i} ({b.get('scene')})"
         words = [norm(w) for w in b.get("text", "").split()]

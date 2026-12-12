@@ -28,7 +28,7 @@ Owner's standing order (2026-12-12): every hour, one long video and one Short on
 
 ## 4. The long video: `content/<id>/script.json`
 `<id>` = short-topic-words-mmm-yyyy (example `putin-truce-dec-2026`). Copy the structure of `content/putin-truce-dec-2026/script.json`: read it first. Use only scene types and props that you see there.
-Top-level keys: `id`, `comp` (letters only, unique, e.g. `PutinTruce`), `layout: "broadcast"`, `title` (**max 5 words**, starts with the words people search), `date`, `summary` (2-3 plain lines), `tags` (8-12), `hashtags` (3-5), `people`, `sources` (5+, `id`, `label`, `url`), `credits: []`, `media_sources`, `ticker`, `thumbnail`, `beats`.
+Top-level keys: `id`, `comp` (letters only, unique, e.g. `PutinTruce`), `layout: "broadcast"`, `title` (**max 5 words**, starts with the words people search), `date`, `summary` and `question` (see section 5b), `tags` (10-14), `hashtags` (3-5), `people`, `sources` (5+, `id`, `label`, `url`), `credits: []`, `media_sources`, `ticker`, `thumbnail`, `beats`.
 - 600-1100 narrated words in 22-36 beats (4-7 minutes). Go longer only if the facts fill it.
 - Beat 1: `footage`, the strongest real picture plus the hook. No greeting, no channel name. Then a quick "in this video" `list`, 3-5 `chapter`s, `next` (what to watch), one question for the comments, `outro`.
 - Sound like a person talking: short sentences, "you", contractions, a question now and then, a small open loop before each chapter. Numbers written as words in `text`, as digits on screen.
@@ -39,11 +39,17 @@ Top-level keys: `id`, `comp` (letters only, unique, e.g. `PutinTruce`), `layout:
 - `thumbnail`: `{"style": "faces", "bg": "<key>", "left": "<face key>", "right": "<face key>", "lines": [...]}` with 2-4 big words (at most 16 letters in all, they sit on one line) that are **different from the title** and true. `bg` is a place or an event, never another face.
 
 ## 5. The Short: `content/<id-with-short>/script.json`
-Copy `content/putin-truce-short-dec-2026/script.json`. `id`, `comp` (unique, ends in `Short`), `media_from` = the long video's id, its own `title` (max 5 words), `summary` (1-2 lines), `tags`, `hashtags`, `beats`.
+Copy `content/putin-truce-short-dec-2026/script.json`. `id`, `comp` (unique, ends in `Short`), `media_from` = the long video's id, its own `title` (max 5 words), `summary` (1-2 lines), `question`, `tags`, `hashtags`, `beats`.
 - Its own writing, not the long script cut down: 110-140 words, 6-9 `footage` beats, 45-60 seconds.
 - First sentence: the single most surprising true fact, under 12 words. Last beat: a question.
 - People and real clips carry the Short: at least half of the beats start on a video clip, and at most 2 beats show a building. Use `alt` cues so the picture changes every 3-4 seconds.
 - `hook` = 1-3 words on the red chip. Only media keys from the long story.
+
+## 5b. The description (public: it must sound like a person)
+- `summary`: 2-3 short lines (the Short: 1-2). Line 1 is the hook with the words people search, the way you would tell a friend: the surprising fact first. Contractions, plain words, no "in this video", no "here is what", no long dashes, no lists, nothing about sources, voice, AI or tools. Never promise what the video does not show.
+- `question`: one real question people will want to answer in the comments, ending with "?".
+- `tags`: what people type into YouTube search about this story, lowercase, biggest first: full names ("mark kelly"), name + event ("pete hegseth supreme court"), the event ("appeals court ruling"), the country or place. Only things that are in the story. The general ones (news, us news, today news, breaking news, news live, trump news today when it fits) are added by the script.
+- `hashtags`: 3-5 about the story.
 
 ## 6. Finish
 Re-read both files once against your sources. Then write `content/_next.json`: `{"long": "<id>", "short": "<short id>", "topic": "<one line>"}`. If no story passes all the rules, write `{"none": "<why>"}` instead. If the checker sends you a list of problems, fix exactly those.

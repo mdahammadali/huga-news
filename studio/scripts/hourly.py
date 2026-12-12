@@ -5,7 +5,7 @@
   review  Claude, one short read-only call: facts and faces             -> PASS or a problem list for OpenCode
   make    voice (paid only), stills, full renders, loudness, description
   look    Claude, one short read-only call on the finished frames
-  upload  npm run yt:put (unlisted), then covered-topics.md and a local commit
+  upload  npm run yt:put (public), then covered-topics.md and a local commit
 
 The stage is saved in _work/state.json, so a stopped run (Claude limit, no voice credit, sign-in expired) goes on
 from the same step at the next hour. Nothing is uploaded without both Claude checks.
@@ -24,6 +24,7 @@ OPENCODE = str(Path.home() / ".opencode" / "bin" / "opencode.exe")
 CLAUDE = shutil.which("claude") or str(Path.home() / ".local" / "bin" / "claude.exe")
 MODELS = ["opencode/deepseek-v4.1-flash-free", "opencode/big-pickle"]
 TRIES = 3
+PRIVACY = "public"   # fb, 2026-12-12: "Next video directly public"
 NPX = shutil.which("npx") or "npx"
 NPM = shutil.which("npm") or "npm"
 T0 = time.time()
@@ -246,7 +247,7 @@ def upload(st):
             (ROOT / "content" / i / "script.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf8")
         need(run([sys.executable, "scripts/describe.py", f"content/{i}/script.json"], 60, show=3)[0], "description")
         cmd = [NPM, "run", "-s", "yt:put", "--", "--channel", "huga", "--file", ROOT / "out" / f"{i}.mp4", "--title", re.sub(r'["%^&|<>]', "", s["title"]),
-               "--description-file", ROOT / "out" / f"{i}-description.txt", "--tags", re.sub(r'["%^&|<>]', "", ",".join(s["tags"])), "--privacy", "unlisted"]
+               "--description-file", ROOT / "out" / f"{i}-description.txt", "--tags", re.sub(r'["%^&|<>]', "", (ROOT / "out" / f"{i}-tags.txt").read_text(encoding="utf8")), "--privacy", PRIVACY]
         cmd += ["--short"] if kind == "short" else ["--thumb", ROOT / "out" / f"{i}-thumb.png"]
         code, out = run(cmd, 75 * 60, cwd=STUDIO)
         url = re.search(r"https://youtu\.be/[\w-]+", out)

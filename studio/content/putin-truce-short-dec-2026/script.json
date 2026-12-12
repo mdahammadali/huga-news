@@ -3,6 +3,24 @@
  "comp": "PutinTruceShort",
  "media_from": "putin-truce-dec-2026",
  "title": "Putin Agrees to Holiday Ceasefire",
+ "summary": "Six days without war. That's what Putin just agreed to, and one big date is missing.",
+ "tags": [
+  "putin ceasefire",
+  "ukraine ceasefire",
+  "trump putin",
+  "ukraine news",
+  "zelenskyy",
+  "breaking news",
+  "shorts"
+ ],
+ "hashtags": [
+  "#Putin",
+  "#Ukraine",
+  "#Trump",
+  "#Shorts"
+ ],
+ "long_url": "https://youtu.be/ZRz2yhK8Bbk",
+ "question": "Will Putin keep his word?",
  "beats": [
   {
    "scene": "footage",
@@ -127,22 +145,5 @@
     }
    ]
   }
- ],
- "summary": "Putin agreed to pause the war in Ukraine for six days. One important date is missing.",
- "tags": [
-  "putin ceasefire",
-  "ukraine ceasefire",
-  "trump putin",
-  "ukraine news",
-  "zelenskyy",
-  "breaking news",
-  "shorts"
- ],
- "hashtags": [
-  "#Putin",
-  "#Ukraine",
-  "#Trump",
-  "#Shorts"
- ],
- "long_url": "https://youtu.be/ZRz2yhK8Bbk"
+ ]
 }
