@@ -181,7 +181,13 @@ export const Footage: React.FC<{cues: MediaCue[]; media: Record<string, MediaIte
         const style: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.focus || '50% 20%', transform: `scale(${1.02 + Math.min(local, 300) * 0.00018})`};
         return (
           <Sequence key={i} from={starts[i]} layout="none">
-            {isVideo(m.file) ? <OffthreadVideo src={src} muted style={style} /> : <Img src={src} style={style} />}
+            {isVideo(m.file) ? <OffthreadVideo src={src} muted style={style} /> : (
+              // A photo is shown whole over its own blur: filling the screen cut portraits off at the mouth.
+              <>
+                <Img src={src} style={{...style, filter: 'blur(34px) brightness(.55)', transform: 'scale(1.15)'}} />
+                <Img src={src} style={{...style, objectFit: 'contain', objectPosition: '50% 50%'}} />
+              </>
+            )}
             <div style={{position: 'absolute', inset: 0, background: '#FFF', opacity: ease(local, 0, 5, i ? 0.5 : 0, 0)}} />
             <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 60%, rgba(0,0,0,.6) 100%)'}} />
             <div style={{position: 'absolute', right: 40, top: 54, background: 'rgba(0,0,0,.65)', color: C.white, fontFamily: F.body, fontWeight: 600, fontSize: 18, padding: '5px 10px'}}>Source: {[m.author, m.license].filter(Boolean).join(' · ')}</div>

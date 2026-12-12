@@ -36,7 +36,7 @@ Top-level keys: `id`, `comp` (letters only, unique, e.g. `PutinTruce`), `layout:
 - `cue` / `at` is one word that is really spoken in that beat's `text`, lowercase, the moment the thing should appear.
 - A quote on a `quote` card has at most 14 words, word for word (cut whole parts with "…", never reword).
 - Soundbites are optional: only from an official video page, with `phrase` = the exact words from an official transcript.
-- `thumbnail`: `{"style": "faces", "bg": "<key>", "left": "<face key>", "right": "<face key>", "lines": [...]}` with 2-4 big words (at most 16 letters in all, they sit on one line) that are **different from the title** and true. `bg` is a place or an event, never another face.
+- `thumbnail`: `{"style": "faces", "bg": "<key>", "left": "<face key>", "right": "<face key>", "lines": [...]}` with 2-4 big words (at most 16 letters in all, they sit on one line) that are **different from the title** and true. `left` and `right` are close portraits of ONE famous person each (head and shoulders), never a group photo. `bg` is a place or an event, never another face.
 
 ## 5. The Short: `content/<id-with-short>/script.json`
 Copy `content/putin-truce-short-dec-2026/script.json`. `id`, `comp` (unique, ends in `Short`), `media_from` = the long video's id, its own `title` (max 5 words), `summary` (1-2 lines), `question`, `tags`, `hashtags`, `beats`.

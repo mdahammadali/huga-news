@@ -248,7 +248,8 @@ def upload(st):
         need(run([sys.executable, "scripts/describe.py", f"content/{i}/script.json"], 60, show=3)[0], "description")
         cmd = [NPM, "run", "-s", "yt:put", "--", "--channel", "huga", "--file", ROOT / "out" / f"{i}.mp4", "--title", re.sub(r'["%^&|<>]', "", s["title"]),
                "--description-file", ROOT / "out" / f"{i}-description.txt", "--tags", re.sub(r'["%^&|<>]', "", (ROOT / "out" / f"{i}-tags.txt").read_text(encoding="utf8")), "--privacy", PRIVACY]
-        cmd += ["--short"] if kind == "short" else ["--thumb", ROOT / "out" / f"{i}-thumb.png"]
+        if kind == "long":     # YouTube knows a Short by its shape, so no #Shorts line is added
+            cmd += ["--thumb", ROOT / "out" / f"{i}-thumb.png"]
         code, out = run(cmd, 75 * 60, cwd=STUDIO)
         url = re.search(r"https://youtu\.be/[\w-]+", out)
         if url:                       # saved at once, so a later failure can never upload the same video twice
