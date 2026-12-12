@@ -1,0 +1,920 @@
+{
+ "id": "kelly-court-dec-2026",
+ "comp": "KellyCourt",
+ "layout": "broadcast",
+ "title": "Mark Kelly Wins in Court",
+ "date": "December 11, 2026",
+ "ticker": "APPEALS COURT: PENTAGON CANNOT PUNISH MARK KELLY OVER VIDEO  •  2-1 RULING AFFIRMS JUDGE'S FEBRUARY ORDER  •  HEGSETH: 'SEE YOU AT THE SUPREME COURT'  •  KELLY: 'THIS FIGHT ISN'T OVER'  •  COURT: MORE THAN 2 MILLION VETERANS AFFECTED  •  ",
+ "sources": [
+  {
+   "id": "pbs",
+   "label": "Associated Press via PBS NewsHour, Dec 11 2026",
+   "url": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders"
+  },
+  {
+   "id": "cbs",
+   "label": "CBS News, Dec 11 2026",
+   "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/"
+  },
+  {
+   "id": "nbc",
+   "label": "NBC News, Dec 11 2026",
+   "url": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075"
+  },
+  {
+   "id": "aj",
+   "label": "Al Jazeera, Dec 11 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly"
+  },
+  {
+   "id": "opinion",
+   "label": "U.S. Court of Appeals for the D.C. Circuit, opinion (PDF), Dec 11 2026",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.42904/gov.uscourts.cadc.42904.01208917209.0.pdf"
+  }
+ ],
+ "credits": [],
+ "media_sources": [
+  {
+   "key": "kelly_suit",
+   "commons_video": "File:Sen. Kelly Sues Secretary Hegseth.webm",
+   "title": "SEN. MARK KELLY · JAN 12, 2026"
+  },
+  {
+   "key": "kelly_hearing",
+   "commons_video": "File:Sen. Mark Kelly (D-AZ) Asks Navy Secretary Nominee Hung Cao About USS Abraham Lincoln Conditions.webm",
+   "title": "SEN. MARK KELLY · SENATE HEARING · NOV 17, 2026"
+  },
+  {
+   "key": "slotkin_msg",
+   "commons_video": "File:We want to speak directly to members of the Military and the Intelligence Community....webm",
+   "title": "SIX DEMOCRATS' VIDEO · NOV 18, 2025"
+  },
+  {
+   "key": "hegseth_pentagon",
+   "commons_video": "File:Secretary of War Pete Hegseth Speaks to Members of the Media During a Press Conference at the Pentagon, Nov. 10, 2026.webm",
+   "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026"
+  },
+  {
+   "key": "kelly_talk",
+   "from": "kelly_suit",
+   "start": 0,
+   "end": 12,
+   "title": "SEN. MARK KELLY · JAN 12, 2026"
+  },
+  {
+   "key": "kelly_talk2",
+   "from": "kelly_suit",
+   "start": 30,
+   "end": 52,
+   "title": "SEN. MARK KELLY · JAN 12, 2026"
+  },
+  {
+   "key": "kelly_q",
+   "from": "kelly_hearing",
+   "start": 0,
+   "end": 12,
+   "title": "SEN. MARK KELLY · HEARING · NOV 17, 2026"
+  },
+  {
+   "key": "kelly_q2",
+   "from": "kelly_hearing",
+   "start": 120,
+   "end": 140,
+   "crop": "iw*0.8:ih*0.8:iw*0.1:ih*0.05",
+   "title": "SEN. MARK KELLY · HEARING · NOV 17, 2026"
+  },
+  {
+   "key": "hegseth_brief",
+   "from": "hegseth_pentagon",
+   "start": 0,
+   "end": 15,
+   "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026"
+  },
+  {
+   "key": "hegseth_brief2",
+   "from": "hegseth_pentagon",
+   "start": 600,
+   "end": 618,
+   "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026"
+  },
+  {
+   "key": "slotkin_clip",
+   "from": "slotkin_msg",
+   "start": 0,
+   "end": 14,
+   "crop": "iw:ih*0.5625:0:ih*0.12",
+   "title": "SIX DEMOCRATS' VIDEO · NOV 18, 2025"
+  },
+  {
+   "key": "slotkin_clip2",
+   "from": "slotkin_msg",
+   "start": 60,
+   "end": 75,
+   "crop": "iw:ih*0.5625:0:ih*0.12",
+   "title": "SIX DEMOCRATS' VIDEO · NOV 18, 2025"
+  },
+  {
+   "key": "kelly_portrait",
+   "commons": "File:Mark Kelly Official Portrait 119th.jpg",
+   "title": "SEN. MARK KELLY · OFFICIAL PORTRAIT, DEC 17, 2025"
+  },
+  {
+   "key": "hegseth_portrait",
+   "commons": "File:29th United States Secretary of Defense Pete Hegseth Official Portrait 2025.jpg",
+   "title": "SEC. PETE HEGSETH · OFFICIAL PORTRAIT, 2025"
+  },
+  {
+   "key": "trump_portrait",
+   "commons": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "title": "PRESIDENT DONALD TRUMP · OFFICIAL PORTRAIT, 2025"
+  },
+  {
+   "key": "slotkin",
+   "commons": "File:Elissa Slotkin, official portrait, 116th Congress.jpg",
+   "title": "ELISSA SLOTKIN · 2019 PHOTO"
+  },
+  {
+   "key": "courthouse",
+   "commons": "File:E. Barrett Prettyman Federal Courthouse, DC.jpg",
+   "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON"
+  },
+  {
+   "key": "capitol",
+   "commons": "File:United States Capitol west front edit2.jpg",
+   "title": "U.S. CAPITOL · WASHINGTON"
+  },
+  {
+   "key": "scotus",
+   "commons": "File:Panorama of United States Supreme Court Building at Dusk.jpg",
+   "title": "U.S. SUPREME COURT · WASHINGTON"
+  },
+  {
+   "key": "pentagon",
+   "commons": "File:The Pentagon US Department of Defense building.jpg",
+   "title": "THE PENTAGON · FILE PHOTO"
+  }
+ ],
+ "thumbnail": {
+  "style": "faces",
+  "bg": "pentagon",
+  "left": "kelly_portrait",
+  "leftFocus": "50% 0%",
+  "right": "hegseth_portrait",
+  "lines": [
+   {
+    "text": "PENTAGON",
+    "color": "white",
+    "size": 210
+   },
+   {
+    "text": "BLOCKED",
+    "color": "gold",
+    "size": 210
+   }
+  ]
+ },
+ "summary": "A federal appeals court ruled 2-1 that the Pentagon cannot punish Sen. Mark Kelly for telling troops they can refuse illegal orders, upholding a judge's February order. Defense Secretary Pete Hegseth says he will appeal to the Supreme Court.\nHere is what the court decided, what it means for millions of military retirees, and what happens next.",
+ "tags": [
+  "mark kelly",
+  "pete hegseth",
+  "pentagon",
+  "first amendment",
+  "appeals court",
+  "d.c. circuit",
+  "military retirees",
+  "trump news",
+  "supreme court",
+  "breaking news",
+  "politics"
+ ],
+ "hashtags": [
+  "#MarkKelly",
+  "#Hegseth",
+  "#Pentagon",
+  "#FirstAmendment"
+ ],
+ "people": [
+  {
+   "name": "Mark Kelly",
+   "key": "kelly_talk"
+  },
+  {
+   "name": "Pete Hegseth",
+   "key": "hegseth_brief2"
+  },
+  {
+   "name": "Donald Trump",
+   "key": "trump_portrait"
+  },
+  {
+   "name": "Elissa Slotkin",
+   "key": "slotkin"
+  }
+ ],
+ "beats": [
+  {
+   "scene": "footage",
+   "source": "pbs",
+   "headline": "KELLY WINS: PENTAGON CANNOT PUNISH HIM",
+   "text": "Mark Kelly announced this lawsuit in January. On Friday, a federal appeals court in Washington said he was right. The Pentagon cannot punish him for a video. Hegseth says he will appeal to the Supreme Court.",
+   "props": {},
+   "media": [
+    {
+     "key": "kelly_talk",
+     "title": "SEN. MARK KELLY · JAN 12, 2026"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "federal"
+    },
+    {
+     "key": "hegseth_portrait",
+     "title": "SEC. PETE HEGSETH · 2025",
+     "cue": "pentagon"
+    }
+   ]
+  },
+  {
+   "scene": "list",
+   "source": null,
+   "headline": "WHAT HAPPENED, AND WHAT COMES NEXT",
+   "text": "Here is what this ruling really says. Why it started with six Democrats and one short video. How the Pentagon tried to punish a sitting senator. And what happens next.",
+   "props": {
+    "kicker": "IN THIS VIDEO",
+    "items": [
+     {
+      "text": "The video that started it",
+      "at": "video"
+     },
+     {
+      "text": "The Pentagon's punishment",
+      "at": "punish"
+     },
+     {
+      "text": "The ruling itself",
+      "at": "ruling"
+     },
+     {
+      "text": "What happens next",
+      "at": "next"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "ruling"
+    },
+    {
+     "key": "kelly_q",
+     "title": "SEN. KELLY · HEARING · NOV 17, 2026",
+     "cue": "senator"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 1: THE VIDEO",
+   "text": "Part one. The video.",
+   "props": {
+    "num": "1",
+    "title": "THE VIDEO"
+   },
+   "media": [
+    {
+     "key": "slotkin_clip",
+     "title": "SIX DEMOCRATS' VIDEO · NOV 18, 2025"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "SIX DEMOCRATS, ONE MESSAGE TO THE TROOPS",
+   "text": "November twenty twenty-five. Six Democratic lawmakers, all veterans or intelligence officers, post a short video aimed at people in uniform. Senator Elissa Slotkin is in it, and so is Kelly. It lands while the administration is building forces around Venezuela and striking suspected drug boats.",
+   "props": {},
+   "media": [
+    {
+     "key": "slotkin_clip2",
+     "title": "SIX DEMOCRATS' VIDEO · NOV 18, 2025"
+    },
+    {
+     "key": "slotkin",
+     "title": "ELISSA SLOTKIN · 2019 PHOTO",
+     "cue": "slotkin"
+    },
+    {
+     "key": "kelly_portrait",
+     "title": "SEN. MARK KELLY · 2025",
+     "cue": "kelly"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "aj",
+   "headline": "KELLY: 'YOU CAN REFUSE ILLEGAL ORDERS'",
+   "text": "Our laws are clear, you can refuse illegal orders. That's the line that stuck.",
+   "props": {
+    "kicker": "THE LINE AT THE CENTER OF THE CASE",
+    "quote": "Our laws are clear: You can refuse illegal orders.",
+    "speaker": "SEN. MARK KELLY",
+    "role": "In the November 2025 video",
+    "photo": "kelly_portrait"
+   },
+   "media": [
+    {
+     "key": "kelly_q",
+     "title": "SEN. KELLY · HEARING · NOV 17, 2026"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "cbs",
+   "headline": "TRUMP: 'PUNISHABLE BY DEATH!'",
+   "text": "The administration did not treat it as a civics lesson. President Donald Trump called the lawmakers' words seditious behavior, and said they were punishable by death.",
+   "props": {
+    "kicker": "THE PRESIDENT'S RESPONSE",
+    "quote": "SEDITIOUS BEHAVIOR, punishable by DEATH!",
+    "speaker": "DONALD TRUMP",
+    "role": "On social media · November 2025",
+    "photo": "trump_portrait"
+   },
+   "media": [
+    {
+     "key": "trump_portrait",
+     "title": "PRESIDENT DONALD TRUMP · 2025"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON",
+     "cue": "words"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 2: THE PUNISHMENT",
+   "text": "Part two. The punishment.",
+   "props": {
+    "num": "2",
+    "title": "THE PUNISHMENT"
+   },
+   "media": [
+    {
+     "key": "hegseth_brief2",
+     "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "HEGSETH CENSURED KELLY AND MOVED HIS RANK",
+   "text": "Defense Secretary Pete Hegseth answered with paperwork. A formal letter of censure. A review of Kelly's retired rank. And a warning that more speech could bring a court-martial.",
+   "props": {},
+   "media": [
+    {
+     "key": "hegseth_brief2",
+     "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026"
+    },
+    {
+     "key": "hegseth_portrait",
+     "title": "SEC. PETE HEGSETH · 2025",
+     "cue": "hegseth"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO",
+     "cue": "paperwork"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "WHAT THE PENTAGON PUT ON THE TABLE",
+   "text": "Here is what was on the table. A censure letter on his record. A lower retirement grade. And a smaller pension. Kelly is a retired Navy captain, a former astronaut, and the only one of the six who draws military retirement pay.",
+   "props": {
+    "kicker": "WHAT THE PENTAGON WANTED",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "CENSURE",
+      "text": "ON HIS RECORD",
+      "color": "red",
+      "at": "censure"
+     },
+     {
+      "label": "RETIRED GRADE",
+      "text": "DOWNGRADE",
+      "color": "navy",
+      "at": "grade"
+     },
+     {
+      "label": "RETIRED PAY",
+      "text": "CUT",
+      "color": "red",
+      "at": "pension"
+     }
+    ],
+    "stamp": {
+     "text": "NAVY CAPTAIN",
+     "at": "captain",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "kelly_portrait",
+     "title": "SEN. MARK KELLY · 2025"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO",
+     "cue": "navy"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "KELLY SUED. A JUDGE BLOCKED IT IN FEBRUARY",
+   "text": "So Kelly sued in January. In February, a federal judge blocked the punishment while the case moved forward, and wrote that the government had trampled on his free speech rights.",
+   "props": {},
+   "media": [
+    {
+     "key": "kelly_talk2",
+     "title": "SEN. MARK KELLY · JAN 12, 2026"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "february"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON",
+     "cue": "judge"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "TWO JUDGES FOR KELLY, ONE AGAINST",
+   "text": "On Friday, the appeals court agreed, two to one. Two judges appointed by Democratic presidents sided with Kelly. The third, appointed by a Republican, dissented.",
+   "props": {
+    "kicker": "THE VOTE",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "FOR KELLY",
+      "value": 2,
+      "color": "navy",
+      "at": "two"
+     },
+     {
+      "label": "DISSENT",
+      "value": 1,
+      "color": "red",
+      "at": "one"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON",
+     "cue": "appeals"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 3: THE RULING",
+   "text": "Part three. The ruling.",
+   "props": {
+    "num": "3",
+    "title": "THE RULING"
+   },
+   "media": [
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "cbs",
+   "headline": "COURT: 'LEGALLY AND FACTUALLY UNSUPPORTABLE'",
+   "text": "The majority did not nibble around the edges. The government's argument, the court wrote, was legally and factually unsupportable.",
+   "props": {
+    "kicker": "THE MAJORITY OPINION",
+    "quote": "The government's position is legally and factually unsupportable.",
+    "speaker": "D.C. CIRCUIT MAJORITY",
+    "role": "Opinion · Dec 11, 2026",
+    "photo": "courthouse"
+   },
+   "media": [
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON"
+    },
+    {
+     "key": "kelly_q",
+     "title": "SEN. KELLY · HEARING · NOV 17, 2026",
+     "cue": "court"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "nbc",
+   "headline": "THE COURT: KELLY HAD THE LAW RIGHT",
+   "text": "Here is the part that matters for veterans. The court said Kelly's words were an accurate statement of military policy and the law. He did not tell troops to break rules. He told them they can refuse unlawful orders.",
+   "props": {},
+   "media": [
+    {
+     "key": "kelly_q2",
+     "title": "SEN. KELLY · HEARING · NOV 17, 2026"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON",
+     "cue": "law"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO",
+     "cue": "orders"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "cbs",
+   "headline": "RETIREES MAY CRITICIZE MILITARY POLICY",
+   "text": "And the ruling went further than Kelly. A retiree in civilian life, the court said, may speak more freely than an officer on active duty. The court also said his right to speak does not depend on his Senate seat.",
+   "props": {
+    "kicker": "FOR EVERY RETIREE",
+    "quote": "A retiree … is entitled to comment more freely on matters of public concern.",
+    "speaker": "D.C. CIRCUIT MAJORITY",
+    "role": "Opinion · Dec 11, 2026",
+    "photo": "kelly_portrait"
+   },
+   "media": [
+    {
+     "key": "kelly_portrait",
+     "title": "SEN. MARK KELLY · 2025"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "seat"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "nbc",
+   "headline": "TWO MILLION VETERANS IN THE SAME BOAT",
+   "text": "That is a lot of people. The dissenting judge wrote that Kelly, and presumably the more than two million inactive duty service members who can be called back to active service at any time, are exempt from that power.",
+   "props": {
+    "kicker": "WHO THIS COVERS",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "SERVICE MEMBERS IN INACTIVE DUTY",
+      "value": 2,
+      "suffix": "M+",
+      "color": "red",
+      "at": "million"
+     }
+    ],
+    "stamp": {
+     "text": "CAN BE RECALLED",
+     "at": "called",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "kelly_q2",
+     "title": "SEN. KELLY · HEARING · NOV 17, 2026"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO",
+     "cue": "duty"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 4: THE OTHER SIDE",
+   "text": "Part four. The other side.",
+   "props": {
+    "num": "4",
+    "title": "THE OTHER SIDE"
+   },
+   "media": [
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT · WASHINGTON"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "nbc",
+   "headline": "THE DISSENT: THIS IS ABOUT POWER",
+   "text": "One judge disagreed, and her argument deserves a hearing. She wrote that this case is about power, not rights, and that the Constitution lets the political branches punish officers who counsel disobedience. She said the majority was disregarding the text and history of the Constitution.",
+   "props": {
+    "kicker": "THE DISSENT",
+    "quote": "…the Constitution empowers the political branches to punish officers and enlisted men.",
+    "speaker": "THE DISSENT",
+    "role": "Dissenting opinion · Dec 11, 2026",
+    "photo": "pentagon"
+   },
+   "media": [
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "majority"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "nbc",
+   "headline": "HEGSETH: 'SEE YOU AT THE SUPREME COURT'",
+   "text": "The Pentagon is not finished. Defense Secretary Pete Hegseth posted that of course the department will appeal, and signed off with a promise: see you at the Supreme Court.",
+   "props": {},
+   "media": [
+    {
+     "key": "hegseth_portrait",
+     "title": "SEC. PETE HEGSETH · 2025",
+     "cue": "hegseth"
+    },
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT · WASHINGTON",
+     "cue": "supreme"
+    },
+    {
+     "key": "hegseth_brief2",
+     "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026",
+     "cue": "appeal"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "cbs",
+   "headline": "KELLY: 'THIS FIGHT ISN'T OVER'",
+   "text": "Kelly called the ruling a victory for the Constitution and for the First Amendment rights of millions of retired service members. And he made clear he expects another round.",
+   "props": {
+    "kicker": "KELLY RESPONDS",
+    "quote": "Punishing retired servicemembers for saying things the Secretary of Defense doesn't like is wrong.",
+    "speaker": "SEN. MARK KELLY",
+    "role": "Statement · Dec 11, 2026",
+    "photo": "kelly_portrait"
+   },
+   "media": [
+    {
+     "key": "kelly_talk",
+     "title": "SEN. MARK KELLY · JAN 12, 2026"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON",
+     "cue": "constitution"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 5: WHAT IT MEANS",
+   "text": "Part five. What it means.",
+   "props": {
+    "num": "5",
+    "title": "WHAT IT MEANS"
+   },
+   "media": [
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "PROSECUTORS COULD NOT INDICT HIM",
+   "text": "Remember how this started. Before the judge ruled in February, federal prosecutors in Washington tried to indict Kelly and the other five lawmakers. They failed to secure an indictment. The Pentagon had already started its own punishment.",
+   "props": {},
+   "media": [
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "prosecutors"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO",
+     "cue": "punishment"
+    }
+   ]
+  },
+  {
+   "scene": "timeline",
+   "source": "cbs",
+   "headline": "FOUR DATES THAT TELL THE STORY",
+   "text": "Four dates tell the story. November twenty twenty-five, the video. January, the lawsuit. February, the judge's order. December eleventh, the appeals court.",
+   "props": {
+    "kicker": "THE CASE, IN FOUR DATES",
+    "events": [
+     {
+      "cue": "november",
+      "date": "NOV 2025",
+      "label": "The video goes online"
+     },
+     {
+      "cue": "january",
+      "date": "JAN 2026",
+      "label": "Kelly sues the Pentagon"
+     },
+     {
+      "cue": "february",
+      "date": "FEB 2026",
+      "label": "Judge blocks the punishment"
+     },
+     {
+      "cue": "eleventh",
+      "date": "DEC 11, 2026",
+      "label": "Appeals court affirms"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "kelly_talk2",
+     "title": "SEN. MARK KELLY · JAN 12, 2026"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE · WASHINGTON",
+     "cue": "eleventh"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL · WASHINGTON",
+     "cue": "video"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "source": "nbc",
+   "headline": "WHAT HAPPENS NEXT",
+   "text": "So what happens now? The administration can ask the full D.C. Circuit to rehear the case, or go straight to the Supreme Court. Watch for a filing.",
+   "props": {
+    "kicker": "WHAT COMES NEXT",
+    "cards": [
+     {
+      "cue": "circuit",
+      "date": "NEXT",
+      "title": "Full court asked to rehear",
+      "sub": "Every active judge"
+     },
+     {
+      "cue": "supreme",
+      "date": "OR",
+      "title": "Appeal to the Supreme Court",
+      "sub": "Nine justices"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT · WASHINGTON"
+    },
+    {
+     "key": "hegseth_brief2",
+     "title": "PENTAGON PRESS CONFERENCE · NOV 10, 2026",
+     "cue": "filing"
+    }
+   ]
+  },
+  {
+   "scene": "checklist",
+   "source": "cbs",
+   "headline": "THE BOTTOM LINE",
+   "text": "So, the bottom line. A senator made a video. The Pentagon tried to demote him and cut his pension. A court said no. And the government is appealing.",
+   "props": {
+    "kicker": "THE BOTTOM LINE",
+    "title": "In 20 seconds",
+    "items": [
+     {
+      "cue": "video",
+      "text": "A senator made a video"
+     },
+     {
+      "cue": "demote",
+      "text": "The Pentagon moved to demote him"
+     },
+     {
+      "cue": "court",
+      "text": "A court said no"
+     },
+     {
+      "cue": "appealing",
+      "text": "The government is appealing"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "kelly_talk",
+     "title": "SEN. MARK KELLY · JAN 12, 2026"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE PHOTO",
+     "cue": "demote"
+    },
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT · WASHINGTON",
+     "cue": "appealing"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": null,
+   "headline": "WILL THE SUPREME COURT TAKE IT?",
+   "text": "Now you tell us. Should the Supreme Court take this case? Yes or no, in the comments.",
+   "props": {
+    "kicker": "YOUR TURN",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "SHOULD THE SUPREME COURT TAKE IT?",
+      "text": "YES / NO",
+      "color": "red",
+      "at": "supreme"
+     }
+    ],
+    "stamp": {
+     "text": "COMMENT BELOW",
+     "at": "comments",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT · WASHINGTON"
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, and we'll tell you what the Supreme Court does.",
+   "props": {}
+  }
+ ]
+}

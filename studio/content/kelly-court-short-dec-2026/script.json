@@ -1,0 +1,139 @@
+{
+ "id": "kelly-court-short-dec-2026",
+ "comp": "KellyCourtShort",
+ "media_from": "kelly-court-dec-2026",
+ "title": "Kelly Wins Against Pentagon",
+ "beats": [
+  {
+   "scene": "footage",
+   "hook": "COURT SAYS NO",
+   "text": "A court just blocked the Pentagon from demoting Mark Kelly. For a video.",
+   "media": [
+    {
+     "key": "kelly_talk",
+     "title": "SEN. KELLY · JAN 12, 2026",
+     "focus": "42% 30%"
+    },
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE",
+     "cue": "court"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "THE VIDEO",
+   "text": "In November 2025, he and five other Democrats told troops they can refuse illegal orders. Trump called it sedition, punishable by death.",
+   "media": [
+    {
+     "key": "slotkin_clip",
+     "title": "SIX DEMOCRATS' VIDEO · NOV 2025"
+    },
+    {
+     "key": "trump_portrait",
+     "title": "PRESIDENT TRUMP · 2025",
+     "cue": "trump",
+     "focus": "50% 0%"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "THE PUNISHMENT",
+   "text": "Hegseth censured him and moved to cut his rank and his pension.",
+   "media": [
+    {
+     "key": "hegseth_brief2",
+     "title": "PENTAGON · NOV 10, 2026",
+     "focus": "42% 30%"
+    },
+    {
+     "key": "pentagon",
+     "title": "THE PENTAGON · FILE",
+     "cue": "pension"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "2-1",
+   "text": "On Friday, two judges on the appeals court said the government's case was legally and factually unsupportable.",
+   "media": [
+    {
+     "key": "courthouse",
+     "title": "D.C. CIRCUIT COURTHOUSE"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "WHY IT MATTERS",
+   "text": "And it says retired service members can criticize military policy without losing their retirement pay. That covers millions of people.",
+   "media": [
+    {
+     "key": "kelly_q",
+     "title": "SEN. KELLY · NOV 17, 2026",
+     "focus": "50% 30%"
+    },
+    {
+     "key": "capitol",
+     "title": "U.S. CAPITOL",
+     "cue": "millions"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "HE APPEALS",
+   "text": "Hegseth says he will appeal. His message to Kelly: see you at the Supreme Court.",
+   "media": [
+    {
+     "key": "hegseth_portrait",
+     "title": "SEC. HEGSETH · 2025",
+     "focus": "50% 0%"
+    },
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT",
+     "cue": "supreme"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "YOUR TURN",
+   "text": "So, should the Supreme Court take this case? Tell me in the comments.",
+   "media": [
+    {
+     "key": "kelly_portrait",
+     "title": "SEN. KELLY · 2025",
+     "focus": "50% 0%"
+    },
+    {
+     "key": "scotus",
+     "title": "U.S. SUPREME COURT",
+     "cue": "comments"
+    }
+   ]
+  }
+ ],
+ "summary": "A federal appeals court says the Pentagon cannot demote Sen. Mark Kelly for a video telling troops to refuse illegal orders. Hegseth is appealing.",
+ "tags": [
+  "mark kelly",
+  "pete hegseth",
+  "pentagon",
+  "appeals court",
+  "first amendment",
+  "military retirees",
+  "breaking news",
+  "shorts"
+ ],
+ "hashtags": [
+  "#MarkKelly",
+  "#Hegseth",
+  "#Pentagon",
+  "#Shorts"
+ ],
+ "long_url": "https://youtu.be/Be3Pz3nNsZ4"
+}

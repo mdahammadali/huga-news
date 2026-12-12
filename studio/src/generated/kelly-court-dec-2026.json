@@ -1,0 +1,3582 @@
+{
+ "provider": "deepgram",
+ "beats": [
+  {
+   "audio": "kelly-court-dec-2026/beat_0.wav",
+   "duration": 13.16,
+   "words": [
+    {
+     "word": "Mark",
+     "start": 0.05,
+     "end": 0.335
+    },
+    {
+     "word": "Kelly",
+     "start": 0.335,
+     "end": 0.667
+    },
+    {
+     "word": "announced",
+     "start": 0.667,
+     "end": 1.19
+    },
+    {
+     "word": "this",
+     "start": 1.19,
+     "end": 1.474
+    },
+    {
+     "word": "lawsuit",
+     "start": 1.474,
+     "end": 1.902
+    },
+    {
+     "word": "in",
+     "start": 1.902,
+     "end": 2.092
+    },
+    {
+     "word": "January.",
+     "start": 2.092,
+     "end": 2.851
+    },
+    {
+     "word": "On",
+     "start": 2.851,
+     "end": 3.041
+    },
+    {
+     "word": "Friday,",
+     "start": 3.041,
+     "end": 3.754
+    },
+    {
+     "word": "a",
+     "start": 3.754,
+     "end": 3.896
+    },
+    {
+     "word": "federal",
+     "start": 3.896,
+     "end": 4.323
+    },
+    {
+     "word": "appeals",
+     "start": 4.323,
+     "end": 4.751
+    },
+    {
+     "word": "court",
+     "start": 4.751,
+     "end": 5.083
+    },
+    {
+     "word": "in",
+     "start": 5.083,
+     "end": 5.273
+    },
+    {
+     "word": "Washington",
+     "start": 5.273,
+     "end": 5.843
+    },
+    {
+     "word": "said",
+     "start": 5.843,
+     "end": 6.128
+    },
+    {
+     "word": "he",
+     "start": 6.128,
+     "end": 6.318
+    },
+    {
+     "word": "was",
+     "start": 6.318,
+     "end": 6.555
+    },
+    {
+     "word": "right.",
+     "start": 6.555,
+     "end": 7.22
+    },
+    {
+     "word": "The",
+     "start": 7.22,
+     "end": 7.457
+    },
+    {
+     "word": "Pentagon",
+     "start": 7.457,
+     "end": 7.932
+    },
+    {
+     "word": "cannot",
+     "start": 7.932,
+     "end": 8.312
+    },
+    {
+     "word": "punish",
+     "start": 8.312,
+     "end": 8.692
+    },
+    {
+     "word": "him",
+     "start": 8.692,
+     "end": 8.929
+    },
+    {
+     "word": "for",
+     "start": 8.929,
+     "end": 9.166
+    },
+    {
+     "word": "a",
+     "start": 9.166,
+     "end": 9.309
+    },
+    {
+     "word": "video.",
+     "start": 9.309,
+     "end": 9.974
+    },
+    {
+     "word": "Hegseth",
+     "start": 9.974,
+     "end": 10.401
+    },
+    {
+     "word": "says",
+     "start": 10.401,
+     "end": 10.686
+    },
+    {
+     "word": "he",
+     "start": 10.686,
+     "end": 10.876
+    },
+    {
+     "word": "will",
+     "start": 10.876,
+     "end": 11.161
+    },
+    {
+     "word": "appeal",
+     "start": 11.161,
+     "end": 11.541
+    },
+    {
+     "word": "to",
+     "start": 11.541,
+     "end": 11.731
+    },
+    {
+     "word": "the",
+     "start": 11.731,
+     "end": 11.968
+    },
+    {
+     "word": "Supreme",
+     "start": 11.968,
+     "end": 12.395
+    },
+    {
+     "word": "Court.",
+     "start": 12.395,
+     "end": 13.06
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_1.wav",
+   "duration": 9.72,
+   "words": [
+    {
+     "word": "Here",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "is",
+     "start": 0.48,
+     "end": 0.6
+    },
+    {
+     "word": "what",
+     "start": 0.6,
+     "end": 0.76
+    },
+    {
+     "word": "this",
+     "start": 0.76,
+     "end": 0.9
+    },
+    {
+     "word": "ruling",
+     "start": 0.9,
+     "end": 1.16
+    },
+    {
+     "word": "really",
+     "start": 1.16,
+     "end": 1.42
+    },
+    {
+     "word": "says.",
+     "start": 1.42,
+     "end": 1.8
+    },
+    {
+     "word": "Why",
+     "start": 2.6,
+     "end": 2.62
+    },
+    {
+     "word": "it",
+     "start": 2.62,
+     "end": 2.78
+    },
+    {
+     "word": "started",
+     "start": 2.78,
+     "end": 3.0
+    },
+    {
+     "word": "with",
+     "start": 3.0,
+     "end": 3.34
+    },
+    {
+     "word": "six",
+     "start": 3.34,
+     "end": 3.62
+    },
+    {
+     "word": "Democrats",
+     "start": 3.62,
+     "end": 4.1
+    },
+    {
+     "word": "and",
+     "start": 4.1,
+     "end": 4.48
+    },
+    {
+     "word": "one",
+     "start": 4.48,
+     "end": 4.66
+    },
+    {
+     "word": "short",
+     "start": 4.66,
+     "end": 4.9
+    },
+    {
+     "word": "video.",
+     "start": 4.9,
+     "end": 5.2
+    },
+    {
+     "word": "How",
+     "start": 5.9,
+     "end": 5.92
+    },
+    {
+     "word": "the",
+     "start": 5.92,
+     "end": 6.02
+    },
+    {
+     "word": "Pentagon",
+     "start": 6.02,
+     "end": 6.26
+    },
+    {
+     "word": "tried",
+     "start": 6.26,
+     "end": 6.62
+    },
+    {
+     "word": "to",
+     "start": 6.62,
+     "end": 6.8
+    },
+    {
+     "word": "punish",
+     "start": 6.8,
+     "end": 6.98
+    },
+    {
+     "word": "a",
+     "start": 6.98,
+     "end": 7.18
+    },
+    {
+     "word": "sitting",
+     "start": 7.18,
+     "end": 7.36
+    },
+    {
+     "word": "senator.",
+     "start": 7.36,
+     "end": 7.8
+    },
+    {
+     "word": "And",
+     "start": 8.56,
+     "end": 8.58
+    },
+    {
+     "word": "what",
+     "start": 8.58,
+     "end": 8.7
+    },
+    {
+     "word": "happens",
+     "start": 8.7,
+     "end": 8.94
+    },
+    {
+     "word": "next.",
+     "start": 8.94,
+     "end": 9.24
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_2.wav",
+   "duration": 1.84,
+   "words": [
+    {
+     "word": "Part",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "word": "one.",
+     "start": 0.46,
+     "end": 0.66
+    },
+    {
+     "word": "The",
+     "start": 1.06,
+     "end": 1.24
+    },
+    {
+     "word": "video.",
+     "start": 1.24,
+     "end": 1.44
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_3.wav",
+   "duration": 17.04,
+   "words": [
+    {
+     "word": "November",
+     "start": 0.0,
+     "end": 0.6
+    },
+    {
+     "word": "twenty",
+     "start": 0.6,
+     "end": 0.92
+    },
+    {
+     "word": "twenty-five.",
+     "start": 0.92,
+     "end": 2.02
+    },
+    {
+     "word": "Six",
+     "start": 2.02,
+     "end": 2.22
+    },
+    {
+     "word": "Democratic",
+     "start": 2.22,
+     "end": 2.56
+    },
+    {
+     "word": "lawmakers,",
+     "start": 2.56,
+     "end": 3.06
+    },
+    {
+     "word": "all",
+     "start": 3.34,
+     "end": 3.54
+    },
+    {
+     "word": "veterans",
+     "start": 3.54,
+     "end": 3.76
+    },
+    {
+     "word": "or",
+     "start": 3.76,
+     "end": 4.1
+    },
+    {
+     "word": "intelligence",
+     "start": 4.1,
+     "end": 4.44
+    },
+    {
+     "word": "officers,",
+     "start": 4.44,
+     "end": 5.04
+    },
+    {
+     "word": "post",
+     "start": 5.04,
+     "end": 5.3
+    },
+    {
+     "word": "a",
+     "start": 5.3,
+     "end": 5.5
+    },
+    {
+     "word": "short",
+     "start": 5.5,
+     "end": 5.66
+    },
+    {
+     "word": "video",
+     "start": 5.66,
+     "end": 6.0
+    },
+    {
+     "word": "aimed",
+     "start": 6.0,
+     "end": 6.22
+    },
+    {
+     "word": "at",
+     "start": 6.22,
+     "end": 6.36
+    },
+    {
+     "word": "people",
+     "start": 6.36,
+     "end": 6.56
+    },
+    {
+     "word": "in",
+     "start": 6.56,
+     "end": 6.82
+    },
+    {
+     "word": "uniform.",
+     "start": 6.82,
+     "end": 7.08
+    },
+    {
+     "word": "Senator",
+     "start": 7.98,
+     "end": 8.42
+    },
+    {
+     "word": "Elissa",
+     "start": 8.42,
+     "end": 8.86
+    },
+    {
+     "word": "Slotkin",
+     "start": 8.86,
+     "end": 9.34
+    },
+    {
+     "word": "is",
+     "start": 9.34,
+     "end": 9.54
+    },
+    {
+     "word": "in",
+     "start": 9.54,
+     "end": 9.7
+    },
+    {
+     "word": "it,",
+     "start": 9.7,
+     "end": 9.82
+    },
+    {
+     "word": "and",
+     "start": 10.12,
+     "end": 10.3
+    },
+    {
+     "word": "so",
+     "start": 10.3,
+     "end": 10.44
+    },
+    {
+     "word": "is",
+     "start": 10.44,
+     "end": 10.58
+    },
+    {
+     "word": "Kelly.",
+     "start": 10.58,
+     "end": 10.74
+    },
+    {
+     "word": "It",
+     "start": 11.68,
+     "end": 11.7
+    },
+    {
+     "word": "lands",
+     "start": 11.7,
+     "end": 11.9
+    },
+    {
+     "word": "while",
+     "start": 11.9,
+     "end": 12.18
+    },
+    {
+     "word": "the",
+     "start": 12.18,
+     "end": 12.3
+    },
+    {
+     "word": "administration",
+     "start": 12.3,
+     "end": 12.7
+    },
+    {
+     "word": "is",
+     "start": 12.7,
+     "end": 13.1
+    },
+    {
+     "word": "building",
+     "start": 13.1,
+     "end": 13.38
+    },
+    {
+     "word": "forces",
+     "start": 13.38,
+     "end": 13.7
+    },
+    {
+     "word": "around",
+     "start": 13.7,
+     "end": 14.2
+    },
+    {
+     "word": "Venezuela",
+     "start": 14.2,
+     "end": 14.44
+    },
+    {
+     "word": "and",
+     "start": 14.44,
+     "end": 15.12
+    },
+    {
+     "word": "striking",
+     "start": 15.12,
+     "end": 15.4
+    },
+    {
+     "word": "suspected",
+     "start": 15.4,
+     "end": 15.94
+    },
+    {
+     "word": "drug",
+     "start": 15.94,
+     "end": 16.34
+    },
+    {
+     "word": "boats.",
+     "start": 16.34,
+     "end": 16.62
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_4.wav",
+   "duration": 5.04,
+   "words": [
+    {
+     "word": "Our",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "laws",
+     "start": 0.32,
+     "end": 0.54
+    },
+    {
+     "word": "are",
+     "start": 0.54,
+     "end": 0.76
+    },
+    {
+     "word": "clear,",
+     "start": 0.76,
+     "end": 1.04
+    },
+    {
+     "word": "you",
+     "start": 1.68,
+     "end": 1.8
+    },
+    {
+     "word": "can",
+     "start": 1.8,
+     "end": 1.92
+    },
+    {
+     "word": "refuse",
+     "start": 1.92,
+     "end": 2.22
+    },
+    {
+     "word": "illegal",
+     "start": 2.22,
+     "end": 2.84
+    },
+    {
+     "word": "orders.",
+     "start": 2.84,
+     "end": 3.46
+    },
+    {
+     "word": "That's",
+     "start": 3.78,
+     "end": 3.98
+    },
+    {
+     "word": "the",
+     "start": 3.98,
+     "end": 4.1
+    },
+    {
+     "word": "line",
+     "start": 4.1,
+     "end": 4.3
+    },
+    {
+     "word": "that",
+     "start": 4.3,
+     "end": 4.46
+    },
+    {
+     "word": "stuck.",
+     "start": 4.46,
+     "end": 4.7
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_5.wav",
+   "duration": 9.88,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "administration",
+     "start": 0.4,
+     "end": 0.8
+    },
+    {
+     "word": "did",
+     "start": 0.8,
+     "end": 1.3
+    },
+    {
+     "word": "not",
+     "start": 1.3,
+     "end": 1.58
+    },
+    {
+     "word": "treat",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "word": "it",
+     "start": 1.9,
+     "end": 2.08
+    },
+    {
+     "word": "as",
+     "start": 2.08,
+     "end": 2.28
+    },
+    {
+     "word": "a",
+     "start": 2.28,
+     "end": 2.38
+    },
+    {
+     "word": "civics",
+     "start": 2.38,
+     "end": 2.74
+    },
+    {
+     "word": "lesson.",
+     "start": 2.74,
+     "end": 3.14
+    },
+    {
+     "word": "President",
+     "start": 3.9,
+     "end": 4.24
+    },
+    {
+     "word": "Donald",
+     "start": 4.24,
+     "end": 4.56
+    },
+    {
+     "word": "Trump",
+     "start": 4.56,
+     "end": 4.96
+    },
+    {
+     "word": "called",
+     "start": 4.96,
+     "end": 5.3
+    },
+    {
+     "word": "the",
+     "start": 5.3,
+     "end": 5.56
+    },
+    {
+     "word": "lawmakers'",
+     "start": 5.56,
+     "end": 5.8
+    },
+    {
+     "word": "words",
+     "start": 6.22,
+     "end": 6.36
+    },
+    {
+     "word": "seditious",
+     "start": 6.36,
+     "end": 6.9
+    },
+    {
+     "word": "behavior,",
+     "start": 6.9,
+     "end": 7.32
+    },
+    {
+     "word": "and",
+     "start": 7.32,
+     "end": 8.14
+    },
+    {
+     "word": "said",
+     "start": 8.14,
+     "end": 8.34
+    },
+    {
+     "word": "they",
+     "start": 8.34,
+     "end": 8.48
+    },
+    {
+     "word": "were",
+     "start": 8.48,
+     "end": 8.6
+    },
+    {
+     "word": "punishable",
+     "start": 8.6,
+     "end": 8.9
+    },
+    {
+     "word": "by",
+     "start": 8.9,
+     "end": 9.3
+    },
+    {
+     "word": "death.",
+     "start": 9.3,
+     "end": 9.52
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_6.wav",
+   "duration": 2.12,
+   "words": [
+    {
+     "word": "Part",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "two.",
+     "start": 0.34,
+     "end": 0.64
+    },
+    {
+     "word": "The",
+     "start": 1.18,
+     "end": 1.32
+    },
+    {
+     "word": "punishment.",
+     "start": 1.32,
+     "end": 1.66
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_7.wav",
+   "duration": 10.8,
+   "words": [
+    {
+     "word": "Defense",
+     "start": 0.05,
+     "end": 0.482
+    },
+    {
+     "word": "Secretary",
+     "start": 0.482,
+     "end": 0.915
+    },
+    {
+     "word": "Pete",
+     "start": 0.915,
+     "end": 1.348
+    },
+    {
+     "word": "Hegseth",
+     "start": 1.348,
+     "end": 1.78
+    },
+    {
+     "word": "answered",
+     "start": 1.78,
+     "end": 2.212
+    },
+    {
+     "word": "with",
+     "start": 2.212,
+     "end": 2.645
+    },
+    {
+     "word": "paperwork.",
+     "start": 2.645,
+     "end": 3.077
+    },
+    {
+     "word": "A",
+     "start": 3.077,
+     "end": 3.51
+    },
+    {
+     "word": "formal",
+     "start": 3.51,
+     "end": 3.942
+    },
+    {
+     "word": "letter",
+     "start": 3.942,
+     "end": 4.375
+    },
+    {
+     "word": "of",
+     "start": 4.375,
+     "end": 4.807
+    },
+    {
+     "word": "censure.",
+     "start": 4.807,
+     "end": 5.24
+    },
+    {
+     "word": "A",
+     "start": 5.24,
+     "end": 5.72
+    },
+    {
+     "word": "review",
+     "start": 5.72,
+     "end": 6.2
+    },
+    {
+     "word": "of",
+     "start": 6.2,
+     "end": 6.4
+    },
+    {
+     "word": "Kelly's",
+     "start": 6.4,
+     "end": 6.84
+    },
+    {
+     "word": "retired",
+     "start": 6.84,
+     "end": 7.04
+    },
+    {
+     "word": "rank.",
+     "start": 7.04,
+     "end": 7.46
+    },
+    {
+     "word": "And",
+     "start": 8.16,
+     "end": 8.18
+    },
+    {
+     "word": "a",
+     "start": 8.18,
+     "end": 8.26
+    },
+    {
+     "word": "warning",
+     "start": 8.26,
+     "end": 8.5
+    },
+    {
+     "word": "that",
+     "start": 8.5,
+     "end": 8.78
+    },
+    {
+     "word": "more",
+     "start": 8.78,
+     "end": 8.94
+    },
+    {
+     "word": "speech",
+     "start": 8.94,
+     "end": 9.3
+    },
+    {
+     "word": "could",
+     "start": 9.3,
+     "end": 9.58
+    },
+    {
+     "word": "bring",
+     "start": 9.58,
+     "end": 9.78
+    },
+    {
+     "word": "a",
+     "start": 9.78,
+     "end": 9.9
+    },
+    {
+     "word": "court-martial.",
+     "start": 9.9,
+     "end": 10.75
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_8.wav",
+   "duration": 15.96,
+   "words": [
+    {
+     "word": "Here",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "word": "is",
+     "start": 0.52,
+     "end": 0.68
+    },
+    {
+     "word": "what",
+     "start": 0.68,
+     "end": 0.82
+    },
+    {
+     "word": "was",
+     "start": 0.82,
+     "end": 0.98
+    },
+    {
+     "word": "on",
+     "start": 0.98,
+     "end": 1.12
+    },
+    {
+     "word": "the",
+     "start": 1.12,
+     "end": 1.24
+    },
+    {
+     "word": "table.",
+     "start": 1.24,
+     "end": 1.52
+    },
+    {
+     "word": "A",
+     "start": 2.66,
+     "end": 2.68
+    },
+    {
+     "word": "censure",
+     "start": 2.68,
+     "end": 3.0
+    },
+    {
+     "word": "letter",
+     "start": 3.0,
+     "end": 3.18
+    },
+    {
+     "word": "on",
+     "start": 3.18,
+     "end": 3.42
+    },
+    {
+     "word": "his",
+     "start": 3.42,
+     "end": 3.56
+    },
+    {
+     "word": "record.",
+     "start": 3.56,
+     "end": 3.82
+    },
+    {
+     "word": "A",
+     "start": 4.7,
+     "end": 4.8
+    },
+    {
+     "word": "lower",
+     "start": 4.8,
+     "end": 4.98
+    },
+    {
+     "word": "retirement",
+     "start": 4.98,
+     "end": 5.4
+    },
+    {
+     "word": "grade.",
+     "start": 5.4,
+     "end": 5.92
+    },
+    {
+     "word": "And",
+     "start": 6.86,
+     "end": 6.88
+    },
+    {
+     "word": "a",
+     "start": 6.88,
+     "end": 6.98
+    },
+    {
+     "word": "smaller",
+     "start": 6.98,
+     "end": 7.26
+    },
+    {
+     "word": "pension.",
+     "start": 7.26,
+     "end": 7.6
+    },
+    {
+     "word": "Kelly",
+     "start": 8.62,
+     "end": 8.68
+    },
+    {
+     "word": "is",
+     "start": 8.68,
+     "end": 9.1
+    },
+    {
+     "word": "a",
+     "start": 9.1,
+     "end": 9.22
+    },
+    {
+     "word": "retired",
+     "start": 9.22,
+     "end": 9.48
+    },
+    {
+     "word": "Navy",
+     "start": 9.48,
+     "end": 9.82
+    },
+    {
+     "word": "captain,",
+     "start": 9.82,
+     "end": 10.3
+    },
+    {
+     "word": "a",
+     "start": 11.12,
+     "end": 11.16
+    },
+    {
+     "word": "former",
+     "start": 11.16,
+     "end": 11.4
+    },
+    {
+     "word": "astronaut,",
+     "start": 11.4,
+     "end": 11.84
+    },
+    {
+     "word": "and",
+     "start": 12.64,
+     "end": 12.66
+    },
+    {
+     "word": "the",
+     "start": 12.66,
+     "end": 12.78
+    },
+    {
+     "word": "only",
+     "start": 12.78,
+     "end": 13.04
+    },
+    {
+     "word": "one",
+     "start": 13.04,
+     "end": 13.32
+    },
+    {
+     "word": "of",
+     "start": 13.32,
+     "end": 13.42
+    },
+    {
+     "word": "the",
+     "start": 13.42,
+     "end": 13.52
+    },
+    {
+     "word": "six",
+     "start": 13.52,
+     "end": 13.72
+    },
+    {
+     "word": "who",
+     "start": 13.72,
+     "end": 13.98
+    },
+    {
+     "word": "draws",
+     "start": 13.98,
+     "end": 14.2
+    },
+    {
+     "word": "military",
+     "start": 14.2,
+     "end": 14.5
+    },
+    {
+     "word": "retirement",
+     "start": 14.5,
+     "end": 15.38
+    },
+    {
+     "word": "pay.",
+     "start": 15.38,
+     "end": 15.6
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_9.wav",
+   "duration": 11.24,
+   "words": [
+    {
+     "word": "So",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "Kelly",
+     "start": 0.4,
+     "end": 0.6
+    },
+    {
+     "word": "sued",
+     "start": 0.6,
+     "end": 1.02
+    },
+    {
+     "word": "in",
+     "start": 1.02,
+     "end": 1.3
+    },
+    {
+     "word": "January.",
+     "start": 1.3,
+     "end": 1.78
+    },
+    {
+     "word": "In",
+     "start": 2.52,
+     "end": 2.56
+    },
+    {
+     "word": "February,",
+     "start": 2.56,
+     "end": 2.94
+    },
+    {
+     "word": "a",
+     "start": 3.62,
+     "end": 3.72
+    },
+    {
+     "word": "federal",
+     "start": 3.72,
+     "end": 3.88
+    },
+    {
+     "word": "judge",
+     "start": 3.88,
+     "end": 4.26
+    },
+    {
+     "word": "blocked",
+     "start": 4.26,
+     "end": 4.68
+    },
+    {
+     "word": "the",
+     "start": 4.68,
+     "end": 5.0
+    },
+    {
+     "word": "punishment",
+     "start": 5.0,
+     "end": 5.36
+    },
+    {
+     "word": "while",
+     "start": 5.36,
+     "end": 5.7
+    },
+    {
+     "word": "the",
+     "start": 5.7,
+     "end": 5.82
+    },
+    {
+     "word": "case",
+     "start": 5.82,
+     "end": 6.0
+    },
+    {
+     "word": "moved",
+     "start": 6.0,
+     "end": 6.3
+    },
+    {
+     "word": "forward,",
+     "start": 6.3,
+     "end": 6.76
+    },
+    {
+     "word": "and",
+     "start": 7.58,
+     "end": 7.7
+    },
+    {
+     "word": "wrote",
+     "start": 7.7,
+     "end": 7.9
+    },
+    {
+     "word": "that",
+     "start": 7.9,
+     "end": 8.22
+    },
+    {
+     "word": "the",
+     "start": 8.22,
+     "end": 8.82
+    },
+    {
+     "word": "government",
+     "start": 8.82,
+     "end": 9.1
+    },
+    {
+     "word": "had",
+     "start": 9.1,
+     "end": 9.34
+    },
+    {
+     "word": "trampled",
+     "start": 9.34,
+     "end": 9.8
+    },
+    {
+     "word": "on",
+     "start": 9.8,
+     "end": 9.96
+    },
+    {
+     "word": "his",
+     "start": 9.96,
+     "end": 10.08
+    },
+    {
+     "word": "free",
+     "start": 10.08,
+     "end": 10.26
+    },
+    {
+     "word": "speech",
+     "start": 10.26,
+     "end": 10.6
+    },
+    {
+     "word": "rights.",
+     "start": 10.6,
+     "end": 10.82
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_10.wav",
+   "duration": 11.44,
+   "words": [
+    {
+     "word": "On",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "Friday,",
+     "start": 0.32,
+     "end": 0.72
+    },
+    {
+     "word": "the",
+     "start": 1.1,
+     "end": 1.22
+    },
+    {
+     "word": "appeals",
+     "start": 1.22,
+     "end": 1.5
+    },
+    {
+     "word": "court",
+     "start": 1.5,
+     "end": 1.9
+    },
+    {
+     "word": "agreed,",
+     "start": 1.9,
+     "end": 2.32
+    },
+    {
+     "word": "two",
+     "start": 3.08,
+     "end": 3.2
+    },
+    {
+     "word": "to",
+     "start": 3.2,
+     "end": 3.38
+    },
+    {
+     "word": "one.",
+     "start": 3.38,
+     "end": 3.62
+    },
+    {
+     "word": "Two",
+     "start": 4.34,
+     "end": 4.64
+    },
+    {
+     "word": "judges",
+     "start": 4.64,
+     "end": 4.98
+    },
+    {
+     "word": "appointed",
+     "start": 4.98,
+     "end": 5.36
+    },
+    {
+     "word": "by",
+     "start": 5.36,
+     "end": 5.78
+    },
+    {
+     "word": "Democratic",
+     "start": 5.78,
+     "end": 6.08
+    },
+    {
+     "word": "presidents",
+     "start": 6.08,
+     "end": 6.76
+    },
+    {
+     "word": "sided",
+     "start": 6.76,
+     "end": 7.22
+    },
+    {
+     "word": "with",
+     "start": 7.22,
+     "end": 7.48
+    },
+    {
+     "word": "Kelly.",
+     "start": 7.48,
+     "end": 7.68
+    },
+    {
+     "word": "The",
+     "start": 8.68,
+     "end": 8.7
+    },
+    {
+     "word": "third,",
+     "start": 8.7,
+     "end": 8.94
+    },
+    {
+     "word": "appointed",
+     "start": 9.24,
+     "end": 9.42
+    },
+    {
+     "word": "by",
+     "start": 9.42,
+     "end": 9.84
+    },
+    {
+     "word": "a",
+     "start": 9.84,
+     "end": 9.98
+    },
+    {
+     "word": "Republican,",
+     "start": 9.98,
+     "end": 10.44
+    },
+    {
+     "word": "dissented.",
+     "start": 10.72,
+     "end": 10.96
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_11.wav",
+   "duration": 2.4,
+   "words": [
+    {
+     "word": "Part",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "three.",
+     "start": 0.42,
+     "end": 0.94
+    },
+    {
+     "word": "The",
+     "start": 1.48,
+     "end": 1.72
+    },
+    {
+     "word": "ruling.",
+     "start": 1.72,
+     "end": 2.02
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_12.wav",
+   "duration": 7.36,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "word": "majority",
+     "start": 0.44,
+     "end": 0.66
+    },
+    {
+     "word": "did",
+     "start": 0.66,
+     "end": 0.96
+    },
+    {
+     "word": "not",
+     "start": 0.96,
+     "end": 1.14
+    },
+    {
+     "word": "nibble",
+     "start": 1.14,
+     "end": 1.46
+    },
+    {
+     "word": "around",
+     "start": 1.46,
+     "end": 1.74
+    },
+    {
+     "word": "the",
+     "start": 1.74,
+     "end": 1.88
+    },
+    {
+     "word": "edges.",
+     "start": 1.88,
+     "end": 2.12
+    },
+    {
+     "word": "The",
+     "start": 3.0,
+     "end": 3.16
+    },
+    {
+     "word": "government's",
+     "start": 3.16,
+     "end": 3.6
+    },
+    {
+     "word": "argument,",
+     "start": 3.6,
+     "end": 3.9
+    },
+    {
+     "word": "the",
+     "start": 4.42,
+     "end": 4.6
+    },
+    {
+     "word": "court",
+     "start": 4.6,
+     "end": 4.78
+    },
+    {
+     "word": "wrote,",
+     "start": 4.78,
+     "end": 5.04
+    },
+    {
+     "word": "was",
+     "start": 5.26,
+     "end": 5.34
+    },
+    {
+     "word": "legally",
+     "start": 5.34,
+     "end": 5.7
+    },
+    {
+     "word": "and",
+     "start": 5.7,
+     "end": 5.92
+    },
+    {
+     "word": "factually",
+     "start": 5.92,
+     "end": 6.34
+    },
+    {
+     "word": "unsupportable.",
+     "start": 6.34,
+     "end": 7.0
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_13.wav",
+   "duration": 12.76,
+   "words": [
+    {
+     "word": "Here",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "is",
+     "start": 0.48,
+     "end": 0.62
+    },
+    {
+     "word": "the",
+     "start": 0.62,
+     "end": 0.72
+    },
+    {
+     "word": "part",
+     "start": 0.72,
+     "end": 0.92
+    },
+    {
+     "word": "that",
+     "start": 0.92,
+     "end": 1.1
+    },
+    {
+     "word": "matters",
+     "start": 1.1,
+     "end": 1.4
+    },
+    {
+     "word": "for",
+     "start": 1.4,
+     "end": 1.64
+    },
+    {
+     "word": "veterans.",
+     "start": 1.64,
+     "end": 1.86
+    },
+    {
+     "word": "The",
+     "start": 2.82,
+     "end": 2.88
+    },
+    {
+     "word": "court",
+     "start": 2.88,
+     "end": 3.02
+    },
+    {
+     "word": "said",
+     "start": 3.02,
+     "end": 3.34
+    },
+    {
+     "word": "Kelly's",
+     "start": 3.34,
+     "end": 3.76
+    },
+    {
+     "word": "words",
+     "start": 3.76,
+     "end": 4.0
+    },
+    {
+     "word": "were",
+     "start": 4.0,
+     "end": 4.3
+    },
+    {
+     "word": "an",
+     "start": 4.3,
+     "end": 4.4
+    },
+    {
+     "word": "accurate",
+     "start": 4.4,
+     "end": 4.78
+    },
+    {
+     "word": "statement",
+     "start": 4.78,
+     "end": 5.18
+    },
+    {
+     "word": "of",
+     "start": 5.18,
+     "end": 5.46
+    },
+    {
+     "word": "military",
+     "start": 5.46,
+     "end": 5.66
+    },
+    {
+     "word": "policy",
+     "start": 5.66,
+     "end": 6.28
+    },
+    {
+     "word": "and",
+     "start": 6.28,
+     "end": 6.54
+    },
+    {
+     "word": "the",
+     "start": 6.54,
+     "end": 6.64
+    },
+    {
+     "word": "law.",
+     "start": 6.64,
+     "end": 6.88
+    },
+    {
+     "word": "He",
+     "start": 7.48,
+     "end": 7.82
+    },
+    {
+     "word": "did",
+     "start": 7.82,
+     "end": 7.92
+    },
+    {
+     "word": "not",
+     "start": 7.92,
+     "end": 8.12
+    },
+    {
+     "word": "tell",
+     "start": 8.12,
+     "end": 8.42
+    },
+    {
+     "word": "troops",
+     "start": 8.42,
+     "end": 8.66
+    },
+    {
+     "word": "to",
+     "start": 8.66,
+     "end": 8.9
+    },
+    {
+     "word": "break",
+     "start": 8.9,
+     "end": 9.08
+    },
+    {
+     "word": "rules.",
+     "start": 9.08,
+     "end": 9.38
+    },
+    {
+     "word": "He",
+     "start": 9.96,
+     "end": 10.08
+    },
+    {
+     "word": "told",
+     "start": 10.08,
+     "end": 10.28
+    },
+    {
+     "word": "them",
+     "start": 10.28,
+     "end": 10.5
+    },
+    {
+     "word": "they",
+     "start": 10.5,
+     "end": 10.68
+    },
+    {
+     "word": "can",
+     "start": 10.68,
+     "end": 10.82
+    },
+    {
+     "word": "refuse",
+     "start": 10.82,
+     "end": 11.18
+    },
+    {
+     "word": "unlawful",
+     "start": 11.18,
+     "end": 11.68
+    },
+    {
+     "word": "orders.",
+     "start": 11.68,
+     "end": 12.3
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_14.wav",
+   "duration": 11.24,
+   "words": [
+    {
+     "word": "And",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "word": "the",
+     "start": 0.44,
+     "end": 0.52
+    },
+    {
+     "word": "ruling",
+     "start": 0.52,
+     "end": 0.74
+    },
+    {
+     "word": "went",
+     "start": 0.74,
+     "end": 0.96
+    },
+    {
+     "word": "further",
+     "start": 0.96,
+     "end": 1.18
+    },
+    {
+     "word": "than",
+     "start": 1.18,
+     "end": 1.46
+    },
+    {
+     "word": "Kelly.",
+     "start": 1.46,
+     "end": 1.66
+    },
+    {
+     "word": "A",
+     "start": 1.66,
+     "end": 2.96
+    },
+    {
+     "word": "retiree",
+     "start": 2.96,
+     "end": 3.38
+    },
+    {
+     "word": "in",
+     "start": 3.38,
+     "end": 3.46
+    },
+    {
+     "word": "civilian",
+     "start": 3.46,
+     "end": 3.62
+    },
+    {
+     "word": "life,",
+     "start": 3.62,
+     "end": 4.16
+    },
+    {
+     "word": "the",
+     "start": 4.32,
+     "end": 4.36
+    },
+    {
+     "word": "court",
+     "start": 4.36,
+     "end": 4.5
+    },
+    {
+     "word": "said,",
+     "start": 4.5,
+     "end": 4.76
+    },
+    {
+     "word": "may",
+     "start": 4.88,
+     "end": 4.92
+    },
+    {
+     "word": "speak",
+     "start": 4.92,
+     "end": 5.2
+    },
+    {
+     "word": "more",
+     "start": 5.2,
+     "end": 5.46
+    },
+    {
+     "word": "freely",
+     "start": 5.46,
+     "end": 5.72
+    },
+    {
+     "word": "than",
+     "start": 5.72,
+     "end": 6.08
+    },
+    {
+     "word": "an",
+     "start": 6.08,
+     "end": 6.16
+    },
+    {
+     "word": "officer",
+     "start": 6.16,
+     "end": 6.44
+    },
+    {
+     "word": "on",
+     "start": 6.44,
+     "end": 6.72
+    },
+    {
+     "word": "active",
+     "start": 6.72,
+     "end": 6.92
+    },
+    {
+     "word": "duty.",
+     "start": 6.92,
+     "end": 7.24
+    },
+    {
+     "word": "The",
+     "start": 7.92,
+     "end": 8.02
+    },
+    {
+     "word": "court",
+     "start": 8.02,
+     "end": 8.16
+    },
+    {
+     "word": "also",
+     "start": 8.16,
+     "end": 8.42
+    },
+    {
+     "word": "said",
+     "start": 8.42,
+     "end": 8.78
+    },
+    {
+     "word": "his",
+     "start": 8.78,
+     "end": 8.88
+    },
+    {
+     "word": "right",
+     "start": 8.88,
+     "end": 9.08
+    },
+    {
+     "word": "to",
+     "start": 9.08,
+     "end": 9.24
+    },
+    {
+     "word": "speak",
+     "start": 9.24,
+     "end": 9.44
+    },
+    {
+     "word": "does",
+     "start": 9.44,
+     "end": 9.64
+    },
+    {
+     "word": "not",
+     "start": 9.64,
+     "end": 9.82
+    },
+    {
+     "word": "depend",
+     "start": 9.82,
+     "end": 10.0
+    },
+    {
+     "word": "on",
+     "start": 10.0,
+     "end": 10.28
+    },
+    {
+     "word": "his",
+     "start": 10.28,
+     "end": 10.4
+    },
+    {
+     "word": "Senate",
+     "start": 10.4,
+     "end": 10.58
+    },
+    {
+     "word": "seat.",
+     "start": 10.58,
+     "end": 10.86
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_15.wav",
+   "duration": 12.96,
+   "words": [
+    {
+     "word": "That",
+     "start": 0.0,
+     "end": 0.5
+    },
+    {
+     "word": "is",
+     "start": 0.5,
+     "end": 0.6
+    },
+    {
+     "word": "a",
+     "start": 0.6,
+     "end": 0.68
+    },
+    {
+     "word": "lot",
+     "start": 0.68,
+     "end": 0.84
+    },
+    {
+     "word": "of",
+     "start": 0.84,
+     "end": 0.9
+    },
+    {
+     "word": "people.",
+     "start": 0.9,
+     "end": 1.16
+    },
+    {
+     "word": "The",
+     "start": 2.02,
+     "end": 2.16
+    },
+    {
+     "word": "dissenting",
+     "start": 2.16,
+     "end": 2.36
+    },
+    {
+     "word": "judge",
+     "start": 2.36,
+     "end": 2.7
+    },
+    {
+     "word": "wrote",
+     "start": 2.7,
+     "end": 3.0
+    },
+    {
+     "word": "that",
+     "start": 3.0,
+     "end": 3.2
+    },
+    {
+     "word": "Kelly,",
+     "start": 3.2,
+     "end": 3.4
+    },
+    {
+     "word": "and",
+     "start": 4.24,
+     "end": 4.28
+    },
+    {
+     "word": "presumably",
+     "start": 4.28,
+     "end": 4.82
+    },
+    {
+     "word": "the",
+     "start": 4.82,
+     "end": 5.22
+    },
+    {
+     "word": "more",
+     "start": 5.22,
+     "end": 5.36
+    },
+    {
+     "word": "than",
+     "start": 5.36,
+     "end": 5.52
+    },
+    {
+     "word": "two",
+     "start": 5.52,
+     "end": 5.72
+    },
+    {
+     "word": "million",
+     "start": 5.72,
+     "end": 6.08
+    },
+    {
+     "word": "inactive",
+     "start": 6.08,
+     "end": 6.5
+    },
+    {
+     "word": "duty",
+     "start": 6.5,
+     "end": 6.86
+    },
+    {
+     "word": "service",
+     "start": 6.86,
+     "end": 7.16
+    },
+    {
+     "word": "members",
+     "start": 7.16,
+     "end": 7.64
+    },
+    {
+     "word": "who",
+     "start": 7.64,
+     "end": 8.54
+    },
+    {
+     "word": "can",
+     "start": 8.54,
+     "end": 8.68
+    },
+    {
+     "word": "be",
+     "start": 8.68,
+     "end": 8.78
+    },
+    {
+     "word": "called",
+     "start": 8.78,
+     "end": 8.98
+    },
+    {
+     "word": "back",
+     "start": 8.98,
+     "end": 9.28
+    },
+    {
+     "word": "to",
+     "start": 9.28,
+     "end": 9.42
+    },
+    {
+     "word": "active",
+     "start": 9.42,
+     "end": 9.58
+    },
+    {
+     "word": "service",
+     "start": 9.58,
+     "end": 9.96
+    },
+    {
+     "word": "at",
+     "start": 9.96,
+     "end": 10.26
+    },
+    {
+     "word": "any",
+     "start": 10.26,
+     "end": 10.36
+    },
+    {
+     "word": "time,",
+     "start": 10.36,
+     "end": 10.78
+    },
+    {
+     "word": "are",
+     "start": 11.42,
+     "end": 11.62
+    },
+    {
+     "word": "exempt",
+     "start": 11.62,
+     "end": 11.82
+    },
+    {
+     "word": "from",
+     "start": 11.82,
+     "end": 12.16
+    },
+    {
+     "word": "that",
+     "start": 12.16,
+     "end": 12.34
+    },
+    {
+     "word": "power.",
+     "start": 12.34,
+     "end": 12.6
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_16.wav",
+   "duration": 2.48,
+   "words": [
+    {
+     "word": "Part",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "four.",
+     "start": 0.4,
+     "end": 0.68
+    },
+    {
+     "word": "The",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "word": "other",
+     "start": 1.78,
+     "end": 1.88
+    },
+    {
+     "word": "side.",
+     "start": 1.88,
+     "end": 2.16
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_17.wav",
+   "duration": 16.76,
+   "words": [
+    {
+     "word": "One",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "judge",
+     "start": 0.34,
+     "end": 0.58
+    },
+    {
+     "word": "disagreed,",
+     "start": 0.58,
+     "end": 1.14
+    },
+    {
+     "word": "and",
+     "start": 1.3,
+     "end": 1.48
+    },
+    {
+     "word": "her",
+     "start": 1.48,
+     "end": 1.6
+    },
+    {
+     "word": "argument",
+     "start": 1.6,
+     "end": 1.94
+    },
+    {
+     "word": "deserves",
+     "start": 1.94,
+     "end": 2.38
+    },
+    {
+     "word": "a",
+     "start": 2.38,
+     "end": 2.62
+    },
+    {
+     "word": "hearing.",
+     "start": 2.62,
+     "end": 2.84
+    },
+    {
+     "word": "She",
+     "start": 3.66,
+     "end": 3.86
+    },
+    {
+     "word": "wrote",
+     "start": 3.86,
+     "end": 4.04
+    },
+    {
+     "word": "that",
+     "start": 4.04,
+     "end": 4.28
+    },
+    {
+     "word": "this",
+     "start": 4.28,
+     "end": 4.42
+    },
+    {
+     "word": "case",
+     "start": 4.42,
+     "end": 4.68
+    },
+    {
+     "word": "is",
+     "start": 4.68,
+     "end": 4.88
+    },
+    {
+     "word": "about",
+     "start": 4.88,
+     "end": 5.1
+    },
+    {
+     "word": "power,",
+     "start": 5.1,
+     "end": 5.54
+    },
+    {
+     "word": "not",
+     "start": 5.98,
+     "end": 6.14
+    },
+    {
+     "word": "rights,",
+     "start": 6.14,
+     "end": 6.46
+    },
+    {
+     "word": "and",
+     "start": 7.16,
+     "end": 7.34
+    },
+    {
+     "word": "that",
+     "start": 7.34,
+     "end": 7.46
+    },
+    {
+     "word": "the",
+     "start": 7.46,
+     "end": 7.56
+    },
+    {
+     "word": "Constitution",
+     "start": 7.56,
+     "end": 8.04
+    },
+    {
+     "word": "lets",
+     "start": 8.04,
+     "end": 8.46
+    },
+    {
+     "word": "the",
+     "start": 8.46,
+     "end": 8.7
+    },
+    {
+     "word": "political",
+     "start": 8.7,
+     "end": 8.94
+    },
+    {
+     "word": "branches",
+     "start": 8.94,
+     "end": 9.4
+    },
+    {
+     "word": "punish",
+     "start": 9.4,
+     "end": 9.82
+    },
+    {
+     "word": "officers",
+     "start": 9.82,
+     "end": 10.44
+    },
+    {
+     "word": "who",
+     "start": 10.44,
+     "end": 10.72
+    },
+    {
+     "word": "counsel",
+     "start": 10.72,
+     "end": 10.94
+    },
+    {
+     "word": "disobedience.",
+     "start": 10.94,
+     "end": 11.44
+    },
+    {
+     "word": "She",
+     "start": 12.36,
+     "end": 12.62
+    },
+    {
+     "word": "said",
+     "start": 12.62,
+     "end": 12.84
+    },
+    {
+     "word": "the",
+     "start": 12.84,
+     "end": 13.02
+    },
+    {
+     "word": "majority",
+     "start": 13.02,
+     "end": 13.32
+    },
+    {
+     "word": "was",
+     "start": 13.32,
+     "end": 13.82
+    },
+    {
+     "word": "disregarding",
+     "start": 13.82,
+     "end": 14.52
+    },
+    {
+     "word": "the",
+     "start": 14.52,
+     "end": 14.66
+    },
+    {
+     "word": "text",
+     "start": 14.66,
+     "end": 14.92
+    },
+    {
+     "word": "and",
+     "start": 14.92,
+     "end": 15.16
+    },
+    {
+     "word": "history",
+     "start": 15.16,
+     "end": 15.38
+    },
+    {
+     "word": "of",
+     "start": 15.38,
+     "end": 15.68
+    },
+    {
+     "word": "the",
+     "start": 15.68,
+     "end": 15.78
+    },
+    {
+     "word": "Constitution.",
+     "start": 15.78,
+     "end": 16.26
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_18.wav",
+   "duration": 9.68,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "word": "Pentagon",
+     "start": 0.46,
+     "end": 0.64
+    },
+    {
+     "word": "is",
+     "start": 0.64,
+     "end": 1.16
+    },
+    {
+     "word": "not",
+     "start": 1.16,
+     "end": 1.36
+    },
+    {
+     "word": "finished.",
+     "start": 1.36,
+     "end": 1.7
+    },
+    {
+     "word": "Defense",
+     "start": 2.56,
+     "end": 2.56
+    },
+    {
+     "word": "Secretary",
+     "start": 2.56,
+     "end": 2.94
+    },
+    {
+     "word": "Pete",
+     "start": 2.94,
+     "end": 3.4
+    },
+    {
+     "word": "Hegseth",
+     "start": 3.4,
+     "end": 3.96
+    },
+    {
+     "word": "posted",
+     "start": 3.96,
+     "end": 4.14
+    },
+    {
+     "word": "that",
+     "start": 4.14,
+     "end": 4.52
+    },
+    {
+     "word": "of",
+     "start": 4.52,
+     "end": 4.66
+    },
+    {
+     "word": "course",
+     "start": 4.66,
+     "end": 4.82
+    },
+    {
+     "word": "the",
+     "start": 4.82,
+     "end": 5.06
+    },
+    {
+     "word": "department",
+     "start": 5.06,
+     "end": 5.26
+    },
+    {
+     "word": "will",
+     "start": 5.26,
+     "end": 5.64
+    },
+    {
+     "word": "appeal,",
+     "start": 5.64,
+     "end": 5.94
+    },
+    {
+     "word": "and",
+     "start": 6.52,
+     "end": 6.54
+    },
+    {
+     "word": "signed",
+     "start": 6.54,
+     "end": 6.76
+    },
+    {
+     "word": "off",
+     "start": 6.76,
+     "end": 7.02
+    },
+    {
+     "word": "with",
+     "start": 7.02,
+     "end": 7.13
+    },
+    {
+     "word": "a",
+     "start": 7.13,
+     "end": 7.24
+    },
+    {
+     "word": "promise:",
+     "start": 7.24,
+     "end": 7.54
+    },
+    {
+     "word": "see",
+     "start": 8.34,
+     "end": 8.4
+    },
+    {
+     "word": "you",
+     "start": 8.4,
+     "end": 8.56
+    },
+    {
+     "word": "at",
+     "start": 8.56,
+     "end": 8.68
+    },
+    {
+     "word": "the",
+     "start": 8.68,
+     "end": 8.76
+    },
+    {
+     "word": "Supreme",
+     "start": 8.76,
+     "end": 8.94
+    },
+    {
+     "word": "Court.",
+     "start": 8.94,
+     "end": 9.36
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_19.wav",
+   "duration": 10.0,
+   "words": [
+    {
+     "word": "Kelly",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "called",
+     "start": 0.42,
+     "end": 0.74
+    },
+    {
+     "word": "the",
+     "start": 0.74,
+     "end": 0.94
+    },
+    {
+     "word": "ruling",
+     "start": 0.94,
+     "end": 1.12
+    },
+    {
+     "word": "a",
+     "start": 1.12,
+     "end": 1.38
+    },
+    {
+     "word": "victory",
+     "start": 1.38,
+     "end": 1.54
+    },
+    {
+     "word": "for",
+     "start": 1.54,
+     "end": 1.92
+    },
+    {
+     "word": "the",
+     "start": 1.92,
+     "end": 2.02
+    },
+    {
+     "word": "Constitution",
+     "start": 2.02,
+     "end": 2.58
+    },
+    {
+     "word": "and",
+     "start": 2.58,
+     "end": 3.08
+    },
+    {
+     "word": "for",
+     "start": 3.08,
+     "end": 3.36
+    },
+    {
+     "word": "the",
+     "start": 3.36,
+     "end": 3.44
+    },
+    {
+     "word": "First",
+     "start": 3.44,
+     "end": 3.68
+    },
+    {
+     "word": "Amendment",
+     "start": 3.68,
+     "end": 3.96
+    },
+    {
+     "word": "rights",
+     "start": 3.96,
+     "end": 4.4
+    },
+    {
+     "word": "of",
+     "start": 4.4,
+     "end": 4.68
+    },
+    {
+     "word": "millions",
+     "start": 4.68,
+     "end": 4.96
+    },
+    {
+     "word": "of",
+     "start": 4.96,
+     "end": 5.42
+    },
+    {
+     "word": "retired",
+     "start": 5.42,
+     "end": 5.54
+    },
+    {
+     "word": "service",
+     "start": 5.54,
+     "end": 6.1
+    },
+    {
+     "word": "members.",
+     "start": 6.1,
+     "end": 6.52
+    },
+    {
+     "word": "And",
+     "start": 7.32,
+     "end": 7.46
+    },
+    {
+     "word": "he",
+     "start": 7.46,
+     "end": 7.68
+    },
+    {
+     "word": "made",
+     "start": 7.68,
+     "end": 7.86
+    },
+    {
+     "word": "clear",
+     "start": 7.86,
+     "end": 8.24
+    },
+    {
+     "word": "he",
+     "start": 8.24,
+     "end": 8.6
+    },
+    {
+     "word": "expects",
+     "start": 8.6,
+     "end": 8.92
+    },
+    {
+     "word": "another",
+     "start": 8.92,
+     "end": 9.32
+    },
+    {
+     "word": "round.",
+     "start": 9.32,
+     "end": 9.62
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_20.wav",
+   "duration": 2.12,
+   "words": [
+    {
+     "word": "Part",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "word": "five.",
+     "start": 0.38,
+     "end": 0.76
+    },
+    {
+     "word": "What",
+     "start": 1.26,
+     "end": 1.44
+    },
+    {
+     "word": "it",
+     "start": 1.44,
+     "end": 1.54
+    },
+    {
+     "word": "means.",
+     "start": 1.54,
+     "end": 1.72
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_21.wav",
+   "duration": 12.88,
+   "words": [
+    {
+     "word": "Remember",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "how",
+     "start": 0.48,
+     "end": 0.86
+    },
+    {
+     "word": "this",
+     "start": 0.86,
+     "end": 0.98
+    },
+    {
+     "word": "started.",
+     "start": 0.98,
+     "end": 1.34
+    },
+    {
+     "word": "Before",
+     "start": 1.34,
+     "end": 1.66
+    },
+    {
+     "word": "the",
+     "start": 1.66,
+     "end": 1.9
+    },
+    {
+     "word": "judge",
+     "start": 1.9,
+     "end": 2.06
+    },
+    {
+     "word": "ruled",
+     "start": 2.06,
+     "end": 2.38
+    },
+    {
+     "word": "in",
+     "start": 2.38,
+     "end": 2.56
+    },
+    {
+     "word": "February,",
+     "start": 2.56,
+     "end": 3.02
+    },
+    {
+     "word": "federal",
+     "start": 3.04,
+     "end": 3.38
+    },
+    {
+     "word": "prosecutors",
+     "start": 3.38,
+     "end": 3.84
+    },
+    {
+     "word": "in",
+     "start": 3.84,
+     "end": 4.32
+    },
+    {
+     "word": "Washington",
+     "start": 4.32,
+     "end": 4.62
+    },
+    {
+     "word": "tried",
+     "start": 4.62,
+     "end": 5.14
+    },
+    {
+     "word": "to",
+     "start": 5.14,
+     "end": 5.34
+    },
+    {
+     "word": "indict",
+     "start": 5.34,
+     "end": 5.6
+    },
+    {
+     "word": "Kelly",
+     "start": 5.6,
+     "end": 5.86
+    },
+    {
+     "word": "and",
+     "start": 5.86,
+     "end": 6.14
+    },
+    {
+     "word": "the",
+     "start": 6.14,
+     "end": 6.24
+    },
+    {
+     "word": "other",
+     "start": 6.24,
+     "end": 6.38
+    },
+    {
+     "word": "five",
+     "start": 6.38,
+     "end": 6.68
+    },
+    {
+     "word": "lawmakers.",
+     "start": 6.68,
+     "end": 7.06
+    },
+    {
+     "word": "They",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "word": "failed",
+     "start": 8.16,
+     "end": 8.48
+    },
+    {
+     "word": "to",
+     "start": 8.48,
+     "end": 8.68
+    },
+    {
+     "word": "secure",
+     "start": 8.68,
+     "end": 9.0
+    },
+    {
+     "word": "an",
+     "start": 9.0,
+     "end": 9.16
+    },
+    {
+     "word": "indictment.",
+     "start": 9.16,
+     "end": 9.5
+    },
+    {
+     "word": "The",
+     "start": 10.34,
+     "end": 10.36
+    },
+    {
+     "word": "Pentagon",
+     "start": 10.36,
+     "end": 10.6
+    },
+    {
+     "word": "had",
+     "start": 10.6,
+     "end": 11.04
+    },
+    {
+     "word": "already",
+     "start": 11.04,
+     "end": 11.3
+    },
+    {
+     "word": "started",
+     "start": 11.3,
+     "end": 11.58
+    },
+    {
+     "word": "its",
+     "start": 11.58,
+     "end": 11.92
+    },
+    {
+     "word": "own",
+     "start": 11.92,
+     "end": 12.02
+    },
+    {
+     "word": "punishment.",
+     "start": 12.02,
+     "end": 12.36
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_22.wav",
+   "duration": 11.48,
+   "words": [
+    {
+     "word": "Four",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "dates",
+     "start": 0.4,
+     "end": 0.62
+    },
+    {
+     "word": "tell",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "word": "the",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "word": "story.",
+     "start": 1.06,
+     "end": 1.36
+    },
+    {
+     "word": "November",
+     "start": 2.24,
+     "end": 2.24
+    },
+    {
+     "word": "twenty",
+     "start": 2.24,
+     "end": 2.62
+    },
+    {
+     "word": "twenty-five,",
+     "start": 2.62,
+     "end": 3.36
+    },
+    {
+     "word": "the",
+     "start": 3.36,
+     "end": 3.7
+    },
+    {
+     "word": "video.",
+     "start": 3.7,
+     "end": 4.08
+    },
+    {
+     "word": "January,",
+     "start": 4.78,
+     "end": 4.86
+    },
+    {
+     "word": "the",
+     "start": 5.28,
+     "end": 5.46
+    },
+    {
+     "word": "lawsuit.",
+     "start": 5.46,
+     "end": 5.74
+    },
+    {
+     "word": "February,",
+     "start": 6.56,
+     "end": 6.6
+    },
+    {
+     "word": "the",
+     "start": 7.56,
+     "end": 7.64
+    },
+    {
+     "word": "judge's",
+     "start": 7.64,
+     "end": 8.0
+    },
+    {
+     "word": "order.",
+     "start": 8.0,
+     "end": 8.24
+    },
+    {
+     "word": "December",
+     "start": 9.32,
+     "end": 9.32
+    },
+    {
+     "word": "eleventh,",
+     "start": 9.32,
+     "end": 9.98
+    },
+    {
+     "word": "the",
+     "start": 10.46,
+     "end": 10.48
+    },
+    {
+     "word": "appeals",
+     "start": 10.48,
+     "end": 10.66
+    },
+    {
+     "word": "court.",
+     "start": 10.66,
+     "end": 11.2
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_23.wav",
+   "duration": 9.96,
+   "words": [
+    {
+     "word": "So",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "what",
+     "start": 0.42,
+     "end": 0.58
+    },
+    {
+     "word": "happens",
+     "start": 0.58,
+     "end": 0.88
+    },
+    {
+     "word": "now?",
+     "start": 0.88,
+     "end": 1.28
+    },
+    {
+     "word": "The",
+     "start": 2.04,
+     "end": 2.1
+    },
+    {
+     "word": "administration",
+     "start": 2.1,
+     "end": 2.44
+    },
+    {
+     "word": "can",
+     "start": 2.44,
+     "end": 2.92
+    },
+    {
+     "word": "ask",
+     "start": 2.92,
+     "end": 3.12
+    },
+    {
+     "word": "the",
+     "start": 3.12,
+     "end": 3.34
+    },
+    {
+     "word": "full",
+     "start": 3.34,
+     "end": 3.56
+    },
+    {
+     "word": "D.C.",
+     "start": 3.56,
+     "end": 4.34
+    },
+    {
+     "word": "Circuit",
+     "start": 4.34,
+     "end": 4.34
+    },
+    {
+     "word": "to",
+     "start": 4.34,
+     "end": 4.58
+    },
+    {
+     "word": "rehear",
+     "start": 4.58,
+     "end": 4.9
+    },
+    {
+     "word": "the",
+     "start": 4.9,
+     "end": 5.02
+    },
+    {
+     "word": "case,",
+     "start": 5.02,
+     "end": 5.26
+    },
+    {
+     "word": "or",
+     "start": 6.02,
+     "end": 6.18
+    },
+    {
+     "word": "go",
+     "start": 6.18,
+     "end": 6.34
+    },
+    {
+     "word": "straight",
+     "start": 6.34,
+     "end": 6.6
+    },
+    {
+     "word": "to",
+     "start": 6.6,
+     "end": 6.92
+    },
+    {
+     "word": "the",
+     "start": 6.92,
+     "end": 7.0
+    },
+    {
+     "word": "Supreme",
+     "start": 7.0,
+     "end": 7.2
+    },
+    {
+     "word": "Court.",
+     "start": 7.2,
+     "end": 7.66
+    },
+    {
+     "word": "Watch",
+     "start": 8.66,
+     "end": 8.86
+    },
+    {
+     "word": "for",
+     "start": 8.86,
+     "end": 9.14
+    },
+    {
+     "word": "a",
+     "start": 9.14,
+     "end": 9.22
+    },
+    {
+     "word": "filing.",
+     "start": 9.22,
+     "end": 9.5
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_24.wav",
+   "duration": 7.84,
+   "words": [
+    {
+     "word": "So,",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "the",
+     "start": 0.58,
+     "end": 0.6
+    },
+    {
+     "word": "bottom",
+     "start": 0.6,
+     "end": 0.76
+    },
+    {
+     "word": "line.",
+     "start": 0.76,
+     "end": 1.02
+    },
+    {
+     "word": "A",
+     "start": 1.14,
+     "end": 1.16
+    },
+    {
+     "word": "senator",
+     "start": 1.16,
+     "end": 1.38
+    },
+    {
+     "word": "made",
+     "start": 1.38,
+     "end": 1.68
+    },
+    {
+     "word": "a",
+     "start": 1.68,
+     "end": 1.8
+    },
+    {
+     "word": "video.",
+     "start": 1.8,
+     "end": 2.08
+    },
+    {
+     "word": "The",
+     "start": 2.2,
+     "end": 2.2
+    },
+    {
+     "word": "Pentagon",
+     "start": 2.2,
+     "end": 2.38
+    },
+    {
+     "word": "tried",
+     "start": 2.38,
+     "end": 2.72
+    },
+    {
+     "word": "to",
+     "start": 2.72,
+     "end": 2.72
+    },
+    {
+     "word": "demote",
+     "start": 2.72,
+     "end": 3.18
+    },
+    {
+     "word": "him",
+     "start": 3.18,
+     "end": 3.34
+    },
+    {
+     "word": "and",
+     "start": 3.34,
+     "end": 3.4
+    },
+    {
+     "word": "cut",
+     "start": 3.4,
+     "end": 3.58
+    },
+    {
+     "word": "his",
+     "start": 3.58,
+     "end": 3.7
+    },
+    {
+     "word": "pension.",
+     "start": 3.7,
+     "end": 4.02
+    },
+    {
+     "word": "A",
+     "start": 4.6,
+     "end": 4.6
+    },
+    {
+     "word": "court",
+     "start": 4.6,
+     "end": 4.86
+    },
+    {
+     "word": "said",
+     "start": 4.86,
+     "end": 5.1
+    },
+    {
+     "word": "no.",
+     "start": 5.1,
+     "end": 5.36
+    },
+    {
+     "word": "And",
+     "start": 6.5,
+     "end": 6.52
+    },
+    {
+     "word": "the",
+     "start": 6.52,
+     "end": 6.62
+    },
+    {
+     "word": "government",
+     "start": 6.62,
+     "end": 6.84
+    },
+    {
+     "word": "is",
+     "start": 6.84,
+     "end": 7.14
+    },
+    {
+     "word": "appealing.",
+     "start": 7.14,
+     "end": 7.42
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_25.wav",
+   "duration": 5.64,
+   "words": [
+    {
+     "word": "Now",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "you",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "word": "tell",
+     "start": 0.56,
+     "end": 0.76
+    },
+    {
+     "word": "us.",
+     "start": 0.76,
+     "end": 1.0
+    },
+    {
+     "word": "Should",
+     "start": 1.48,
+     "end": 1.6
+    },
+    {
+     "word": "the",
+     "start": 1.6,
+     "end": 1.74
+    },
+    {
+     "word": "Supreme",
+     "start": 1.74,
+     "end": 2.02
+    },
+    {
+     "word": "Court",
+     "start": 2.02,
+     "end": 2.36
+    },
+    {
+     "word": "take",
+     "start": 2.36,
+     "end": 2.66
+    },
+    {
+     "word": "this",
+     "start": 2.66,
+     "end": 2.9
+    },
+    {
+     "word": "case?",
+     "start": 2.9,
+     "end": 3.2
+    },
+    {
+     "word": "Yes",
+     "start": 4.02,
+     "end": 4.26
+    },
+    {
+     "word": "or",
+     "start": 4.26,
+     "end": 4.46
+    },
+    {
+     "word": "no,",
+     "start": 4.46,
+     "end": 4.64
+    },
+    {
+     "word": "in",
+     "start": 4.76,
+     "end": 4.82
+    },
+    {
+     "word": "the",
+     "start": 4.82,
+     "end": 4.9
+    },
+    {
+     "word": "comments.",
+     "start": 4.9,
+     "end": 5.16
+    }
+   ]
+  },
+  {
+   "audio": "kelly-court-dec-2026/beat_26.wav",
+   "duration": 4.88,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "word": "is",
+     "start": 0.44,
+     "end": 0.54
+    },
+    {
+     "word": "HUGA",
+     "start": 0.54,
+     "end": 0.88
+    },
+    {
+     "word": "News.",
+     "start": 0.88,
+     "end": 1.04
+    },
+    {
+     "word": "Subscribe,",
+     "start": 1.9,
+     "end": 1.9
+    },
+    {
+     "word": "and",
+     "start": 2.7,
+     "end": 2.82
+    },
+    {
+     "word": "we'll",
+     "start": 2.82,
+     "end": 3.0
+    },
+    {
+     "word": "tell",
+     "start": 3.0,
+     "end": 3.14
+    },
+    {
+     "word": "you",
+     "start": 3.14,
+     "end": 3.32
+    },
+    {
+     "word": "what",
+     "start": 3.32,
+     "end": 3.5
+    },
+    {
+     "word": "the",
+     "start": 3.5,
+     "end": 3.62
+    },
+    {
+     "word": "Supreme",
+     "start": 3.62,
+     "end": 3.78
+    },
+    {
+     "word": "Court",
+     "start": 3.78,
+     "end": 4.32
+    },
+    {
+     "word": "does.",
+     "start": 4.32,
+     "end": 4.6
+    }
+   ]
+  }
+ ]
+}
