@@ -1,0 +1,851 @@
+{
+ "id": "scotus-attorneys-dec-2026",
+ "comp": "ScotusAttorneys",
+ "layout": "broadcast",
+ "title": "Supreme Court to Rule on Trump Prosecutors the Senate Never Confirmed",
+ "date": "December 12, 2026",
+ "ticker": "SUPREME COURT TO HEAR ACTING U.S. ATTORNEY CASES  •  NEVADA AND UPSTATE NEW YORK  •  LOWER COURTS: APPOINTMENTS UNLAWFUL  •  93 U.S. ATTORNEYS  •  ARGUMENTS EXPECTED EARLY 2027  •  DECISION BY LATE JUNE  •  ",
+ "sources": [
+  {
+   "id": "cbs",
+   "label": "CBS News, Dec 11 2026",
+   "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
+  },
+  {
+   "id": "scotusblog",
+   "label": "SCOTUSblog, Dec 11 2026",
+   "url": "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/"
+  },
+  {
+   "id": "nbc",
+   "label": "NBC News, Dec 11 2026",
+   "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
+  },
+  {
+   "id": "cnbc",
+   "label": "CNBC, Dec 11 2026",
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+  },
+  {
+   "id": "hill",
+   "label": "The Hill via ABC27, Dec 11 2026",
+   "url": "https://abc27.com/hill-politics/supreme-court-agrees-to-review-legality-of-justice-departments-us-attorney-workaround/"
+  },
+  {
+   "id": "order",
+   "label": "Supreme Court order list, Dec 11 2026",
+   "url": "https://www.supremecourt.gov/orders/courtorders/121126zr_8758.pdf"
+  }
+ ],
+ "credits": [],
+ "media_sources": [
+  {
+   "key": "bondi_swear",
+   "commons_video": "File:Donald Trump Swears In Pam Bondi as the U.S. Attorney General.webm",
+   "title": "PAM BONDI SWORN IN · FEB 6, 2025"
+  },
+  {
+   "key": "swear_in",
+   "from": "bondi_swear",
+   "start": 300,
+   "end": 316,
+   "title": "PAM BONDI SWORN IN · FEB 6, 2025"
+  },
+  {
+   "key": "bondi_podium",
+   "commons_video": "File:Attorney General Bondi Announces $50M for arrest of Venezuelan President Nicolás Maduro.webm",
+   "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025"
+  },
+  {
+   "key": "bondi_talk",
+   "from": "bondi_podium",
+   "start": 8,
+   "end": 22,
+   "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025"
+  },
+  {
+   "key": "bondi_talk2",
+   "from": "bondi_podium",
+   "start": 40,
+   "end": 54,
+   "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025"
+  },
+  {
+   "key": "trump_video",
+   "video_page": "https://www.youtube.com/watch?v=nvp44nBUwAU",
+   "author": "The White House",
+   "license": "Public domain (U.S. Government work)",
+   "title": "PRESIDENT TRUMP · DEC 10"
+  },
+  {
+   "key": "trump_talk",
+   "from": "trump_video",
+   "start": 225,
+   "end": 250,
+   "title": "PRESIDENT TRUMP · DEC 10"
+  },
+  {
+   "key": "trump_press",
+   "from": "trump_video",
+   "start": 372,
+   "end": 400,
+   "title": "PRESIDENT TRUMP · DEC 10"
+  },
+  {
+   "key": "trump_portrait",
+   "commons": "File:Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "title": "PRESIDENT DONALD TRUMP"
+  },
+  {
+   "key": "bondi",
+   "commons": "File:Pam Bondi official portrait.jpg",
+   "title": "PAM BONDI · ATTORNEY GENERAL"
+  },
+  {
+   "key": "chattah",
+   "commons": "File:Troy Edgar and Sigal Chattah, July 2026.png",
+   "title": "SIGAL CHATTAH · JULY 2026"
+  },
+  {
+   "key": "sarcone",
+   "commons": "File:First Assistant United States Attorney for the Northern District of New York John Anthony Sarcone.png",
+   "title": "JOHN SARCONE · FILE 2025"
+  },
+  {
+   "key": "james",
+   "commons": "File:Letitia James 2013 (3x4 crop).jpg",
+   "title": "LETITIA JAMES · FILE 2013"
+  },
+  {
+   "key": "sauer",
+   "commons": "File:Dean John Sauer Official Portrait 2025.jpg",
+   "title": "D. JOHN SAUER · FILE 2025"
+  },
+  {
+   "key": "scotus",
+   "commons": "File:Panorama of United States Supreme Court Building at Dusk.jpg",
+   "title": "THE SUPREME COURT · FILE 2011"
+  },
+  {
+   "key": "doj_building",
+   "commons": "File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "title": "JUSTICE DEPARTMENT · FILE 2014"
+  },
+  {
+   "key": "ninth_court",
+   "commons": "File:James R. Browning Courthouse Courtroom.jpg",
+   "title": "9TH CIRCUIT COURTROOM · FILE 2011"
+  },
+  {
+   "key": "albany_court",
+   "commons": "File:James T. Foley United States Courthouse, Albany, New York.jpg",
+   "title": "FEDERAL COURTHOUSE, ALBANY · FILE 2019"
+  },
+  {
+   "key": "whitehouse",
+   "commons": "File:The White House North Portico in Washington, D.C.jpg",
+   "title": "THE WHITE HOUSE"
+  }
+ ],
+ "thumbnail": {
+  "style": "faces",
+  "bg": "scotus",
+  "left": "trump_portrait",
+  "leftFocus": "50% 0%",
+  "right": "chattah",
+  "lines": [
+   {
+    "text": "NO SENATE",
+    "color": "white",
+    "size": 210
+   },
+   {
+    "text": "VOTE",
+    "color": "gold",
+    "size": 210
+   }
+  ]
+ },
+ "summary": "The Supreme Court will decide whether two of Donald Trump's top federal prosecutors, Sigal Chattah in Nevada and John Sarcone in New York, were legally running their offices. The Senate never confirmed either of them, and lower courts have already ruled against both.",
+ "tags": [
+  "supreme court",
+  "acting u.s. attorney",
+  "sigal chattah",
+  "john sarcone",
+  "letitia james",
+  "trump justice department",
+  "federal vacancies reform act",
+  "us attorney appointments",
+  "pam bondi",
+  "nevada us attorney",
+  "new york attorney general",
+  "supreme court news"
+ ],
+ "hashtags": [
+  "#SupremeCourt",
+  "#Trump",
+  "#JusticeDepartment",
+  "#LetitiaJames"
+ ],
+ "people": [
+  {
+   "name": "Donald Trump",
+   "key": "trump_portrait"
+  },
+  {
+   "name": "Pam Bondi",
+   "key": "bondi"
+  },
+  {
+   "name": "Sigal Chattah",
+   "key": "chattah"
+  },
+  {
+   "name": "John Sarcone",
+   "key": "sarcone"
+  },
+  {
+   "name": "Letitia James",
+   "key": "james"
+  },
+  {
+   "name": "D. John Sauer",
+   "key": "sauer"
+  }
+ ],
+ "question": "Did the Justice Department find a loophole, or break the law?",
+ "points": [
+  "How the Justice Department kept them in charge past 120 days",
+  "Why lower courts ruled against both prosecutors",
+  "What the ruling could change for the next president"
+ ],
+ "beats": [
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "THE SENATE NEVER VOTED ON THEM",
+   "text": "February, twenty twenty-five. A new attorney general is sworn in. In March, she names two prosecutors to run federal offices in Las Vegas and upstate New York: Sigal Chattah and John Sarcone. The Senate never confirmed either of them. On Friday, the Supreme Court said it will decide whether that was legal.",
+   "props": {},
+   "media": [
+    {
+     "key": "swear_in",
+     "title": "PAM BONDI SWORN IN · FEB 6, 2025"
+    },
+    {
+     "key": "chattah",
+     "title": "SIGAL CHATTAH · JULY 2026",
+     "cue": "chattah"
+    },
+    {
+     "key": "sarcone",
+     "title": "JOHN SARCONE · FILE 2025",
+     "cue": "sarcone"
+    }
+   ]
+  },
+  {
+   "scene": "list",
+   "source": "scotusblog",
+   "headline": "WHAT WE KNOW SO FAR",
+   "text": "Here's what we're going to walk through. How the workaround works. What happened in Nevada. What happened in upstate New York. What each side told the justices. And what it could change for the next president.",
+   "props": {
+    "kicker": "IN THIS VIDEO",
+    "items": [
+     {
+      "text": "How the workaround works",
+      "at": "workaround"
+     },
+     {
+      "text": "What happened in Nevada",
+      "at": "nevada"
+     },
+     {
+      "text": "What happened in New York",
+      "at": "york"
+     },
+     {
+      "text": "What each side told the justices",
+      "at": "justices"
+     },
+     {
+      "text": "What changes for the next president",
+      "at": "president"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "scotus",
+     "title": "THE SUPREME COURT · FILE 2011"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 1: THE WORKAROUND",
+   "text": "Part one. The workaround.",
+   "props": {
+    "num": "1",
+    "title": "THE WORKAROUND"
+   },
+   "media": [
+    {
+     "key": "doj_building",
+     "title": "JUSTICE DEPARTMENT · FILE 2014"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "THE 120-DAY LIMIT",
+   "text": "So how does it work? A U.S. attorney is the top federal prosecutor in a district. The president nominates, the Senate confirms. If the office goes empty, the attorney general, at the time Pam Bondi, could name an interim prosecutor, but only for a hundred and twenty days.",
+   "props": {},
+   "media": [
+    {
+     "key": "bondi_talk",
+     "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025",
+     "cue": "bondi"
+    },
+    {
+     "key": "bondi",
+     "title": "PAM BONDI · ATTORNEY GENERAL",
+     "cue": "attorney"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "TWO JOBS, TWO CLOCKS",
+   "text": "Then, as those hundred and twenty days ran out, the Justice Department moved both prosecutors into a second job: first assistant. Under a nineteen ninety-eight law, the Federal Vacancies Reform Act, the first assistant steps up when the top job is empty. The department says that made them acting U.S. attorneys, good for up to two hundred and ten days.",
+   "props": {
+    "kicker": "THE TWO TIMERS",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "INTERIM APPOINTMENT",
+      "value": 120,
+      "suffix": " DAYS",
+      "color": "navy",
+      "at": "hundred"
+     },
+     {
+      "label": "ACTING, VIA THE VACANCIES LAW",
+      "value": 210,
+      "suffix": " DAYS",
+      "color": "red",
+      "at": "ten"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "bondi_talk2",
+     "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025",
+     "cue": "assistant"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "cnbc",
+   "headline": "COURT: YOU CAN'T DO IT THAT WAY",
+   "text": "Lower courts did not buy it. In August, a panel of the Ninth Circuit said the vacancies law doesn't work that way. Only a first assistant who already held the job when the office went empty can step up. The panel put it in one line.",
+   "props": {
+    "kicker": "THE NINTH CIRCUIT · AUG 17",
+    "quote": "Nor can the Attorney General create a de facto Acting U.S. Attorney…",
+    "speaker": "NINTH CIRCUIT PANEL",
+    "role": "Ruling in the Nevada case · Aug 17, 2026",
+    "photo": "ninth_court"
+   },
+   "media": [
+    {
+     "key": "ninth_court",
+     "title": "9TH CIRCUIT COURTROOM · FILE 2011",
+     "cue": "panel"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "14 DISTRICTS IN THE SHADOW",
+   "text": "This reaches further than two offices. There are ninety-three U.S. attorneys. The solicitor general says the rulings cast a pall over prosecutions in fourteen judicial districts, five of them in the Ninth Circuit. Fights over the same maneuver have also gone to court in Los Angeles, New Jersey and Virginia.",
+   "props": {
+    "kicker": "HOW FAR IT REACHES",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "JUDICIAL DISTRICTS AFFECTED",
+      "value": 14,
+      "color": "red",
+      "at": "fourteen"
+     },
+     {
+      "label": "OF THEM IN THE NINTH CIRCUIT",
+      "value": 5,
+      "color": "navy",
+      "at": "five"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "sauer",
+     "title": "D. JOHN SAUER · FILE 2025",
+     "cue": "solicitor"
+    },
+    {
+     "key": "doj_building",
+     "title": "JUSTICE DEPARTMENT · FILE 2014",
+     "cue": "districts"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 2: NEVADA",
+   "text": "Part two. Nevada.",
+   "props": {
+    "num": "2",
+    "title": "NEVADA"
+   },
+   "media": [
+    {
+     "key": "chattah",
+     "title": "SIGAL CHATTAH · JULY 2026"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "NEVADA: RESIGN, THEN COME BACK",
+   "text": "In Las Vegas, the U.S. attorney appointed by President Biden resigned before the inauguration. In March twenty twenty-five, Bondi named Chattah to run the office from April first. Days before her hundred and twenty days ran out, Chattah resigned, and Bondi named her first assistant.",
+   "props": {},
+   "media": [
+    {
+     "key": "chattah",
+     "title": "SIGAL CHATTAH · JULY 2026",
+     "cue": "chattah"
+    },
+    {
+     "key": "bondi",
+     "title": "PAM BONDI · ATTORNEY GENERAL",
+     "cue": "bondi"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "CHARGES STAND, PROSECUTOR BARRED",
+   "text": "Then three men she charged went to court. They argued her name on their indictments meant nothing, because she had no authority. A federal judge agreed she was not validly serving, and disqualified her from their cases. But the judge refused to dismiss the charges themselves.",
+   "props": {
+    "kicker": "THE NEVADA CASES",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "DEFENDANTS",
+      "value": 3,
+      "color": "navy",
+      "at": "three"
+     },
+     {
+      "label": "INDICTMENTS DISMISSED",
+      "text": "NONE",
+      "color": "red",
+      "at": "refused"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "doj_building",
+     "title": "JUSTICE DEPARTMENT · FILE 2014"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "scotusblog",
+   "headline": "DEFENDANTS: NOTHING MUCH CHANGED",
+   "text": "The defendants asked the justices to stay out. They said the Ninth Circuit's ruling leaves the executive branch with plenty of other ways to fill a vacancy, and that in their case, nothing much changed.",
+   "props": {
+    "kicker": "THE OTHER SIDE IN NEVADA",
+    "quote": "…leaves the Executive Branch with ample options for filling vacancies…",
+    "speaker": "DEFENSE BRIEF, NEVADA CASE",
+    "role": "Opposing Supreme Court review",
+    "photo": "scotus"
+   },
+   "media": [
+    {
+     "key": "scotus",
+     "title": "THE SUPREME COURT · FILE 2011",
+     "cue": "justices"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "nbc",
+   "headline": "STILL IN CHARGE, NO SENATE VOTE",
+   "text": "She is still in charge in Nevada. The president has named a replacement, but the Senate hasn't voted on it. That's part of the administration's argument: it says the Senate is too slow, and that home-state senators, by tradition, get a big say.",
+   "props": {},
+   "media": [
+    {
+     "key": "trump_talk",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "president"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 3: NEW YORK",
+   "text": "Part three. New York.",
+   "props": {
+    "num": "3",
+    "title": "NEW YORK"
+   },
+   "media": [
+    {
+     "key": "albany_court",
+     "title": "FEDERAL COURTHOUSE, ALBANY · FILE 2019"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "nbc",
+   "headline": "SARCONE WENT AFTER JAMES'S RECORDS",
+   "text": "In Albany, the story is about subpoenas. Sarcone, a former campaign lawyer for Trump, sent grand jury subpoenas to New York's attorney general, Letitia James. He wanted documents and testimony about her office's cases against Trump and the National Rifle Association.",
+   "props": {},
+   "media": [
+    {
+     "key": "sarcone",
+     "title": "JOHN SARCONE · FILE 2025",
+     "cue": "sarcone"
+    },
+    {
+     "key": "james",
+     "title": "LETITIA JAMES · FILE 2013",
+     "cue": "james"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "COURT CALLED IT 'VOID OR VOIDABLE'",
+   "text": "New York's attorney general went to court to block them. A federal judge said Sarcone wasn't lawfully serving, and that his past or future acts in that job were, quote, void or voidable. A divided Second Circuit agreed. He was named first assistant months after the office went empty.",
+   "props": {
+    "kicker": "NEW YORK · THE SECOND CIRCUIT",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "SECOND CIRCUIT VOTE",
+      "text": "2–1",
+      "color": "navy",
+      "at": "divided"
+     },
+     {
+      "label": "HIS AUTHORITY, SAID THE JUDGE",
+      "text": "NONE",
+      "color": "red",
+      "at": "void"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "albany_court",
+     "title": "FEDERAL COURTHOUSE, ALBANY · FILE 2019",
+     "cue": "court"
+    },
+    {
+     "key": "sarcone",
+     "title": "JOHN SARCONE · FILE 2025",
+     "cue": "sarcone"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "nbc",
+   "headline": "JAMES: AN EFFORT TO 'ABUSE' POWER",
+   "text": "James didn't stop at the subpoenas. In court papers, her office described what it saw behind them.",
+   "props": {
+    "kicker": "JAMES'S OFFICE",
+    "quote": "…to abuse the prosecutorial power of the United States.",
+    "speaker": "LETITIA JAMES",
+    "role": "New York attorney general · in court papers",
+    "photo": "james"
+   },
+   "media": [
+    {
+     "key": "james",
+     "title": "LETITIA JAMES · FILE 2013",
+     "cue": "james"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "scotusblog",
+   "headline": "N.Y.: 'AN UNFIT LOYALIST'",
+   "text": "New York's lawyers also told the justices the stakes were bigger than paperwork. In their brief, they said the government is defending a loyalist installed to retaliate against the president's perceived political enemy.",
+   "props": {
+    "kicker": "NEW YORK'S WARNING",
+    "quote": "DOJ seeks here to defend the installation of an unfit loyalist to retaliate…",
+    "speaker": "LAWYER FOR NEW YORK'S ATTORNEY GENERAL",
+    "role": "Brief opposing review",
+    "photo": "james"
+   },
+   "media": [
+    {
+     "key": "james",
+     "title": "LETITIA JAMES · FILE 2013"
+    },
+    {
+     "key": "trump_portrait",
+     "title": "PRESIDENT DONALD TRUMP",
+     "cue": "president"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 4: BOTH SIDES",
+   "text": "Part four. Both sides.",
+   "props": {
+    "num": "4",
+    "title": "BOTH SIDES"
+   },
+   "media": [
+    {
+     "key": "whitehouse",
+     "title": "THE WHITE HOUSE"
+    }
+   ]
+  },
+  {
+   "scene": "quote",
+   "source": "cbs",
+   "headline": "SAUER: A TOOL USED FOR 25 YEARS",
+   "text": "Now, the government's side. Solicitor General D. John Sauer says the lower courts got the law wrong, and that this tool has been used for twenty-five years.",
+   "props": {
+    "kicker": "THE GOVERNMENT'S CASE",
+    "quote": "…a critical tool that the Executive Branch has used…for 25 years.",
+    "speaker": "SOLICITOR GENERAL D. JOHN SAUER",
+    "role": "Petition to the Supreme Court",
+    "photo": "sauer"
+   },
+   "media": [
+    {
+     "key": "sauer",
+     "title": "D. JOHN SAUER · FILE 2025",
+     "cue": "sauer"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "cbs",
+   "headline": "THE GOVERNMENT WARNS OF 'CHAOS'",
+   "text": "Sauer also warned what happens if the rulings stand: that they upend a quarter century of practice, threaten chaos at the next presidential transition, and cast a pall over prosecutions in those fourteen districts.",
+   "props": {},
+   "media": [
+    {
+     "key": "sauer",
+     "title": "D. JOHN SAUER · FILE 2025",
+     "cue": "sauer"
+    },
+    {
+     "key": "trump_press",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "transition"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": "cbs",
+   "headline": "WHAT'S ACTUALLY AT STAKE",
+   "text": "Here is what the lower courts actually did. The Nevada charges were never dismissed, but Chattah was disqualified. The New York subpoenas were quashed. Those rulings are what the justices are now reviewing.",
+   "props": {
+    "kicker": "THE PRACTICAL EFFECT",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "NEVADA INDICTMENTS",
+      "text": "STANDING",
+      "color": "navy",
+      "at": "dismissed"
+     },
+     {
+      "label": "N.Y. SUBPOENAS",
+      "text": "QUASHED",
+      "color": "red",
+      "at": "quashed"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "whitehouse",
+     "title": "THE WHITE HOUSE"
+    },
+    {
+     "key": "ninth_court",
+     "title": "9TH CIRCUIT COURTROOM · FILE 2011"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "source": "nbc",
+   "headline": "THE SENATE, THE SENATORS, THE STANDOFF",
+   "text": "The administration also points at the Senate. It says replacements haven't been confirmed, and that Nevada and New York each have two Democratic senators who effectively blocked these picks. Trump has leaned on acting officials instead.",
+   "props": {},
+   "media": [
+    {
+     "key": "trump_portrait",
+     "title": "PRESIDENT DONALD TRUMP",
+     "cue": "trump"
+    },
+    {
+     "key": "bondi",
+     "title": "PAM BONDI · ATTORNEY GENERAL",
+     "cue": "administration"
+    }
+   ]
+  },
+  {
+   "scene": "chapter",
+   "source": null,
+   "headline": "PART 5: WHAT HAPPENS NEXT",
+   "text": "Part five. What happens next.",
+   "props": {
+    "num": "5",
+    "title": "WHAT HAPPENS NEXT"
+   },
+   "media": [
+    {
+     "key": "ninth_court",
+     "title": "9TH CIRCUIT COURTROOM · FILE 2011"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "source": "scotusblog",
+   "headline": "ARGUMENTS, THEN A JUNE RULING",
+   "text": "Argument is expected early next year. A decision should come by late June, at the end of the Court's term. Whatever the justices say will shape how the next president fills these jobs.",
+   "props": {
+    "kicker": "WHAT COMES NEXT",
+    "cards": [
+     {
+      "cue": "argument",
+      "date": "EARLY 2027",
+      "title": "Oral argument",
+      "sub": "Both cases, heard together"
+     },
+     {
+      "cue": "june",
+      "date": "LATE JUNE 2027",
+      "title": "Decision due",
+      "sub": "End of the term"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "trump_press",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "president"
+    }
+   ]
+  },
+  {
+   "scene": "checklist",
+   "source": null,
+   "headline": "THE BOTTOM LINE",
+   "text": "So where does that leave us? Two prosecutors the Senate never confirmed are still running federal offices. Lower courts say they shouldn't be. The Supreme Court will decide who's right, and its answer will outlast this president.",
+   "props": {
+    "kicker": "THE BOTTOM LINE",
+    "title": "In 20 seconds",
+    "items": [
+     {
+      "cue": "confirmed",
+      "text": "Two prosecutors, never confirmed"
+     },
+     {
+      "cue": "courts",
+      "text": "Three appeals courts said no"
+     },
+     {
+      "cue": "supreme",
+      "text": "The Supreme Court will decide"
+     },
+     {
+      "cue": "outlast",
+      "text": "The answer outlasts this president"
+     }
+    ]
+   },
+   "media": [
+    {
+     "key": "bondi_talk",
+     "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025",
+     "cue": "offices"
+    },
+    {
+     "key": "swear_in",
+     "title": "PAM BONDI SWORN IN · FEB 6, 2025",
+     "cue": "confirmed"
+    }
+   ]
+  },
+  {
+   "scene": "stat",
+   "source": null,
+   "headline": "LOOPHOLE OR BREAKING THE LAW?",
+   "text": "So: did the Justice Department find a loophole, or did it break the law? Tell me what you think in the comments.",
+   "props": {
+    "kicker": "YOUR TURN",
+    "tone": "paper",
+    "cards": [
+     {
+      "label": "WAS THIS LEGAL?",
+      "text": "YES / NO",
+      "color": "red",
+      "at": "loophole"
+     }
+    ],
+    "stamp": {
+     "text": "COMMENT BELOW",
+     "at": "comments",
+     "color": "navy"
+    }
+   },
+   "media": [
+    {
+     "key": "bondi_talk2",
+     "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025"
+    }
+   ]
+  },
+  {
+   "scene": "outro",
+   "source": null,
+   "text": "This is HUGA News. Subscribe, and we'll be there when the justices rule.",
+   "props": {}
+  }
+ ]
+}

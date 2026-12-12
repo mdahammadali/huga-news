@@ -1,0 +1,136 @@
+{
+ "id": "scotus-attorneys-short-dec-2026",
+ "comp": "ScotusAttorneysShort",
+ "media_from": "scotus-attorneys-dec-2026",
+ "title": "Supreme Court Weighs Prosecutors",
+ "summary": "Two prosecutors the Senate never confirmed kept running federal offices. Now the Supreme Court decides if that was legal.",
+ "tags": [
+  "supreme court",
+  "acting u.s. attorney",
+  "sigal chattah",
+  "john sarcone",
+  "letitia james",
+  "trump justice department",
+  "us attorney appointments",
+  "shorts"
+ ],
+ "hashtags": [
+  "#SupremeCourt",
+  "#Trump",
+  "#JusticeDepartment",
+  "#Shorts"
+ ],
+ "question": "Should a president be able to skip the Senate?",
+ "beats": [
+  {
+   "scene": "footage",
+   "hook": "NO SENATE VOTE",
+   "text": "The Senate never confirmed them. They ran federal prosecutor offices anyway.",
+   "media": [
+    {
+     "key": "swear_in",
+     "title": "PAM BONDI SWORN IN · FEB 6, 2025",
+     "focus": "50% 30%"
+    },
+    {
+     "key": "chattah",
+     "title": "SIGAL CHATTAH · JULY 2026",
+     "cue": "confirmed"
+    },
+    {
+     "key": "sarcone",
+     "title": "JOHN SARCONE · FILE 2025",
+     "cue": "offices"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "THE TRICK",
+   "text": "Here's how it worked. They got a hundred and twenty days as interim prosecutors. Then the Justice Department made them first assistants, which, it says, restarted the clock.",
+   "media": [
+    {
+     "key": "bondi_talk",
+     "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025",
+     "focus": "50% 30%"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "COURTS SAID NO",
+   "text": "Three appeals courts called that illegal. Only a first assistant already in the job can step up.",
+   "media": [
+    {
+     "key": "ninth_court",
+     "title": "9TH CIRCUIT COURTROOM · FILE 2011",
+     "cue": "courts"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "STILL IN CHARGE",
+   "text": "Chattah is still in charge in Nevada. Sarcone's subpoenas to Letitia James were quashed.",
+   "media": [
+    {
+     "key": "chattah",
+     "title": "SIGAL CHATTAH · JULY 2026",
+     "cue": "chattah"
+    },
+    {
+     "key": "james",
+     "title": "LETITIA JAMES · FILE 2013",
+     "cue": "james"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "THE WARNING",
+   "text": "The government says chaos is coming at the next transition. It wants the Court to keep a tool it's used for 25 years.",
+   "media": [
+    {
+     "key": "trump_talk",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "government"
+    },
+    {
+     "key": "sauer",
+     "title": "D. JOHN SAUER · FILE 2025",
+     "cue": "court"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "WHAT NOW?",
+   "text": "Arguments come next year. A ruling next summer could decide who runs federal prosecutions for the next president too.",
+   "media": [
+    {
+     "key": "trump_press",
+     "title": "PRESIDENT TRUMP · DEC 10",
+     "cue": "president"
+    },
+    {
+     "key": "chattah",
+     "title": "SIGAL CHATTAH · JULY 2026",
+     "cue": "prosecutions"
+    }
+   ]
+  },
+  {
+   "scene": "footage",
+   "hook": "YOUR CALL",
+   "text": "So was this a loophole, or breaking the law? Tell me in the comments.",
+   "media": [
+    {
+     "key": "bondi_talk2",
+     "title": "ATTORNEY GENERAL BONDI · AUG 7, 2025",
+     "cue": "law"
+    }
+   ]
+  }
+ ],
+ "long_url": "https://youtu.be/r6pv69lmL8Y"
+}

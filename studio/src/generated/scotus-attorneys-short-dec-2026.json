@@ -1,0 +1,677 @@
+{
+ "provider": "deepgram",
+ "beats": [
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_0.wav",
+   "duration": 4.36,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "Senate",
+     "start": 0.4,
+     "end": 0.6
+    },
+    {
+     "word": "never",
+     "start": 0.6,
+     "end": 0.84
+    },
+    {
+     "word": "confirmed",
+     "start": 0.84,
+     "end": 1.1
+    },
+    {
+     "word": "them.",
+     "start": 1.1,
+     "end": 1.46
+    },
+    {
+     "word": "They",
+     "start": 2.04,
+     "end": 2.2
+    },
+    {
+     "word": "ran",
+     "start": 2.2,
+     "end": 2.34
+    },
+    {
+     "word": "federal",
+     "start": 2.34,
+     "end": 2.64
+    },
+    {
+     "word": "prosecutor",
+     "start": 2.64,
+     "end": 3.12
+    },
+    {
+     "word": "offices",
+     "start": 3.12,
+     "end": 3.56
+    },
+    {
+     "word": "anyway.",
+     "start": 3.56,
+     "end": 3.92
+    }
+   ]
+  },
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_1.wav",
+   "duration": 11.64,
+   "words": [
+    {
+     "word": "Here's",
+     "start": 0.0,
+     "end": 0.64
+    },
+    {
+     "word": "how",
+     "start": 0.64,
+     "end": 0.78
+    },
+    {
+     "word": "it",
+     "start": 0.78,
+     "end": 0.92
+    },
+    {
+     "word": "worked.",
+     "start": 0.92,
+     "end": 1.16
+    },
+    {
+     "word": "They",
+     "start": 1.86,
+     "end": 1.88
+    },
+    {
+     "word": "got",
+     "start": 1.88,
+     "end": 2.02
+    },
+    {
+     "word": "a",
+     "start": 2.02,
+     "end": 2.12
+    },
+    {
+     "word": "hundred",
+     "start": 2.12,
+     "end": 2.38
+    },
+    {
+     "word": "and",
+     "start": 2.38,
+     "end": 2.54
+    },
+    {
+     "word": "twenty",
+     "start": 2.54,
+     "end": 2.7
+    },
+    {
+     "word": "days",
+     "start": 2.7,
+     "end": 3.08
+    },
+    {
+     "word": "as",
+     "start": 3.08,
+     "end": 3.62
+    },
+    {
+     "word": "interim",
+     "start": 3.62,
+     "end": 4.38
+    },
+    {
+     "word": "prosecutors.",
+     "start": 4.38,
+     "end": 5.0
+    },
+    {
+     "word": "Then",
+     "start": 6.26,
+     "end": 6.36
+    },
+    {
+     "word": "the",
+     "start": 6.36,
+     "end": 6.56
+    },
+    {
+     "word": "Justice",
+     "start": 6.56,
+     "end": 6.76
+    },
+    {
+     "word": "Department",
+     "start": 6.76,
+     "end": 7.18
+    },
+    {
+     "word": "made",
+     "start": 7.18,
+     "end": 7.6
+    },
+    {
+     "word": "them",
+     "start": 7.6,
+     "end": 7.82
+    },
+    {
+     "word": "first",
+     "start": 7.82,
+     "end": 8.1
+    },
+    {
+     "word": "assistants,",
+     "start": 8.1,
+     "end": 8.56
+    },
+    {
+     "word": "which,",
+     "start": 8.56,
+     "end": 9.38
+    },
+    {
+     "word": "it",
+     "start": 9.52,
+     "end": 9.54
+    },
+    {
+     "word": "says,",
+     "start": 9.54,
+     "end": 9.82
+    },
+    {
+     "word": "restarted",
+     "start": 10.42,
+     "end": 10.96
+    },
+    {
+     "word": "the",
+     "start": 10.96,
+     "end": 11.06
+    },
+    {
+     "word": "clock.",
+     "start": 11.06,
+     "end": 11.26
+    }
+   ]
+  },
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_2.wav",
+   "duration": 5.96,
+   "words": [
+    {
+     "word": "Three",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "appeals",
+     "start": 0.42,
+     "end": 0.78
+    },
+    {
+     "word": "courts",
+     "start": 0.78,
+     "end": 1.14
+    },
+    {
+     "word": "called",
+     "start": 1.14,
+     "end": 1.48
+    },
+    {
+     "word": "that",
+     "start": 1.48,
+     "end": 1.66
+    },
+    {
+     "word": "illegal.",
+     "start": 1.66,
+     "end": 2.08
+    },
+    {
+     "word": "Only",
+     "start": 2.86,
+     "end": 3.1
+    },
+    {
+     "word": "a",
+     "start": 3.1,
+     "end": 3.24
+    },
+    {
+     "word": "first",
+     "start": 3.24,
+     "end": 3.48
+    },
+    {
+     "word": "assistant",
+     "start": 3.48,
+     "end": 3.86
+    },
+    {
+     "word": "already",
+     "start": 3.86,
+     "end": 4.42
+    },
+    {
+     "word": "in",
+     "start": 4.42,
+     "end": 4.64
+    },
+    {
+     "word": "the",
+     "start": 4.64,
+     "end": 4.74
+    },
+    {
+     "word": "job",
+     "start": 4.74,
+     "end": 4.96
+    },
+    {
+     "word": "can",
+     "start": 4.96,
+     "end": 5.18
+    },
+    {
+     "word": "step",
+     "start": 5.18,
+     "end": 5.42
+    },
+    {
+     "word": "up.",
+     "start": 5.42,
+     "end": 5.64
+    }
+   ]
+  },
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_3.wav",
+   "duration": 5.36,
+   "words": [
+    {
+     "word": "Chattah",
+     "start": 0.0,
+     "end": 0.56
+    },
+    {
+     "word": "is",
+     "start": 0.56,
+     "end": 0.72
+    },
+    {
+     "word": "still",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "word": "in",
+     "start": 0.96,
+     "end": 1.14
+    },
+    {
+     "word": "charge",
+     "start": 1.14,
+     "end": 1.34
+    },
+    {
+     "word": "in",
+     "start": 1.34,
+     "end": 1.62
+    },
+    {
+     "word": "Nevada.",
+     "start": 1.62,
+     "end": 1.9
+    },
+    {
+     "word": "Sarcone's",
+     "start": 2.5,
+     "end": 2.98
+    },
+    {
+     "word": "subpoenas",
+     "start": 2.98,
+     "end": 3.46
+    },
+    {
+     "word": "to",
+     "start": 3.46,
+     "end": 3.66
+    },
+    {
+     "word": "Letitia",
+     "start": 3.66,
+     "end": 3.96
+    },
+    {
+     "word": "James",
+     "start": 3.96,
+     "end": 4.3
+    },
+    {
+     "word": "were",
+     "start": 4.3,
+     "end": 4.64
+    },
+    {
+     "word": "quashed.",
+     "start": 4.64,
+     "end": 5.0
+    }
+   ]
+  },
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_4.wav",
+   "duration": 5.88,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.6
+    },
+    {
+     "word": "government",
+     "start": 0.6,
+     "end": 0.76
+    },
+    {
+     "word": "says",
+     "start": 0.76,
+     "end": 1.08
+    },
+    {
+     "word": "chaos",
+     "start": 1.08,
+     "end": 1.28
+    },
+    {
+     "word": "is",
+     "start": 1.28,
+     "end": 1.6
+    },
+    {
+     "word": "coming",
+     "start": 1.6,
+     "end": 1.86
+    },
+    {
+     "word": "at",
+     "start": 1.86,
+     "end": 2.0
+    },
+    {
+     "word": "the",
+     "start": 2.0,
+     "end": 2.1
+    },
+    {
+     "word": "next",
+     "start": 2.1,
+     "end": 2.24
+    },
+    {
+     "word": "transition.",
+     "start": 2.24,
+     "end": 2.76
+    },
+    {
+     "word": "It",
+     "start": 2.92,
+     "end": 2.92
+    },
+    {
+     "word": "wants",
+     "start": 2.92,
+     "end": 3.06
+    },
+    {
+     "word": "the",
+     "start": 3.06,
+     "end": 3.26
+    },
+    {
+     "word": "Court",
+     "start": 3.26,
+     "end": 3.46
+    },
+    {
+     "word": "to",
+     "start": 3.46,
+     "end": 3.62
+    },
+    {
+     "word": "keep",
+     "start": 3.62,
+     "end": 3.78
+    },
+    {
+     "word": "a",
+     "start": 3.78,
+     "end": 3.9
+    },
+    {
+     "word": "tool",
+     "start": 3.9,
+     "end": 4.08
+    },
+    {
+     "word": "it's",
+     "start": 4.08,
+     "end": 4.36
+    },
+    {
+     "word": "used",
+     "start": 4.36,
+     "end": 4.48
+    },
+    {
+     "word": "for",
+     "start": 4.48,
+     "end": 4.74
+    },
+    {
+     "word": "25",
+     "start": 4.74,
+     "end": 4.98
+    },
+    {
+     "word": "years.",
+     "start": 4.98,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_5.wav",
+   "duration": 6.2,
+   "words": [
+    {
+     "word": "Arguments",
+     "start": 0.0,
+     "end": 0.7
+    },
+    {
+     "word": "come",
+     "start": 0.7,
+     "end": 0.9
+    },
+    {
+     "word": "next",
+     "start": 0.9,
+     "end": 1.08
+    },
+    {
+     "word": "year.",
+     "start": 1.08,
+     "end": 1.38
+    },
+    {
+     "word": "A",
+     "start": 1.72,
+     "end": 1.74
+    },
+    {
+     "word": "ruling",
+     "start": 1.74,
+     "end": 1.96
+    },
+    {
+     "word": "next",
+     "start": 1.96,
+     "end": 2.24
+    },
+    {
+     "word": "summer",
+     "start": 2.24,
+     "end": 2.58
+    },
+    {
+     "word": "could",
+     "start": 2.58,
+     "end": 2.88
+    },
+    {
+     "word": "decide",
+     "start": 2.88,
+     "end": 3.14
+    },
+    {
+     "word": "who",
+     "start": 3.14,
+     "end": 3.42
+    },
+    {
+     "word": "runs",
+     "start": 3.42,
+     "end": 3.64
+    },
+    {
+     "word": "federal",
+     "start": 3.64,
+     "end": 3.92
+    },
+    {
+     "word": "prosecutions",
+     "start": 3.92,
+     "end": 4.5
+    },
+    {
+     "word": "for",
+     "start": 4.5,
+     "end": 4.94
+    },
+    {
+     "word": "the",
+     "start": 4.94,
+     "end": 5.04
+    },
+    {
+     "word": "next",
+     "start": 5.04,
+     "end": 5.16
+    },
+    {
+     "word": "president",
+     "start": 5.16,
+     "end": 5.56
+    },
+    {
+     "word": "too.",
+     "start": 5.56,
+     "end": 5.88
+    }
+   ]
+  },
+  {
+   "audio": "scotus-attorneys-short-dec-2026/beat_6.wav",
+   "duration": 4.12,
+   "words": [
+    {
+     "word": "So",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "word": "was",
+     "start": 0.52,
+     "end": 0.64
+    },
+    {
+     "word": "this",
+     "start": 0.64,
+     "end": 0.76
+    },
+    {
+     "word": "a",
+     "start": 0.76,
+     "end": 0.88
+    },
+    {
+     "word": "loophole,",
+     "start": 0.88,
+     "end": 1.16
+    },
+    {
+     "word": "or",
+     "start": 1.16,
+     "end": 1.64
+    },
+    {
+     "word": "breaking",
+     "start": 1.64,
+     "end": 1.88
+    },
+    {
+     "word": "the",
+     "start": 1.88,
+     "end": 2.12
+    },
+    {
+     "word": "law?",
+     "start": 2.12,
+     "end": 2.32
+    },
+    {
+     "word": "Tell",
+     "start": 2.98,
+     "end": 3.1
+    },
+    {
+     "word": "me",
+     "start": 3.1,
+     "end": 3.22
+    },
+    {
+     "word": "in",
+     "start": 3.22,
+     "end": 3.34
+    },
+    {
+     "word": "the",
+     "start": 3.34,
+     "end": 3.38
+    },
+    {
+     "word": "comments.",
+     "start": 3.38,
+     "end": 3.68
+    }
+   ]
+  }
+ ]
+}
