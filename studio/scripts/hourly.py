@@ -1,4 +1,4 @@
-"""One hourly HUGA NEWS run. Started by hourly_run.ps1 (which holds the lock and the log).
+"""One HUGA NEWS run (4 a day). Started by hourly_run.ps1 (which holds the lock and the log).
 
   write   OpenCode (free model, no shell, may only write in content/)  -> two script.json files
   check   check_story.py + media.py                                     -> real media on disk

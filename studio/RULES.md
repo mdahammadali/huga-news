@@ -63,5 +63,5 @@ The engine applies them automatically; a story only opts out on purpose (`"layou
 - Never repeat a topic: `covered-topics.md`.
 - A story registers itself in `Root.tsx` once script.json has a `"comp"` name and the voice is made.
 - Order: `check_story.py` -> `media.py` -> look at every photo -> `tts.py` -> `stills.mjs` -> render -> `loud.py` (-14 LUFS) -> `describe.py` -> upload.
-- The hourly loop is `scripts/hourly_run.ps1` (Task Scheduler "HUGA NEWS hourly"); the writer's brief is `HOURLY_BRIEF.md`. Pause it by creating `_work/PAUSE`.
+- The loop is `scripts/hourly_run.ps1`: 4 stories a day at 01:00, 07:00, 13:00, 19:00 (Task Scheduler "HUGA NEWS 6-hourly"), and "HUGA NEWS resume" finishes a stopped story every hour; the writer's brief is `HOURLY_BRIEF.md`. Pause it by creating `_work/PAUSE`.
 - Uploads are public (fb, 2026-12-12). Descriptions sound human: short: hook, question, chapters, one source link, subscribe line, 5 hashtags (a Short: 1-2 lines, the full video's link, hashtags). No source list, no voice or tool talk. `describe.py` adds the high-search tags to the description and the video tags.
