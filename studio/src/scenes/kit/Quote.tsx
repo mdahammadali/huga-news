@@ -54,7 +54,7 @@ export const Quote: React.FC<SceneProps> = ({dur, words, props}) => {
         <Layer depth={0.8} dur={dur}>
           <PaperPiece seed={'q' + props.kicker} color={C.white} style={{left: 210, top: 250, width: 1500, height: 520, transform: `scale(${cardIn}) rotate(-1deg)`}} jag={0.6} shadow={1.5}>
             <div style={{position: 'absolute', left: 40, top: -30, fontFamily: F.head, fontSize: 260, color: C.red, lineHeight: 1}}>“</div>
-            <div style={{padding: '90px 110px 0 150px', fontFamily: F.body, fontWeight: 900, fontSize: qWords.length > 10 ? 64 : 76, lineHeight: 1.2, color: C.navy}}>
+            <div style={{padding: '90px 110px 0 150px', fontFamily: F.body, fontWeight: 900, fontSize: Math.min(qWords.length > 10 ? 64 : 76, 76 * Math.sqrt(78 / Math.max(78, (props.quote as string).length))), lineHeight: 1.2, color: C.navy}}>
               {qWords.map((w, k) => {
                 const t = wordAt(k);
                 const o = ease(f, t - 3, t + 3, 0.12, 1);

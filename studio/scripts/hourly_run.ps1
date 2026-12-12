@@ -12,6 +12,7 @@ catch { Add-Content (Join-Path $work 'logs\skipped.log') "$(Get-Date -f s) the l
 $log = Join-Path $work ("logs\{0}.log" -f (Get-Date -f 'yyyy-MM-dd_HHmm'))
 try {
   $env:PYTHONUTF8 = '1'
+  [Console]::OutputEncoding = [Text.Encoding]::UTF8
   $ErrorActionPreference = 'Continue'
   & python -u scripts\hourly.py *>&1 | ForEach-Object { "$_" } | Out-File $log -Encoding utf8
   "exit $LASTEXITCODE" | Out-File $log -Append -Encoding utf8

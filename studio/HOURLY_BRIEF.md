@@ -22,6 +22,7 @@ Owner's standing order (2026-12-12): every hour, one long video and one Short on
 - At least **3 real video clips** and **10 media items** in all. The first beat of the long video and of the Short **starts on real video footage**, never a graphic, never a logo.
 - **Every person named in the narration shows their real face** while they are being talked about: list them in `"people"` as `{"name": "...", "key": "<media key>"}` and use that key in a beat that names them. No free photo of somebody? Then do not name them (use their role).
 - Read the file's description to be sure who and what is in it. Every `title` says what is shown and **its real date** ("KYIV · DEC 2", "SENATE · FILE 2025"). Never let old footage look like today's event.
+- Use the same picture in at most 3 beats. Real clips and faces first; buildings only when the building is the subject.
 - Media keys: lowercase letters, digits, underscore.
 
 ## 4. The long video: `content/<id>/script.json`
@@ -32,6 +33,7 @@ Top-level keys: `id`, `comp` (letters only, unique, e.g. `PutinTruce`), `layout:
 - Sound like a person talking: short sentences, "you", contractions, a question now and then, a small open loop before each chapter. Numbers written as words in `text`, as digits on screen.
 - Every beat except `outro` and `soundbite` has `headline` (CAPITALS, under 55 characters) and `media` with 1-3 items. `source` is a source id.
 - `cue` / `at` is one word that is really spoken in that beat's `text`, lowercase, the moment the thing should appear.
+- A quote on a `quote` card has at most 14 words, word for word (cut whole parts with "…", never reword).
 - Soundbites are optional: only from an official video page, with `phrase` = the exact words from an official transcript.
 - `thumbnail`: `{"style": "faces", "bg": "<key>", "left": "<face key>", "right": "<face key>", "lines": [...]}` with 2-4 big words that are **different from the title** and true.
 

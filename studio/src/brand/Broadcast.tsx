@@ -178,7 +178,7 @@ export const Footage: React.FC<{cues: MediaCue[]; media: Record<string, MediaIte
         const m = media[c.key];
         const src = staticFile(`${dir}/media/${m.file}`);
         const local = f - starts[i];
-        const style: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.focus || '50% 30%', transform: `scale(${1.02 + Math.min(local, 300) * 0.00018})`};
+        const style: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.focus || '50% 20%', transform: `scale(${1.02 + Math.min(local, 300) * 0.00018})`};
         return (
           <Sequence key={i} from={starts[i]} layout="none">
             {isVideo(m.file) ? <OffthreadVideo src={src} muted style={style} /> : <Img src={src} style={style} />}

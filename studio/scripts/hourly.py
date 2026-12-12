@@ -115,13 +115,13 @@ def write():
 
 
 def fix(st, problems):
-    """Hand a problem list back to OpenCode. After three rounds the story is dropped and the next hour starts fresh."""
+    """Hand a problem list back to OpenCode. After five rounds the story is dropped and the next hour starts fresh."""
     st["fixes"] += 1
-    if st["fixes"] > 3:
+    if st["fixes"] > 5:
         with open(ROOT / "_work" / "dropped.log", "a", encoding="utf8") as f:
             f.write(f"{datetime.now():%Y-%m-%d %H:%M} {st['long']}: {problems[:600]}\n")
         STATE.unlink(missing_ok=True)
-        stop("story dropped after 3 rounds of fixes")
+        stop("story dropped after 5 rounds of fixes")
     st["stage"] = "check"
     save(st)
     opencode(f"Read HOURLY_BRIEF.md. You already wrote content/{st['long']}/script.json and content/{st['short']}/script.json. "
@@ -206,7 +206,11 @@ def make(st):
     for i in ids:
         gen = ROOT / "src" / "generated" / f"{i}.json"
         if not gen.exists() or st.get("voiced", {}).get(i) != json.dumps(script(i)["beats"]):
-            need(run([sys.executable, "scripts/tts.py", f"content/{i}/script.json"], 20 * 60)[0], "voice")
+            old, new = json.loads(st.get("voiced", {}).get(i, "[]")), script(i)["beats"]
+            same = gen.exists() and [b["scene"] for b in old] == [b["scene"] for b in new]
+            redo = [str(n) for n, (a, b) in enumerate(zip(old, new)) if a.get("text") != b.get("text")]
+            if not same or redo:     # paid voice: only the beats whose words changed are made again
+                need(run([sys.executable, "scripts/tts.py", f"content/{i}/script.json", *(["--redo", ",".join(redo)] if same else [])], 20 * 60)[0], "voice")
             if json.loads(gen.read_text(encoding="utf8"))["provider"] == "kokoro":
                 gen.unlink()
                 stop("every paid voice failed (only Kokoro was left). fb must top up a voice key")
@@ -278,7 +282,7 @@ def main():
         if st["stage"] == "check":
             p = check(st, False)
             if not p:
-                for i in (st["long"],):
+                for i in (st["long"], st["short"]):  # the Short gets copies of the long video's files
                     run([sys.executable, "scripts/media.py", f"content/{i}/script.json"], 30 * 60)
                 p = check(st, True)
             if p:
