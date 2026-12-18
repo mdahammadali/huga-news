@@ -1,4 +1,4 @@
-# Smoke test for the TTS failover chain in scripts/tts.py.
+"""Smoke test for the TTS failover chain in scripts/tts.py.
 
 No API keys and no network: providers are replaced with fakes that either
 succeed or fail, so the test covers skip/fallback/stop rules and output
